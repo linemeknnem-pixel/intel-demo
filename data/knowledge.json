@@ -1,10 +1,251 @@
 {
  "meta": {
-  "generated": "2026-11-28",
+  "generated": "2026-11-29",
   "origin": "ingest.py · Google News RSS",
-  "note": "新增 18 条，合计 400 条"
+  "note": "新增 17 条，合计 400 条"
  },
  "items": [
+  {
+   "id": "n6dd1006631",
+   "category": "竞品",
+   "company": "",
+   "title": "钛动科技与腾讯云达成战略合作，围绕智能体基础设施、模型训练与数据链路深化合作 - 品玩",
+   "source": "品玩",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBWVUY0Mkd6VUM4d0xQamhicnEyWlB4SXVTMThlc3EyUzY3ekpWWEVnbngyQ1ZfUVVPTWtfX29HMlZfUHg2cUVkTw?oc=5",
+   "date": "2026-11-28",
+   "summary": "钛动科技与腾讯云达成战略合作，围绕智能体基础设施、模型训练与数据链路深化合作  品玩",
+   "body": "钛动科技与腾讯云达成战略合作，围绕智能体基础设施、模型训练与数据链路深化合作  品玩",
+   "tags": [
+    "竞品"
+   ]
+  },
+  {
+   "id": "na71a05762b",
+   "category": "竞品",
+   "company": "",
+   "title": "AI泡沫与GPT时刻之间，钛动科技创始人李述昊选择先帮客户赚钱 - Sohu",
+   "source": "Sohu",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWTFIakl2cXhxLUdGOTJLTDkxeGxpUzJWM1J5aTFTTm1BUTVKYThVTUdCSFVuMUJsdC1UbXBjeVJHY2NOTUpJZTdlUlhFTEJjQ0JjZjNwck56ME9DV3ItZm9jUzZZVjAyY0txMHpHMEdrRE5JWlZkQkVxRGd6Mkx4NTU2NjdlcGgxRDFteVZkNEZlSDY2ZlpXbzlmT2V0RmlzT0p6bGVhQnJoVXdlcWlYVExEUUM?oc=5",
+   "date": "2026-11-28",
+   "summary": "AI泡沫与GPT时刻之间，钛动科技创始人李述昊选择先帮客户赚钱  Sohu",
+   "body": "AI泡沫与GPT时刻之间，钛动科技创始人李述昊选择先帮客户赚钱  Sohu",
+   "tags": [
+    "竞品"
+   ]
+  },
+  {
+   "id": "nb18a81ef1f",
+   "category": "竞品",
+   "company": "",
+   "title": "环球人物 - 人民日报",
+   "source": "人民日报",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3TEtuVmw1MkFlMWVRRnVMZ1I0UDNaSUpqRTRvMFBrcFFYa290N2hGdGNCNmFVWGZtSzBaanM0QXVaWWwzMEY2NWREZzRqenhvaENXX0QyOXVrZUVueUkyZ1FNVURXV2JDREVINzRJTGhrblBISFVn?oc=5",
+   "date": "2026-05-16",
+   "summary": "环球人物  人民日报",
+   "body": "环球人物  人民日报",
+   "tags": [
+    "竞品"
+   ]
+  },
+  {
+   "id": "n5d96badc77",
+   "category": "竞品",
+   "company": "",
+   "title": "AI 一天，人间一年：我与 AI 的 2023 - 甲子光年",
+   "source": "甲子光年",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE53dXJ6MV9ydlMtTHFnR1dzRnhlck5KRWZXTHpVbGdYVDA3QnRFTFBUMGsyS0czZDNsM0tSOE1qWUlDYVI4dFF3cGtBU1czNkpIeE5rb2lFVDgyTmlzMWJv?oc=5",
+   "date": "2024-02-07",
+   "summary": "AI 一天，人间一年：我与 AI 的 2023  甲子光年",
+   "body": "AI 一天，人间一年：我与 AI 的 2023  甲子光年",
+   "tags": [
+    "竞品"
+   ]
+  },
+  {
+   "id": "ndca51751e9",
+   "category": "竞品",
+   "company": "",
+   "title": "PureblueAI清蓝完成数千万元天使轮融资 并发布AI口碑营销数字员工 - 品玩",
+   "source": "品玩",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA2U05tVzYzQ1BJcDRiWXB2aWk5bGlzQnd5cHIzM0l3S0o4TFpkeVU1U1NfN3BabG1yRXlRWmJocktRYXNQelBsWg?oc=5",
+   "date": "2026-03-04",
+   "summary": "PureblueAI清蓝完成数千万元天使轮融资 并发布AI口碑营销数字员工  品玩",
+   "body": "PureblueAI清蓝完成数千万元天使轮融资 并发布AI口碑营销数字员工  品玩",
+   "tags": [
+    "竞品",
+    "融资"
+   ]
+  },
+  {
+   "id": "n07238de8a8",
+   "category": "行业",
+   "company": "",
+   "title": "AI广告信任危机：披露与人工审核是关键 - CSDN",
+   "source": "CSDN",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41aFdKTjZpSlJRMnZjYy1nekZaTkp6Z25xTW9PbXJJR0RsSjVpYXB6WVljaE43OXFWQlpZak1tWkRTSE9icjc4eFFfVDgxaFNfVVVlMU1HNEQzWFZJTm1N?oc=5",
+   "date": "2026-11-27",
+   "summary": "AI广告信任危机：披露与人工审核是关键  CSDN",
+   "body": "AI广告信任危机：披露与人工审核是关键  CSDN",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "n394816ecad",
+   "category": "行业",
+   "company": "",
+   "title": "人工智能广告评估，激发您的 HI 和创意效率 - Ipsos",
+   "source": "Ipsos",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWDY3WE5TYS1JRzJqVzZiRG4yTWMzNk0tV29WZ1BaRWhxcHE4QjlsNHJ4YnIybE5rY3dzZk9sWlZXejJaTjNJUDg0bFVIQXJhLUtZaHY4M0RWT25hVllEdEN6aTBYdnE5eGZISWdkOVEySThzcW4yTFJBTHhSVWF4Ti1fVE1MXzNnYXBLOW9LcWVWUGx2UlRBX0Z4X0RKX0loa2c?oc=5",
+   "date": "2026-07-01",
+   "summary": "人工智能广告评估，激发您的 HI 和创意效率  Ipsos",
+   "body": "人工智能广告评估，激发您的 HI 和创意效率  Ipsos",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "n6d631d7ac6",
+   "category": "政策",
+   "company": "",
+   "title": "AI蒸馏：一项关键技术为何成为美中科技竞争的新战场 - BBC",
+   "source": "BBC",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40SUZaeTh5RVJHd1lXdXBqaExTbE5MczNGUlpwc0pTXzAzOFg2Y0RDNFRGTUYxVFd2RmtQOXRmc3k1WlM2X3BhRndXS0lJSHRjNkFCRnhOakhZNG02Qk9fbUV2UWU5d9IBa0FVX3lxTE85LWQzYlNDa0haNG10eVFnN1MyNVAtZ1lSSVM4cGM2TDc2Q2Y4NEZGZmxUUXdDOWFaeGw1WGdQSHM3LVl3RWNYOF9oTkRKNTdkd0w0X3pzQnhHSTI4SzF6RkV1OWcwN0dCWTMw?oc=5",
+   "date": "2026-05-05",
+   "summary": "AI蒸馏：一项关键技术为何成为美中科技竞争的新战场  BBC",
+   "body": "AI蒸馏：一项关键技术为何成为美中科技竞争的新战场  BBC",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n2bcaf70268",
+   "category": "政策",
+   "company": "",
+   "title": "Meta广告收入同比增26%至631亿美元 谷歌搜索广告增12% - 凤凰网",
+   "source": "凤凰网",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1PNVF3VHlEam0xazVfdXFndWtROHBacDBfa3JDYkRnaW1Vb2s5enRwVmVNRkt3Ti1jdzE5SVdNcGZWNlJqVmxlTmVPd19aWUVhckE?oc=5",
+   "date": "2026-11-02",
+   "summary": "Meta广告收入同比增26%至631亿美元 谷歌搜索广告增12%  凤凰网",
+   "body": "Meta广告收入同比增26%至631亿美元 谷歌搜索广告增12%  凤凰网",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n06014de479",
+   "category": "政策",
+   "company": "",
+   "title": "谷歌广告业务强劲，净利润大增46%，持续扩大资本支出，公布700亿美元股票回购 | 财报见闻 - 华尔街见闻",
+   "source": "华尔街见闻",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KYU11Q0dYdFp5OVdBbmVsMVZqNVIxRGhUSGM1MFk3TmcteWp0aWxGSU5kOUt0OVdNeEswSkRGVzRQQ1lEaTgwS2QwVTlSd3dUbEVz?oc=5",
+   "date": "2025-04-24",
+   "summary": "谷歌广告业务强劲，净利润大增46%，持续扩大资本支出，公布700亿美元股票回购 | 财报见闻  华尔街见闻",
+   "body": "谷歌广告业务强劲，净利润大增46%，持续扩大资本支出，公布700亿美元股票回购 | 财报见闻  华尔街见闻",
+   "tags": [
+    "政策",
+    "财报"
+   ]
+  },
+  {
+   "id": "n335dba223e",
+   "category": "政策",
+   "company": "",
+   "title": "Google AI出击：40%减少无效广告流量，反欺诈进入实时攻防时代 - 腾讯云",
+   "source": "腾讯云",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NbUxTb1ctQ2RweWdnRWdnUXkwakc0LVh2ZXhsQnd3ak8xOEQ1aHlKOGh1NDlNakpjZF9SRzdjVGdKVWQ2bDI5TFAtWUJsVWVMd3p4VFlISjdnVG9O?oc=5",
+   "date": "2025-08-13",
+   "summary": "Google AI出击：40%减少无效广告流量，反欺诈进入实时攻防时代  腾讯云",
+   "body": "Google AI出击：40%减少无效广告流量，反欺诈进入实时攻防时代  腾讯云",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n79ad8b38c7",
+   "category": "客户",
+   "company": "",
+   "title": "鲜丰水果、珀莱雅都有合作！余杭企业让AI“进厂”干活 - 潮新闻客户端",
+   "source": "潮新闻客户端",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE16OXRfU0gyM1oxRTBhc2EzTTZmRDAxTWszRk9PM1R3UGJrWFpOaHlieWpRYlFGYXo3TWNhQ3RFSy1YTlVTdkVrQjdQcnQ3b2pXTFZzajZ0ZmtycmpsWEU1a2p5ZS1xS1JZdnpNWlRUdTRaVUk?oc=5",
+   "date": "2026-10-13",
+   "summary": "鲜丰水果、珀莱雅都有合作！余杭企业让AI“进厂”干活  潮新闻客户端",
+   "body": "鲜丰水果、珀莱雅都有合作！余杭企业让AI“进厂”干活  潮新闻客户端",
+   "tags": [
+    "客户"
+   ]
+  },
+  {
+   "id": "ndb5c7f4940",
+   "category": "客户",
+   "company": "",
+   "title": "当AI走进满洲里国门学校，珀莱雅公益开启边疆教育新探索 - 腾讯新闻",
+   "source": "腾讯新闻",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpZnQ5ajUtYnNTU0FWS1RhRG1KSGRySVVUcGVDeHhtSzROYVo2blRpekk4WVJMVU5xaFh5TmU0VUJEbHg4Mng5S1FTLWc4OWFRakprZ2JR?oc=5",
+   "date": "2026-09-05",
+   "summary": "当AI走进满洲里国门学校，珀莱雅公益开启边疆教育新探索  腾讯新闻",
+   "body": "当AI走进满洲里国门学校，珀莱雅公益开启边疆教育新探索  腾讯新闻",
+   "tags": [
+    "客户"
+   ]
+  },
+  {
+   "id": "n9473757506",
+   "category": "客户",
+   "company": "",
+   "title": "科技向新，为美前行——珀莱雅2026创新科技大会（PSTC 2026）在沪启幕 - 凤凰网",
+   "source": "凤凰网",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4wSlI4d2hvVDdUT3dqQjk5NWhMSWhrWEw5RlJRS2tsSTV4UDMyUkRmeHNUa2pFN2RXZDd5dnlPcFZLcEFHYXh6dQ?oc=5",
+   "date": "2026-08-28",
+   "summary": "科技向新，为美前行——珀莱雅2026创新科技大会（PSTC 2026）在沪启幕  凤凰网",
+   "body": "科技向新，为美前行——珀莱雅2026创新科技大会（PSTC 2026）在沪启幕  凤凰网",
+   "tags": [
+    "客户"
+   ]
+  },
+  {
+   "id": "n337f4c8bec",
+   "category": "客户",
+   "company": "",
+   "title": "AI越高效，审美越重要 - ThePaper.cn",
+   "source": "ThePaper.cn",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zU2dfcUJ0V0pzMTZhVmpoUEx2aTVtZ24xVXlhNlR0TEdtM3hwN25XTkRGcm5ieUZQYnBpS3UzMUZCamttb2dxWUJtM0duNjJoVXZjcHZla3oxRkx6R1ozSg?oc=5",
+   "date": "2026-06-23",
+   "summary": "AI越高效，审美越重要  ThePaper.cn",
+   "body": "AI越高效，审美越重要  ThePaper.cn",
+   "tags": [
+    "客户"
+   ]
+  },
+  {
+   "id": "nc528051a5a",
+   "category": "客户",
+   "company": "",
+   "title": "DTC风向已变！2025年出海的9个流量破圈技巧 - 品牌方舟BrandArk",
+   "source": "品牌方舟BrandArk",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9YNlhDY0RraDlrZzZjNHY2Y3lOTjd0VmZDLUdTeUZ3WDJIRC1SVjZHeUJpWm15bXFhVld0d1JaS0pWcF9iZ19DTTN0UQ?oc=5",
+   "date": "2025-07-18",
+   "summary": "DTC风向已变！2025年出海的9个流量破圈技巧  品牌方舟BrandArk",
+   "body": "DTC风向已变！2025年出海的9个流量破圈技巧  品牌方舟BrandArk",
+   "tags": [
+    "客户",
+    "出海"
+   ]
+  },
+  {
+   "id": "n05fae5fd1c",
+   "category": "消费者",
+   "company": "",
+   "title": "来鼓AI:《2026小红书母婴行业全链路营销增长白皮书》 - 发现报告",
+   "source": "发现报告",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE84eDlJYWN1NVBrWDlLWGVVRk1PTGRwaGhjSmlLX1dQcThZY2drS2YzeWNGUU9JcTdfcm9kSVE2UlNCd3JPRnA4U2lMTko4dmlt?oc=5",
+   "date": "2026-11-26",
+   "summary": "来鼓AI:《2026小红书母婴行业全链路营销增长白皮书》  发现报告",
+   "body": "来鼓AI:《2026小红书母婴行业全链路营销增长白皮书》  发现报告",
+   "tags": [
+    "消费者"
+   ]
+  },
   {
    "id": "nda4e06a529",
    "category": "竞品",
@@ -5496,249 +5737,6 @@
    "body": "美参议员：AI竞赛已进入关键窗口期 必须防止中国赶超  美国之音",
    "tags": [
     "政策"
-   ]
-  },
-  {
-   "id": "n34cae5ebde",
-   "category": "政策",
-   "company": "",
-   "title": "DeepSeek：震撼市场半年之后是否改变了整个人工智能产业 - BBC",
-   "source": "BBC",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByTjZTSVoyTjVKX2VSZDhVTkt3TGFZTVFlX0QtbnJOUkhscEFUVlBQNTV5RmhPWldhZVpfYmJleGt1SzVneDFNa1lrbFdObDBmV3NhRTVNMVJSYmJlNTJiOFJROFdPUdIBa0FVX3lxTE80ZEFmNG91RTFfMDY0Y2Y4Rmc1NndqMjczeDFSRFJiSThuUXpvYjRyQVRkeXVER0RkOGxlZHdNOGo4cGJXano4M3Q3MjVYNFZGYTFjTzFscGtkbmRRbktHR3ZpM2pCOW9ZNExV?oc=5",
-   "date": "2025-08-10",
-   "summary": "DeepSeek：震撼市场半年之后是否改变了整个人工智能产业  BBC",
-   "body": "DeepSeek：震撼市场半年之后是否改变了整个人工智能产业  BBC",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "n7868b7aa9f",
-   "category": "客户",
-   "company": "",
-   "title": "从“单点突破”到“多元协同”，解码国货美妆品牌的“长期主义” - 新京报",
-   "source": "新京报",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBUa1h5OHB4N015U0RXeUhOZHFlRklNdENzTnRjblpOYWx6NFBYSnpOS25XUjU1SnFGUVlUUk9MMzR6NURRbFpIUkRGeVpBQk9ZZ25yVU5CNWk0bDhXc3JZUG53?oc=5",
-   "date": "2026-04-01",
-   "summary": "从“单点突破”到“多元协同”，解码国货美妆品牌的“长期主义”  新京报",
-   "body": "从“单点突破”到“多元协同”，解码国货美妆品牌的“长期主义”  新京报",
-   "tags": [
-    "客户"
-   ]
-  },
-  {
-   "id": "n2eb6c89a1b",
-   "category": "客户",
-   "company": "",
-   "title": "匠心铸就专业底气，珀莱雅官宣护肤全球代言人宋佳 - 凤凰网",
-   "source": "凤凰网",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5hcmwtdzJzMXZHTUY4cmZWTTFmQ3Z4VzJ0S3JQNzVxSmlfNzNHQlV5U3d3SEk3MGJTNjBtRzdrb0lOdEVRMXJwcjR5VmI?oc=5",
-   "date": "2025-08-18",
-   "summary": "匠心铸就专业底气，珀莱雅官宣护肤全球代言人宋佳  凤凰网",
-   "body": "匠心铸就专业底气，珀莱雅官宣护肤全球代言人宋佳  凤凰网",
-   "tags": [
-    "客户"
-   ]
-  },
-  {
-   "id": "n39f112c3b9",
-   "category": "客户",
-   "company": "",
-   "title": "现场 “对对碰”，直击企业刚需！ 普陀数商供需实现即时精准匹配2026-11-02 - 上海市人民政府",
-   "source": "上海市人民政府",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOdEhjaTNBOXhJZk1zQkpLMFV3SmZYWENyTUJhc0RWajRSem5ndVB4LV8taDVMVWNZT0dBb0lMVnp2aTFuT0FnUzFXWmNjSy11NGxOeldFLVlDbXhKNzB1NmM0SUl2X1MtZjVqZlNuQkRMSkxya3JoUzdtNk1tU0I5ODBDT0lKSS0zZnc?oc=5",
-   "date": "2026-11-02",
-   "summary": "现场 “对对碰”，直击企业刚需！ 普陀数商供需实现即时精准匹配2026-11-02  上海市人民政府",
-   "body": "现场 “对对碰”，直击企业刚需！ 普陀数商供需实现即时精准匹配2026-11-02  上海市人民政府",
-   "tags": [
-    "客户"
-   ]
-  },
-  {
-   "id": "n15b0aa21f2",
-   "category": "客户",
-   "company": "",
-   "title": "AI硬件出海，别当“背景板”，GTC2026 Shanghai「AI硬件专区」邀你占位 - 品玩",
-   "source": "品玩",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1YTk9Vd2RNdFlmUW02Y1FWTVhzWkZ0RU9hWWNiYklTOHREenB3bHh3eVlmS3ByS1Q1RGYzS3ZOZGYxejNEcGN2aA?oc=5",
-   "date": "2026-11-02",
-   "summary": "AI硬件出海，别当“背景板”，GTC2026 Shanghai「AI硬件专区」邀你占位  品玩",
-   "body": "AI硬件出海，别当“背景板”，GTC2026 Shanghai「AI硬件专区」邀你占位  品玩",
-   "tags": [
-    "客户",
-    "出海"
-   ]
-  },
-  {
-   "id": "n9439760e19",
-   "category": "客户",
-   "company": "",
-   "title": "活动｜2026 福布斯中国DTC跨境影响力品牌评选盛典圆满落幕- FGA无人新零售品牌联盟 - Forbes China",
-   "source": "Forbes China",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XTXFPSHhSbFhwaXNfcDQyMWdHNW9GLTI3eExlM1BSeVVkczB6allHQjhoMlkzWWNBNEJtZ1VRY3JGY3ZFdjd4WEFxcDlLM3VMTGVCWWRLVTJJaWs?oc=5",
-   "date": "2026-05-27",
-   "summary": "活动｜2026 福布斯中国DTC跨境影响力品牌评选盛典圆满落幕- FGA无人新零售品牌联盟  Forbes China",
-   "body": "活动｜2026 福布斯中国DTC跨境影响力品牌评选盛典圆满落幕- FGA无人新零售品牌联盟  Forbes China",
-   "tags": [
-    "客户"
-   ]
-  },
-  {
-   "id": "n9bd7ad177e",
-   "category": "客户",
-   "company": "",
-   "title": "GTC2025 Shanghai | DTC品牌出海专场——聚焦长期价值，重塑全球品牌战略 - 白鲸出海",
-   "source": "白鲸出海",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE92S0tNNjhYc3NuVi11VUxNcW5Da3NWNk1lZnRRcm9may1wVklhdmFqcmw0TmlFQ2hodWZVbnQzNHowNG1KMktSYVVrd3o?oc=5",
-   "date": "2025-10-24",
-   "summary": "GTC2025 Shanghai | DTC品牌出海专场——聚焦长期价值，重塑全球品牌战略  白鲸出海",
-   "body": "GTC2025 Shanghai | DTC品牌出海专场——聚焦长期价值，重塑全球品牌战略  白鲸出海",
-   "tags": [
-    "客户",
-    "出海"
-   ]
-  },
-  {
-   "id": "n720841fa4d",
-   "category": "消费者",
-   "company": "",
-   "title": "《小红书2026春节新趋势报告》发布：00后开始接管春节了！ - 上观新闻",
-   "source": "上观新闻",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAtQldyY08yYTZCU08td2d5d3ZwRDBER0p1VV9zN0s0R3RKWmY3RUVnUHY2WGU5VF93TFBfMEhaZFo5LU00eklWLTNXT2drb2ZGZmFhTzc2cHNsQ0U?oc=5",
-   "date": "2026-02-23",
-   "summary": "《小红书2026春节新趋势报告》发布：00后开始接管春节了！  上观新闻",
-   "body": "《小红书2026春节新趋势报告》发布：00后开始接管春节了！  上观新闻",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "n7abe79c691",
-   "category": "消费者",
-   "company": "",
-   "title": "《2026中国春节食品消费趋势报告》发布 - 新华报业网",
-   "source": "新华报业网",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1TOVJZU3lIZUpLNnJsUWkyZm5NOUlQSUs0amZtR0JSbDVfTW80VER2eERlSk5lMXZHNkNhd0lvOWFVY3F1amdkMUpORkFSck0zOGUzc19aVmxxdUF3UWo0YTc2WmdmRW9NaVZr?oc=5",
-   "date": "2026-02-14",
-   "summary": "《2026中国春节食品消费趋势报告》发布  新华报业网",
-   "body": "《2026中国春节食品消费趋势报告》发布  新华报业网",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "nbbe15426bb",
-   "category": "消费者",
-   "company": "",
-   "title": "《2024抖音电商女性消费趋势数据报告》：货架场景女性消费占六成 - 中国日报网",
-   "source": "中国日报网",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85al9zdTBSaEo0cm80VjdDYXF2bnhVdXNqWG9VdzBoZ1RfMXJuNkFVUFpVU3gzREhyMmxnbXpiUTd1anc2cHBSQU1NeTllWVA4cWMxOWN6WkRkWjAwR09RVEdaam5fdHZGdkRzRXlVUWNUY3lXejNCTW8xU2E?oc=5",
-   "date": "2024-03-08",
-   "summary": "《2024抖音电商女性消费趋势数据报告》：货架场景女性消费占六成  中国日报网",
-   "body": "《2024抖音电商女性消费趋势数据报告》：货架场景女性消费占六成  中国日报网",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "n53fc851136",
-   "category": "消费者",
-   "company": "",
-   "title": "内容种草的增量去哪找？我们特意为你做了一份公众号&视频号研究报告- 零售 - 亿邦动力网",
-   "source": "亿邦动力网",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9BZHFRZUdFa1BPRVVNa3UyREhtT05LOHRsa1hIZ3dhOTJVTnlvdDdZLVIzTkw2Sm1uUHRJOGliYV9VTnVuZ3NFZS1WQnJhakVjVVdhcUR3?oc=5",
-   "date": "2024-11-28",
-   "summary": "内容种草的增量去哪找？我们特意为你做了一份公众号&视频号研究报告- 零售  亿邦动力网",
-   "body": "内容种草的增量去哪找？我们特意为你做了一份公众号&视频号研究报告- 零售  亿邦动力网",
-   "tags": [
-    "消费者",
-    "种草"
-   ]
-  },
-  {
-   "id": "n27e7ed38f4",
-   "category": "消费者",
-   "company": "",
-   "title": "三大环节实操干货、五大前瞻趋势点，2023年流量营销避坑指南请查收 - CBNData-第一财经商业数据中心",
-   "source": "CBNData-第一财经商业数据中心",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNYjNhR25vRFVmVlBmTTM3ZG1uOTYxYmhMZjB0blhtRU4tWWE2bmF3RnVSdnNtMGZiUFl6Tm1meFNnUEwzMUl4TDFSSDlsdUkzVFNrNA?oc=5",
-   "date": "2023-02-15",
-   "summary": "三大环节实操干货、五大前瞻趋势点，2023年流量营销避坑指南请查收  CBNData-第一财经商业数据中心",
-   "body": "三大环节实操干货、五大前瞻趋势点，2023年流量营销避坑指南请查收  CBNData-第一财经商业数据中心",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "ne096a726dd",
-   "category": "竞品",
-   "company": "",
-   "title": "2026湾企请开唛钛动科技薛嘉琪：湾区品牌精准触达全球消费者 - 21财经",
-   "source": "21财经",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTVUxejJtYUpTT2xydzBYaUlwcmh2R1BSUU1xZEZ0ZEVCWE1LYWE5eGt0dG8wUFhwUzkzTDhBVWEtdl9PLUN6Rm9mTXZpeHd1OUlhVDRLTFBEeklhMjFKQjQzRFBWb3pwOXpIRzFycWx5dC00U2hHenBZU2IxSTR5d242OF9Ya1FmSWFBcWFvUQ?oc=5",
-   "date": "2026-11-03",
-   "summary": "2026湾企请开唛钛动科技薛嘉琪：湾区品牌精准触达全球消费者  21财经",
-   "body": "2026湾企请开唛钛动科技薛嘉琪：湾区品牌精准触达全球消费者  21财经",
-   "tags": [
-    "竞品"
-   ]
-  },
-  {
-   "id": "nc0aa5a1f9c",
-   "category": "竞品",
-   "company": "",
-   "title": "钛动科技把广告资产风控做成增长的底线工程 - 人工智能",
-   "source": "人工智能",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9FMFYwSXdTemRsMno0NHhEa2xIU25fZ0tfYUphR0c4YkFkZmFzR3hYNE1DZWljY1hOdkZsczRSdmhRX0hUeDU5X2F5YjFCazc5NXc?oc=5",
-   "date": "2026-11-03",
-   "summary": "钛动科技把广告资产风控做成增长的底线工程  人工智能",
-   "body": "钛动科技把广告资产风控做成增长的底线工程  人工智能",
-   "tags": [
-    "竞品"
-   ]
-  },
-  {
-   "id": "n6778eeed66",
-   "category": "竞品",
-   "company": "",
-   "title": "钛动科技发布营销智能体Navos Pro，尝试把AI接入出海营销流程|跨境电商|广州市|Agent|广东省|数据_手机新浪网 - 新浪网",
-   "source": "新浪网",
-   "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQQkxrSkVpNFNJMFNONFZncTlkdFkwWUxMaXNKRzFKMU1vZXFVR3VZbU1WRjd1QjlVRWhDUVJUbl9IZDRmcDJUMHQ2X1gtZzQtcUlmRkdRbm45Y2Zzb1doMDR4WW1aYktBZklHeDFVVU53XzlDRmZ5dVNndlppUzk1bHZyVTRmS0QxcjlpZ3N5SXg5YVdOQ3ZKbFV0RjB5cDhfWHFZU1RQelN4VXI0N3c3QkFkOE5nRzI0Qms3NFlwWUFud0xRTjU4UXptbWtLZkZ1X0hxbDg1el84aUlFQVJnbDJwbEV2OFVHcEZtdWh5OW9GTDQya1A1d2RpOWpHOHo3aHdBaS0yZW9ublk5b290am85aEU5dHhkM2tocHZieXZoWENMV2tCT2lOenI3cjg?oc=5",
-   "date": "2026-10-23",
-   "summary": "钛动科技发布营销智能体Navos Pro，尝试把AI接入出海营销流程|跨境电商|广州市|Agent|广东省|数据_手机新浪网  新浪网",
-   "body": "钛动科技发布营销智能体Navos Pro，尝试把AI接入出海营销流程|跨境电商|广州市|Agent|广东省|数据_手机新浪网  新浪网",
-   "tags": [
-    "竞品",
-    "出海",
-    "Agent"
-   ]
-  },
-  {
-   "id": "n1ac816821c",
-   "category": "行业",
-   "company": "",
-   "title": "爱分析:《2025年AIGC应用实践报告》 - 发现报告",
-   "source": "发现报告",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1FVFZxd3diQzVOenVRZ2tCLWpObjd2aWRFZ2ZuZ0U5Ykh4OS1vLWFCTU1hRVYyT0YzN3Y1RWFWd1RzM05qWDhsYzdJYWsxWmp5?oc=5",
-   "date": "2025-05-05",
-   "summary": "爱分析:《2025年AIGC应用实践报告》  发现报告",
-   "body": "爱分析:《2025年AIGC应用实践报告》  发现报告",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "n4ec1a82a33",
-   "category": "行业",
-   "company": "",
-   "title": "重磅发布｜NEXGROW汽车AIGC平台上线，一键生成专业汽车营销视频 - 中华网",
-   "source": "中华网",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9MT29vRzBVTVMtRU5hdmJIcEk2VHRoRWNEbVBoSzJHVXVOX0Q0NFZMVk53bE9rc3U3c3JLVlNzS0huSTZZdWVCcGNCOHpZUVVjaXVvWXVSUmctcl9hRncxbHp1Rk05OVBPUzFYQVdWOTF3Zl81UUE?oc=5",
-   "date": "2026-04-20",
-   "summary": "重磅发布｜NEXGROW汽车AIGC平台上线，一键生成专业汽车营销视频  中华网",
-   "body": "重磅发布｜NEXGROW汽车AIGC平台上线，一键生成专业汽车营销视频  中华网",
-   "tags": [
-    "行业"
    ]
   }
  ]
