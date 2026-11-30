@@ -1,10 +1,151 @@
 {
  "meta": {
-  "generated": "2026-11-29",
+  "generated": "2026-11-30",
   "origin": "ingest.py · Google News RSS",
-  "note": "新增 17 条，合计 400 条"
+  "note": "新增 10 条，合计 400 条"
  },
  "items": [
+  {
+   "id": "ne75c33fd73",
+   "category": "竞品",
+   "company": "",
+   "title": "南方财经全媒体集团 郑康喜,魏彤 2026-11-24 22:21:21 - 南方财经",
+   "source": "南方财经",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9RSDNhQnVDLUF4UGR0eEFqdHZKZDJ5aERhQklYWUhVOUp2TXRmdldnWWF0VmNRZ0tXTFhURlkzdDRrUWowTllyT0JRRG1IbHRPcXRZS1EwaFBPb3ZZd0JaMGZWRTNGLTA?oc=5",
+   "date": "2026-11-24",
+   "summary": "南方财经全媒体集团 郑康喜,魏彤 2026-11-24 22:21:21  南方财经",
+   "body": "南方财经全媒体集团 郑康喜,魏彤 2026-11-24 22:21:21  南方财经",
+   "tags": [
+    "竞品"
+   ]
+  },
+  {
+   "id": "nc9746f691c",
+   "category": "行业",
+   "company": "",
+   "title": "谷歌打造「AI红果机」 把你的生活拍成24小时不间断播放的爆款剧 - 36Kr",
+   "source": "36Kr",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1ieldCNWpUNW5JcnBLSFR5UUlmU2Vnd3FQd0ZoaWtsMFZDeW05aDRIUTBtU3pFRllweHN2WmhpS2Q5SC1tSXNHbHEtM2JJWmdKVmtR?oc=5",
+   "date": "2026-11-29",
+   "summary": "谷歌打造「AI红果机」 把你的生活拍成24小时不间断播放的爆款剧  36Kr",
+   "body": "谷歌打造「AI红果机」 把你的生活拍成24小时不间断播放的爆款剧  36Kr",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "n42f433fa9d",
+   "category": "政策",
+   "company": "",
+   "title": "TikTok 广告诈骗政策削减即时封禁，投诉激增 - remio",
+   "source": "remio",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYTdDcld2RHIxcUkzUjVUbTFGcVV0SDB4aktXdjlBWU1DVENxNVFad0JSdV9GTGd1Tk9uTVI0ZjY1OS1nYWdsZmo5b0VnMm5pWXVkS2dlVk9MbzVJSWIwTFo2clE0eTFKZjNrcEFSRGU0MWViVHFtRElqVlI5Y1hjb0N6d0NVRWZUbFlfQ3Y2T3hjWUM4OXFKZThB?oc=5",
+   "date": "2026-10-10",
+   "summary": "TikTok 广告诈骗政策削减即时封禁，投诉激增  remio",
+   "body": "TikTok 广告诈骗政策削减即时封禁，投诉激增  remio",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n0862352615",
+   "category": "政策",
+   "company": "",
+   "title": "亚马逊秘密打造全球商品数据库，意在围堵AI购物代理、守住广告收入 - 华尔街见闻",
+   "source": "华尔街见闻",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1tZjBtZ2RXbVJuMnhnVmJUVFNhbmhLbGF2T05ybzQ4NDlBUnI2MVdEeHhqQ0xZbnduOE9Qa3lRdTliTDY2WWdhVGNKZjgxLTdNSFU4?oc=5",
+   "date": "2026-11-13",
+   "summary": "亚马逊秘密打造全球商品数据库，意在围堵AI购物代理、守住广告收入  华尔街见闻",
+   "body": "亚马逊秘密打造全球商品数据库，意在围堵AI购物代理、守住广告收入  华尔街见闻",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "nc728d34c74",
+   "category": "政策",
+   "company": "",
+   "title": "亚马逊与Meta磋商解除Muse封锁广告与搜索成核心分歧- AI - 亿邦动力",
+   "source": "亿邦动力",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mQUNPemlKTE96eXVsbGxVSV9Ca1daS1hweUtQb19QUTYxR0NXdHZRWFFobko1LVZ3U3AzZzZzel9WVXpGbzhpWWg1MllieWpkU3JzMmZB?oc=5",
+   "date": "2026-11-26",
+   "summary": "亚马逊与Meta磋商解除Muse封锁广告与搜索成核心分歧- AI  亿邦动力",
+   "body": "亚马逊与Meta磋商解除Muse封锁广告与搜索成核心分歧- AI  亿邦动力",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n77612e204d",
+   "category": "政策",
+   "company": "",
+   "title": "亚马逊与Meta谈判，考虑开放Muse AI代理购物 - AIBase",
+   "source": "AIBase",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE13eWRMenlKcHZhMDdiTkVZa01CY1BNaXNKWnYtT2lQdEhHVi1sTk1hMTZBSklDb3RPcElfZ2w0V05McUZaa0RMQWVxa0o2UQ?oc=5",
+   "date": "2026-11-26",
+   "summary": "亚马逊与Meta谈判，考虑开放Muse AI代理购物  AIBase",
+   "body": "亚马逊与Meta谈判，考虑开放Muse AI代理购物  AIBase",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n12e933c778",
+   "category": "客户",
+   "company": "",
+   "title": "拆解钛动科技：一家毛利超 80% 的AI营销科技公司 - Sohu",
+   "source": "Sohu",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5veTNlN0FQRGtPbzRvY2hEaU0xNFVWXzZCTUxoaVRKQlowaHd6NDRtY2NucG5uU1B5UDhPb2RXUXdsci01ZEFtYjZ1dGdHaFZ6Y21fRnpB?oc=5",
+   "date": "2026-11-29",
+   "summary": "拆解钛动科技：一家毛利超 80% 的AI营销科技公司  Sohu",
+   "body": "拆解钛动科技：一家毛利超 80% 的AI营销科技公司  Sohu",
+   "tags": [
+    "客户"
+   ]
+  },
+  {
+   "id": "n1b01ec0719",
+   "category": "消费者",
+   "company": "",
+   "title": "凯度:《一本大家看懂小红书IP的使用说明》 - 发现报告",
+   "source": "发现报告",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5aTjZ2eXZzeHFkZFhsQzNYUmNRN19nNXRGR1ZxOVJTUkxld05sRWNkanpuX01aazYzb0NhNE5vdm5NMHRKcE5SQjZBMk01VkFR?oc=5",
+   "date": "2026-11-28",
+   "summary": "凯度:《一本大家看懂小红书IP的使用说明》  发现报告",
+   "body": "凯度:《一本大家看懂小红书IP的使用说明》  发现报告",
+   "tags": [
+    "消费者"
+   ]
+  },
+  {
+   "id": "n570d6d3220",
+   "category": "消费者",
+   "company": "",
+   "title": "小红书双11报告解读：消费趋势变化中，商家有哪些新机会？ - 新浪财经",
+   "source": "新浪财经",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iaG1VRzNJMXYwNWI0RU9SUjVRRzNGb2dLVWhXNkpkX3d5Z0tnRmxPcTh5WngwMHJXclJKSnNsdTN6SUFFRDJjcFd5OXF1UkZEY0lKZ21Kcmpid19CSTRLZXVGaEVseTBFY2FqRzVTbG05ejZWdWtqMjVHNXhwTUE?oc=5",
+   "date": "2026-11-27",
+   "summary": "小红书双11报告解读：消费趋势变化中，商家有哪些新机会？  新浪财经",
+   "body": "小红书双11报告解读：消费趋势变化中，商家有哪些新机会？  新浪财经",
+   "tags": [
+    "消费者"
+   ]
+  },
+  {
+   "id": "n4d08e070bf",
+   "category": "消费者",
+   "company": "",
+   "title": "直播电商为厨具产业带打开新增量，近6亿单商品在抖音电商售出 - 新浪财经",
+   "source": "新浪财经",
+   "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOTFBHckt4cWpRY0QxN01SQ0t0eG1Nb3NadXVReW5NUU1CcVFNcGluWTl3OFJlRkM4dC0tYUR0VXQ4Rm1iR05mdDlHS21MRlVyUHAwS29MUTMyWHFnNDhkR1FTVmJRUmlBd1RZTWllV2puNmpRWmNERnVSNWp6ZDJnOHNtNW41ZFoteGotb3p3clNKYXBoZDVXYS1JOHBQT09QbGVGc29aMnZpTUQtV0I0SWtVTWtiLUVfLXhsTmhyQ1RXX0Fxb3NhanhzWTVjVEZrYW1iXzIwaUM4QU5DN0V5amZrcmtvckFDMlJoS3Z4OEdNYjV4elhQakhpN3pGVG84Y3dvU2x0ZnlJWG5wOFZkWW9MclNfd1Job05XeVBnTDhzaGdXSXJjRk1LLXlaaWMyd3N6ekNwMmlqWnR2SE9Sc3J1SnBBWUJTZWJn?oc=5",
+   "date": "2026-11-25",
+   "summary": "直播电商为厨具产业带打开新增量，近6亿单商品在抖音电商售出  新浪财经",
+   "body": "直播电商为厨具产业带打开新增量，近6亿单商品在抖音电商售出  新浪财经",
+   "tags": [
+    "消费者",
+    "直播"
+   ]
+  },
   {
    "id": "n6dd1006631",
    "category": "竞品",
@@ -5595,148 +5736,6 @@
    "body": "谁在 ChatGPT 上投广告？ChatGPT 和 Claude 又在哪投广告？  智源社区",
    "tags": [
     "行业"
-   ]
-  },
-  {
-   "id": "nd193acd5d8",
-   "category": "行业",
-   "company": "",
-   "title": "大摩详解“AI时代的广告业”：从注意力争夺到交易闭环 - 华尔街见闻",
-   "source": "华尔街见闻",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9LcWZEdTJkZklWSlE0eHRjdTczTjJlSEJpc2d6bnE3THJ5cmJMNzZFRzExV2xNUXpFZjJGeU9NTElRaHpyMWxjTW91aGdQYTZCNVlz?oc=5",
-   "date": "2026-09-22",
-   "summary": "大摩详解“AI时代的广告业”：从注意力争夺到交易闭环  华尔街见闻",
-   "body": "大摩详解“AI时代的广告业”：从注意力争夺到交易闭环  华尔街见闻",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "nee04b86c12",
-   "category": "行业",
-   "company": "",
-   "title": "AI智能体赋能广告行业：创意素材生成解决方案实践 - Amazon Web Services (AWS)",
-   "source": "Amazon Web Services (AWS)",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVHdMVGQ2QlQ1MVg3MzJRRy0tOGZsYzFEUVVfb05RQmZmLTdzQTQ1bndoMDRnYUVqUVc3YTVYZU1wUXJydXdORmt0cWhJYkpGR3NCQkF1cVRULUlvSFR2cHZoMjhrdjBmdTZGa1JzR2R4Y0hRSzFXZVBpOGhyRGg0QjJWN1NUaUJJLVZOU1ppV0ROM2htSTI0eXRldXhJNWhTYnRCSmJPRENTSDlVWjRrRUhPS1dsQ3hQdGduTVpFUF9pWTg?oc=5",
-   "date": "2026-01-07",
-   "summary": "AI智能体赋能广告行业：创意素材生成解决方案实践  Amazon Web Services (AWS)",
-   "body": "AI智能体赋能广告行业：创意素材生成解决方案实践  Amazon Web Services (AWS)",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "n440c5c6621",
-   "category": "政策",
-   "company": "",
-   "title": "2026年Q4旺季洞察：POD平台费率演变与履约节奏的7大关键信号 - 全球定制网",
-   "source": "全球定制网",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9kcnpaSmVmeUtUaG9RUWRNd1lpQTNUbnF0LUxpUS1DWHBtTXRMdDhMeVk2TG5CLWl0QzFUajdMQWRqd195RzZpNFdFQXhsdw?oc=5",
-   "date": "2026-11-02",
-   "summary": "2026年Q4旺季洞察：POD平台费率演变与履约节奏的7大关键信号  全球定制网",
-   "body": "2026年Q4旺季洞察：POD平台费率演变与履约节奏的7大关键信号  全球定制网",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "nd60e7639f8",
-   "category": "政策",
-   "company": "",
-   "title": "TikTok Shop美区调整退货规则；eBay或将被收购；ChatGPT拓展广告业务丨跨境电商周报 - 亿邦动力网",
-   "source": "亿邦动力网",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkRFB5VU03cjNmTTZHdzN4d25sbmpXZl9RR0hxRVE2WWt6UkVTNFg3Y05MNmx4VmFDVnEtUkRaZXo2NHpoNXFCci1XWmducENIMVJ5eWd3?oc=5",
-   "date": "2026-05-10",
-   "summary": "TikTok Shop美区调整退货规则；eBay或将被收购；ChatGPT拓展广告业务丨跨境电商周报  亿邦动力网",
-   "body": "TikTok Shop美区调整退货规则；eBay或将被收购；ChatGPT拓展广告业务丨跨境电商周报  亿邦动力网",
-   "tags": [
-    "政策",
-    "收购"
-   ]
-  },
-  {
-   "id": "n0cc9acc345",
-   "category": "政策",
-   "company": "",
-   "title": "Meta呼吁AI广告标识按风险分级披露：捏造专家与虚构背书应直接拒审 - 全球定制网",
-   "source": "全球定制网",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9nZ2gwQUg1VllqMmp0bjZReGd3cmJOenNORGF6RGM0dFBlWUExMVFjbDFUS3I4Tkg1QnI0c0lTeGxINGt2VHdFam9ZT21IZw?oc=5",
-   "date": "2026-11-04",
-   "summary": "Meta呼吁AI广告标识按风险分级披露：捏造专家与虚构背书应直接拒审  全球定制网",
-   "body": "Meta呼吁AI广告标识按风险分级披露：捏造专家与虚构背书应直接拒审  全球定制网",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "n2ec22d6a4d",
-   "category": "政策",
-   "company": "",
-   "title": "AI带来广告业务分化：Meta广告收入增长26%，谷歌搜索仅增12% - 光通信Pro",
-   "source": "光通信Pro",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1LLTdmUElScnBrMVkzV21SQVlXbllPNHdocGN1VTZORmJodzNHbG45UmVMY3VpMVRwOEJLajJVWGhLZy1fR1E4X3lsbjJyb04ycjVyVWdpWQ?oc=5",
-   "date": "2026-11-02",
-   "summary": "AI带来广告业务分化：Meta广告收入增长26%，谷歌搜索仅增12%  光通信Pro",
-   "body": "AI带来广告业务分化：Meta广告收入增长26%，谷歌搜索仅增12%  光通信Pro",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "n4b0fb25c60",
-   "category": "政策",
-   "company": "",
-   "title": "谷歌调整K-12教育AI政策：Gemini、搜索等服务默认关闭 - 新浪网",
-   "source": "新浪网",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMRmVHcUNqV2FJSDRjZUxpRzVFdmRVNEkzRWRHcEcxaENBSkNPSkRDTWU1anBzNVdNbllWWktOeHl3T1ZVa0VaNXVRMHZkaUJHbHA5ODFYcHRPSnl2Q3FBbFBUcXhVOHl0S2ZnUTZtRW4?oc=5",
-   "date": "2026-11-03",
-   "summary": "谷歌调整K-12教育AI政策：Gemini、搜索等服务默认关闭  新浪网",
-   "body": "谷歌调整K-12教育AI政策：Gemini、搜索等服务默认关闭  新浪网",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "ne358273f8f",
-   "category": "政策",
-   "company": "",
-   "title": "Google Ads 政府文件政策更新（2026 年 10 月） - ALM Corp",
-   "source": "ALM Corp",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZW11QlltWnZZU013ZW1CSXI5M192Vy1iSS1iT0ZacjNXQjdURmtsNlZKX09CUjQyR0VscGh1cmlsS3hPXzUxNFdLaXBfb1JFa0YyRFJUcFdSNlFsMy1lV0tlSWxWQkE3WThORFFCbXFmNlhjWUJXeU9CWkhaVnpvZFJuVTlFRHI2WDZsdV9iVUR4a3Y1ZFFodFZUZ1lVTjlJ?oc=5",
-   "date": "2026-09-06",
-   "summary": "Google Ads 政府文件政策更新（2026 年 10 月）  ALM Corp",
-   "body": "Google Ads 政府文件政策更新（2026 年 10 月）  ALM Corp",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "n55d8eb50d6",
-   "category": "政策",
-   "company": "",
-   "title": "韩国向境外公司发出概率披露预通知；Google Ads释放新信号｜Enjoy出海政策周报 - Enjoy出海",
-   "source": "Enjoy出海",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lZ2RlMk1qWnUzOHh0bElJQjF6M2ZaQXpJTGtGZFJYcnVvU29vcl9CNkt0VHdZOW5VcEpwMFNjUGV6dEI3QzlzUVhINGZCanBHNXZTMVRYX3FiZw?oc=5",
-   "date": "2026-09-15",
-   "summary": "韩国向境外公司发出概率披露预通知；Google Ads释放新信号｜Enjoy出海政策周报  Enjoy出海",
-   "body": "韩国向境外公司发出概率披露预通知；Google Ads释放新信号｜Enjoy出海政策周报  Enjoy出海",
-   "tags": [
-    "政策",
-    "出海"
-   ]
-  },
-  {
-   "id": "n26ada80a00",
-   "category": "政策",
-   "company": "",
-   "title": "美参议员：AI竞赛已进入关键窗口期 必须防止中国赶超 - 美国之音",
-   "source": "美国之音",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbTRwUE9kU09NRmMtaFJnbjMwc1pZLWdVZkxwa0J2cExLTENzQzY2M3BHN0ZqalN0NnNFbnRSbHZSaGd2RGxWOTc3S3JpQzlNUlA3SnZiQnlqczctQXFreG9RRnIyMmh2WUtmV2I1cHdCYmJfQWNTcUVLeFhQVnlNLXlFOU1XNDVHaWU5MC1MdWZrWnNQa05MZFNjbXRMdHlJbEFRdEpyNnA1TEo4M0JCY2RJRVUwOERlOElHM3pwMzc4ZllHNHpJNHdkMXJ3bHVkbnfSAdQBQVVfeXFMUFotdUI4MExLY2xuTGpPR05kUThkMlZUZGNnNjN0bk1UMkFmRkdaMmRlblpldG4zYS1NcW1rT0FrSWZ2ODNKTG9UU3JLYktBYkVMajRZTG1BbEdmOUpMcjlrRlVkUHJjQmFrcEtzSEtjMXRmZEVnU3BvaFVjeXRJRXBlbzlYYnpNTVRRR3FLcTQ2cDZVbUhqcHg0WTFVanNNTVdjUnhJV2ZBczJ2WWNTWTFXMjNkdk9CSWJzSHF6UlIwaExCNWhZN3c1U2hpZmRpSmlNRFI?oc=5",
-   "date": "2025-12-04",
-   "summary": "美参议员：AI竞赛已进入关键窗口期 必须防止中国赶超  美国之音",
-   "body": "美参议员：AI竞赛已进入关键窗口期 必须防止中国赶超  美国之音",
-   "tags": [
-    "政策"
    ]
   }
  ]
