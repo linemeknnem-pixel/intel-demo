@@ -1,11 +1,282 @@
 /* 自动生成 by scripts/ingest.py —— 请勿手改 */
 window.KB_DATA = {
  "meta": {
-  "generated": "2026-11-30",
+  "generated": "2026-12-01",
   "origin": "ingest.py · Google News RSS",
-  "note": "新增 10 条，合计 400 条"
+  "note": "新增 19 条，合计 400 条"
  },
  "items": [
+  {
+   "id": "n49e265dea6",
+   "category": "竞品",
+   "company": "",
+   "title": "特赞内容数据资产管理（DAM）， 多场景赋能内容工程 - 美通社",
+   "source": "美通社",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBlejZSajZIYi13c1FPdGY1THRmVlFsUXpKeVQ1aUhjWXdYM2VfMkdXQmllbGs5dTlQYW1vazdpSUtlb290TEVPcklMRUlncDN3RXladDlmYw?oc=5",
+   "date": "2021-03-20",
+   "summary": "特赞内容数据资产管理（DAM）， 多场景赋能内容工程  美通社",
+   "body": "特赞内容数据资产管理（DAM）， 多场景赋能内容工程  美通社",
+   "tags": [
+    "竞品",
+    "DAM"
+   ]
+  },
+  {
+   "id": "n0f72e73980",
+   "category": "竞品",
+   "company": "",
+   "title": "钛动科技 × 腾讯云达成战略合作，用AI打开企业全球增长新空间 - 凤凰网",
+   "source": "凤凰网",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wVHRKQXdVWVUyQjd5d2wxVnNsZTZEMmM3dEtjVzBXcFQ2RVpvUGs1SV9GR2wzYlQ5cmxjWldJcnU1Wk43NW13aGZSbXc3U3c?oc=5",
+   "date": "2026-11-30",
+   "summary": "钛动科技 × 腾讯云达成战略合作，用AI打开企业全球增长新空间  凤凰网",
+   "body": "钛动科技 × 腾讯云达成战略合作，用AI打开企业全球增长新空间  凤凰网",
+   "tags": [
+    "竞品"
+   ]
+  },
+  {
+   "id": "n6a8fc00dfb",
+   "category": "竞品",
+   "company": "",
+   "title": "钛动科技与腾讯云达成战略合作，将共同推动AI赋能企业增长 - 东方财富",
+   "source": "东方财富",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE42ZTB5MmpOa2M5ZG4zVU9adTliUnZfemhLa1ZqaHNZcXZFMUUtdmJScEhnWEEwZHdGX3UzM2V6Tkt0U2piQ21pN3N3THp6STI1Y09vQnNZc0lEYTNrbHYwMQ?oc=5",
+   "date": "2026-11-27",
+   "summary": "钛动科技与腾讯云达成战略合作，将共同推动AI赋能企业增长  东方财富",
+   "body": "钛动科技与腾讯云达成战略合作，将共同推动AI赋能企业增长  东方财富",
+   "tags": [
+    "竞品"
+   ]
+  },
+  {
+   "id": "n2ba0686f57",
+   "category": "竞品",
+   "company": "",
+   "title": "钛动科技×腾讯云达成战略合作，用AI打开企业全球增长新空间 - huacheng.gz-cmc.com",
+   "source": "huacheng.gz-cmc.com",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQ2lnemRCVFdSLU8zNDAwcnlxaDYyeDlURWVUWW93X3d2WVR2V3M4RFJNSEZyVktndmY3aFE4Q2NqTlVnOGdRb3NsSjQtTlE5LU5BMUxCaDVHQ1dYQVZuZ1ZPcTJUYTktQm1PUmJVV1Via2x2Y1QtbDU0dUpnMzZHa3daMGNFVU00anc?oc=5",
+   "date": "2026-11-27",
+   "summary": "钛动科技×腾讯云达成战略合作，用AI打开企业全球增长新空间  huacheng.gz-cmc.com",
+   "body": "钛动科技×腾讯云达成战略合作，用AI打开企业全球增长新空间  huacheng.gz-cmc.com",
+   "tags": [
+    "竞品"
+   ]
+  },
+  {
+   "id": "nc151c172e0",
+   "category": "行业",
+   "company": "",
+   "title": "《2026 AI重构下的社交媒体营销趋势报告》发布 | 第十届社交媒体风向大会 - 中华网",
+   "source": "中华网",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9oVlBwcGpDQ3F1eW04ODg4Nm5Ya1JKVkp6TFFvZ3RXWTNPQWFaSU53c09NdklET2NYRTVRSlpqREhUcU81THF0N2s3TmlIZGVSMnB4ZDQyNHhEZ1BuRUE?oc=5",
+   "date": "2026-05-26",
+   "summary": "《2026 AI重构下的社交媒体营销趋势报告》发布 | 第十届社交媒体风向大会  中华网",
+   "body": "《2026 AI重构下的社交媒体营销趋势报告》发布 | 第十届社交媒体风向大会  中华网",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "n0d13b22133",
+   "category": "行业",
+   "company": "",
+   "title": "【营销周报】先收藏！50+ 篇报告干货，开启 2026 - SocialBeta",
+   "source": "SocialBeta",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9pTk03OGE5WTBqektMRmxneFpCQlgtb21kNllDZVpYLXZibFpRYWg2SUdlbUJIcGlTR1dPRTdsMHVzOWp5TU9NWXR4SWcwUQ?oc=5",
+   "date": "2026-02-26",
+   "summary": "【营销周报】先收藏！50+ 篇报告干货，开启 2026  SocialBeta",
+   "body": "【营销周报】先收藏！50+ 篇报告干货，开启 2026  SocialBeta",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "n289d68f527",
+   "category": "行业",
+   "company": "",
+   "title": "AI广告信任危机：从透明标识到可解释推荐的工程实践 - CSDN",
+   "source": "CSDN",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OaEpRY3pvZ0gxallkTVRnY3MzdEhJU0wwT2oweThFUmhWbmJ5aEpWVk9jRFlNQ0U0cGlzRHRLVGdTNFhJNVQxNDU0MWNGQjNWN1AxbzBDa0syamN0eHN0MA?oc=5",
+   "date": "2026-11-29",
+   "summary": "AI广告信任危机：从透明标识到可解释推荐的工程实践  CSDN",
+   "body": "AI广告信任危机：从透明标识到可解释推荐的工程实践  CSDN",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "n28137e4bc9",
+   "category": "行业",
+   "company": "",
+   "title": "谷歌正在打造一台「AI 红果机」，把你的生活拍成24小时播放的爆款剧 - 36Kr",
+   "source": "36Kr",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1nMlBIMTQ5VkoxSTVtSl92SU95OHB1WlBaTlpuMVM5enZ2THA1WU0ycWk4UVQ2VnB4M2dJQUdsN25aLUNiUHRkcElqcGlnckU?oc=5",
+   "date": "2026-11-30",
+   "summary": "谷歌正在打造一台「AI 红果机」，把你的生活拍成24小时播放的爆款剧  36Kr",
+   "body": "谷歌正在打造一台「AI 红果机」，把你的生活拍成24小时播放的爆款剧  36Kr",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "n39a1be9e7e",
+   "category": "政策",
+   "company": "",
+   "title": "年中促爆品清单来了！TikTok Shop美区跨境POP商家直播拍卖选品攻略 - 雨果跨境",
+   "source": "雨果跨境",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB2X0o2TENMZ2NyLXdNX0RKZ1lNTXotdWlzTm1XbTRZdldDc2ptWEQ0bndjVXlGbUk3cXJiRTl0Q3ZvSl9SLXB5bjcwek0?oc=5",
+   "date": "2026-06-18",
+   "summary": "年中促爆品清单来了！TikTok Shop美区跨境POP商家直播拍卖选品攻略  雨果跨境",
+   "body": "年中促爆品清单来了！TikTok Shop美区跨境POP商家直播拍卖选品攻略  雨果跨境",
+   "tags": [
+    "政策",
+    "直播"
+   ]
+  },
+  {
+   "id": "n983c464a02",
+   "category": "政策",
+   "company": "",
+   "title": "Meta利用Instagram令其Muse个人AI代理推动广告业务美股US Stocks Quote - 外围新闻内容Golbal News Content - AAstocks",
+   "source": "AAstocks",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaVpUWWFzTk5fdmFNMDVyMUE4c2FDMUNJa0VFdzJ3ZnNoc09zNURJV1g3RlBJcm1VWHc0QkJ4bFQ3by1oWldKeGlnWmtoZGJ1UDVjMnhIMXFySDVNWFc4VzVKdEt2UnFCeW9zTnhlQlBxQXlnbWg3OHpTUEJseERYMmNwZ01VYUt2?oc=5",
+   "date": "2026-11-25",
+   "summary": "Meta利用Instagram令其Muse个人AI代理推动广告业务美股US Stocks Quote - 外围新闻内容Golbal News Content  AAstocks",
+   "body": "Meta利用Instagram令其Muse个人AI代理推动广告业务美股US Stocks Quote - 外围新闻内容Golbal News Content  AAstocks",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n2ec22d6a4d",
+   "category": "政策",
+   "company": "",
+   "title": "AI带来广告业务分化：Meta广告收入增长26%，谷歌搜索仅增12% - 光通信Pro",
+   "source": "光通信Pro",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1LLTdmUElScnBrMVkzV21SQVlXbllPNHdocGN1VTZORmJodzNHbG45UmVMY3VpMVRwOEJLajJVWGhLZy1fR1E4X3lsbjJyb04ycjVyVWdpWQ?oc=5",
+   "date": "2026-11-02",
+   "summary": "AI带来广告业务分化：Meta广告收入增长26%，谷歌搜索仅增12%  光通信Pro",
+   "body": "AI带来广告业务分化：Meta广告收入增长26%，谷歌搜索仅增12%  光通信Pro",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "na1d2f54013",
+   "category": "政策",
+   "company": "",
+   "title": "Google撤回争议性AI训练政策用户搜索历史可与AI训练数据脱钩- Google 谷歌 - cnBeta.COM",
+   "source": "cnBeta.COM",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lY2hoNVB6cFlaRi1ISFZYVkNEUlM4M05oRjlSbDlpREVINjRlNnY0VXZWTTNYQ1JZUWtHcUZCbGRVanM1Nl85MHo3cnFIYzZBemtpYUJBR241amZJNmxrLQ?oc=5",
+   "date": "2026-11-30",
+   "summary": "Google撤回争议性AI训练政策用户搜索历史可与AI训练数据脱钩- Google 谷歌  cnBeta.COM",
+   "body": "Google撤回争议性AI训练政策用户搜索历史可与AI训练数据脱钩- Google 谷歌  cnBeta.COM",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n4171dddfeb",
+   "category": "政策",
+   "company": "",
+   "title": "谷歌撤回争议AI训练政策 搜索历史可单独关闭 - www.itsdw.cn",
+   "source": "www.itsdw.cn",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE44UWRDUEhWV2xGbnRnNnN3dXNla3FyS1JTMnpTb29NbGJtZnlVQjg5R0dFaEdNcFhKcERqYzV0VTRZX3R1dTdiU2p0UHQ?oc=5",
+   "date": "2026-11-30",
+   "summary": "谷歌撤回争议AI训练政策 搜索历史可单独关闭  www.itsdw.cn",
+   "body": "谷歌撤回争议AI训练政策 搜索历史可单独关闭  www.itsdw.cn",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n55d8eb50d6",
+   "category": "政策",
+   "company": "",
+   "title": "韩国向境外公司发出概率披露预通知；Google Ads释放新信号｜Enjoy出海政策周报 - Enjoy出海",
+   "source": "Enjoy出海",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9lZ2RlMk1qWnUzOHh0bElJQjF6M2ZaQXpJTGtGZFJYcnVvU29vcl9CNkt0VHdZOW5VcEpwMFNjUGV6dEI3QzlzUVhINGZCanBHNXZTMVRYX3FiZw?oc=5",
+   "date": "2026-09-15",
+   "summary": "韩国向境外公司发出概率披露预通知；Google Ads释放新信号｜Enjoy出海政策周报  Enjoy出海",
+   "body": "韩国向境外公司发出概率披露预通知；Google Ads释放新信号｜Enjoy出海政策周报  Enjoy出海",
+   "tags": [
+    "政策",
+    "出海"
+   ]
+  },
+  {
+   "id": "n222198c3e8",
+   "category": "客户",
+   "company": "",
+   "title": "拆解钛动科技：一家毛利超 80% 的AI营销科技公司 - 凤凰网财经",
+   "source": "凤凰网财经",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9GVWFKMHkwdFlPZ1RVckNvd2dYVzBDbXE1eWdSY3lLb2ZYOG5pOV9RazlLRFlBYlZpTmFEZHk4TWF4ZmlGVkt2VDBlc3dvSVlJ?oc=5",
+   "date": "2026-11-29",
+   "summary": "拆解钛动科技：一家毛利超 80% 的AI营销科技公司  凤凰网财经",
+   "body": "拆解钛动科技：一家毛利超 80% 的AI营销科技公司  凤凰网财经",
+   "tags": [
+    "客户"
+   ]
+  },
+  {
+   "id": "n15b0aa21f2",
+   "category": "客户",
+   "company": "",
+   "title": "AI硬件出海，别当“背景板”，GTC2026 Shanghai「AI硬件专区」邀你占位 - 品玩",
+   "source": "品玩",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1YTk9Vd2RNdFlmUW02Y1FWTVhzWkZ0RU9hWWNiYklTOHREenB3bHh3eVlmS3ByS1Q1RGYzS3ZOZGYxejNEcGN2aA?oc=5",
+   "date": "2026-11-02",
+   "summary": "AI硬件出海，别当“背景板”，GTC2026 Shanghai「AI硬件专区」邀你占位  品玩",
+   "body": "AI硬件出海，别当“背景板”，GTC2026 Shanghai「AI硬件专区」邀你占位  品玩",
+   "tags": [
+    "客户",
+    "出海"
+   ]
+  },
+  {
+   "id": "n137b5fe688",
+   "category": "客户",
+   "company": "",
+   "title": "【回放】全球化品牌的精细化运营与增长破局之道 - 雨果跨境",
+   "source": "雨果跨境",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9TRFp6S2ZfMVRLN3dtbExnc1FKU2NyYVJ1STJRZ2dDbW9USjJnemp6dW84WEdEbmdfUUJBZHpuQ21LQmJDSlVXSWtR?oc=5",
+   "date": "2026-09-28",
+   "summary": "【回放】全球化品牌的精细化运营与增长破局之道  雨果跨境",
+   "body": "【回放】全球化品牌的精细化运营与增长破局之道  雨果跨境",
+   "tags": [
+    "客户"
+   ]
+  },
+  {
+   "id": "n0f834dd101",
+   "category": "消费者",
+   "company": "",
+   "title": "从流量到增量：抖音生活服务重塑酒店与目的地文旅增长新逻辑- 中国日报网 - China Daily",
+   "source": "China Daily",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPS0JUNkxnemVQc1lJemd3Y0lMY2JJQTdybGJKaTUtNVJRVTRhTWloSmZpdzRpRmx6ZGVDeHpBLWlRM1lDR2Q5OUhVZFg0enRYN1IwM0FkYjdnX1BLWExnVTVjQUFhbk5PeGlqQ213UEU5b25kV1RieEl2X3UwaW50Q3pVQQ?oc=5",
+   "date": "2026-06-23",
+   "summary": "从流量到增量：抖音生活服务重塑酒店与目的地文旅增长新逻辑- 中国日报网  China Daily",
+   "body": "从流量到增量：抖音生活服务重塑酒店与目的地文旅增长新逻辑- 中国日报网  China Daily",
+   "tags": [
+    "消费者"
+   ]
+  },
+  {
+   "id": "n60c9d193c9",
+   "category": "消费者",
+   "company": "",
+   "title": "“种草营销”视角下，重读小红书 - 品玩",
+   "source": "品玩",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE15LTZieHdxN2oxbm1jOVE0bWZqTkxoQ3R3aERjNWNtRXBKczdjQ295anA3YndSbzVzaFFCaXZubXppREhCZExyaQ?oc=5",
+   "date": "2023-03-07",
+   "summary": "“种草营销”视角下，重读小红书  品玩",
+   "body": "“种草营销”视角下，重读小红书  品玩",
+   "tags": [
+    "消费者",
+    "种草"
+   ]
+  },
   {
    "id": "ne75c33fd73",
    "category": "竞品",
@@ -5467,276 +5738,6 @@ window.KB_DATA = {
    "body": "自然堂营销文案被指污名化女性，AI广告屡次翻车背后的流量焦虑  财富号",
    "tags": [
     "客户"
-   ]
-  },
-  {
-   "id": "n4e9e0eca0e",
-   "category": "客户",
-   "company": "",
-   "title": "2026上半年AI+营销盘点：AI的边界正在消失 - 36Kr",
-   "source": "36Kr",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE90T1ZjeXNuSWtOWVMwSmpaUGtuU01FUTNQd1o2VG1Sa3FoUGZvTHJIdUJMcXNJQ1NydWFCLWprUUxPRDdVaGg5d1dvdEF4UQ?oc=5",
-   "date": "2026-07-31",
-   "summary": "2026上半年AI+营销盘点：AI的边界正在消失  36Kr",
-   "body": "2026上半年AI+营销盘点：AI的边界正在消失  36Kr",
-   "tags": [
-    "客户"
-   ]
-  },
-  {
-   "id": "n22c62421fd",
-   "category": "消费者",
-   "company": "",
-   "title": "小红书:《商业生态大会《与用户同向，让好生意长出确定性》｜投资分析》 - 发现报告",
-   "source": "发现报告",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9KOElhSXQtZWJtdXZNRndRRXlUOXEzSDgyck1qZFlVQV9lQnBDSkY2aGZxdC1GVGwxZW5qWnRMTkZuSWgzS1VvOW9ERHZxUFBo?oc=5",
-   "date": "2026-11-05",
-   "summary": "小红书:《商业生态大会《与用户同向，让好生意长出确定性》｜投资分析》  发现报告",
-   "body": "小红书:《商业生态大会《与用户同向，让好生意长出确定性》｜投资分析》  发现报告",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "nfe644bc785",
-   "category": "消费者",
-   "company": "",
-   "title": "《2026小红书年度居住趋势》发布：“适我主义”成为居住新风向 - 凤凰网",
-   "source": "凤凰网",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5VenpxOHBYSHUzQzBhdU9JVXA2WE04SVk3VmVhUFUzX0l6TnctXzVVaTZFV2RVaGF0VmI5TXh1UzhhdmJEZVktWjZVS3A?oc=5",
-   "date": "2026-04-24",
-   "summary": "《2026小红书年度居住趋势》发布：“适我主义”成为居住新风向  凤凰网",
-   "body": "《2026小红书年度居住趋势》发布：“适我主义”成为居住新风向  凤凰网",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "na59b413b0f",
-   "category": "消费者",
-   "company": "",
-   "title": "抖音生活服务：《2026抖音文旅消费趋势报告》（全文） - 网经社",
-   "source": "网经社",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE01Rm9RN0tDbm91dG9vWnJHZzNHRUVoTkI2VXRrdmFjRHZWclEwUEM1OTJMMDY4XzBocE9TS2Q1amlMeDRDN0lsNkw4UzBzNzBQb2pj?oc=5",
-   "date": "2026-06-12",
-   "summary": "抖音生活服务：《2026抖音文旅消费趋势报告》（全文）  网经社",
-   "body": "抖音生活服务：《2026抖音文旅消费趋势报告》（全文）  网经社",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "n91d0b33957",
-   "category": "消费者",
-   "company": "",
-   "title": "2026抖音电商宠物行业消费趋势报告发布 - 电商派",
-   "source": "电商派",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5sREVaU1lFeHlxdUhjQlNQX3ZSZnJocTNwRjRMS2NOQTBteGtXUHlGTlBLZExkUk5PeVBRaTJiOUFpQzZ3bzlTN1dETzZBcWpPdml4NjBpdHNNeU9sSlAyY1FZQ1I?oc=5",
-   "date": "2026-08-19",
-   "summary": "2026抖音电商宠物行业消费趋势报告发布  电商派",
-   "body": "2026抖音电商宠物行业消费趋势报告发布  电商派",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "n38768b329c",
-   "category": "消费者",
-   "company": "",
-   "title": "2025小红书营销趋势：种草引领社交电商新未来 - China Trading Desk",
-   "source": "China Trading Desk",
-   "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOYjNkNHg1U2NPNEpMOWs1UFlNd2t4dlZuZWZpUWJad096cHJUUm5fWTRoQ2ExeEVGa2MyRHJOdkdPX3NpTjlWYkVtZk5MM01KQ2tINUpJMjNjaGlIeWlqdVBXTkZ2QTdKcjkzSnpCR2ZqSHFBenU4OFo2RDVvV2pfQlFxd3E3U1lfcHBoV1BUSEZ6b1RkR1pibFFGamVHY3gtN1VSWjV1dzh2RVhEZmhCNFVvU1JDMGpjckZXSnBhNmVFTWtLSGVmVUh6TzdTeG5UM1paWGQwaWViQTlOTkRlOUFlOHFIams2Mk1lUU5keklaTXdnaFBTcFRDUl91dy1DbDFkajR0UndCbnc0SzlZTTVMNThYc0JaZnpmWlZnWjVIZXZ3amdkV1FiTTZEMy1MUVlJSWtscVRCOFlDanE2NElQaw?oc=5",
-   "date": "2025-01-08",
-   "summary": "2025小红书营销趋势：种草引领社交电商新未来  China Trading Desk",
-   "body": "2025小红书营销趋势：种草引领社交电商新未来  China Trading Desk",
-   "tags": [
-    "消费者",
-    "种草"
-   ]
-  },
-  {
-   "id": "n2113d8a5ce",
-   "category": "消费者",
-   "company": "",
-   "title": "2023 五大种草趋势，让种草驱动生意 - SocialBeta",
-   "source": "SocialBeta",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBKSGxNdnNmNDNBZ2ZRbXpUMVJYWEFrbW8zQjNvZ3ZJTDZfMEI0NkQ4SU1ib1Z4ZVg0Y2lkakN6a0wxOHh4RFVIbm1fWERyZw?oc=5",
-   "date": "2022-12-23",
-   "summary": "2023 五大种草趋势，让种草驱动生意  SocialBeta",
-   "body": "2023 五大种草趋势，让种草驱动生意  SocialBeta",
-   "tags": [
-    "消费者",
-    "种草"
-   ]
-  },
-  {
-   "id": "nccf889f0d6",
-   "category": "消费者",
-   "company": "",
-   "title": "2024年达人营销五大新趋势 - CBNData-第一财经商业数据中心",
-   "source": "CBNData-第一财经商业数据中心",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9SUXl6cHdmemUzd3U3REZSV0JuNlFuRjVhRHcyZmFkcVpVczdQTF81dEYySVh6YlIwZTRUOGhONUVkQWtSYlAyZjYwV1lBTjVSbEtadQ?oc=5",
-   "date": "2023-12-05",
-   "summary": "2024年达人营销五大新趋势  CBNData-第一财经商业数据中心",
-   "body": "2024年达人营销五大新趋势  CBNData-第一财经商业数据中心",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "ne663d1769c",
-   "category": "竞品",
-   "company": "",
-   "title": "特赞完成近千万美金 B 轮融资 赫斯特资本领投，红杉、 线性等跟投 - 美通社",
-   "source": "美通社",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBaTU9YeGY4TWJiY3lEcl9DaEhVYW5faTNPamVRc3FsWmk0Y2lBOTN4YmFJdVZUanBURnlHVnU4aEJNOFoyU2dSdmVqV2V3WHNCVXRoYlpIcw?oc=5",
-   "date": "2018-04-16",
-   "summary": "特赞完成近千万美金 B 轮融资 赫斯特资本领投，红杉、 线性等跟投  美通社",
-   "body": "特赞完成近千万美金 B 轮融资 赫斯特资本领投，红杉、 线性等跟投  美通社",
-   "tags": [
-    "竞品",
-    "融资"
-   ]
-  },
-  {
-   "id": "n6e31186736",
-   "category": "竞品",
-   "company": "",
-   "title": "特赞：我们远不止是一家设计服务公司，还是一家人工智能科技公司|创业 - 动点科技",
-   "source": "动点科技",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHNHJLVTBDY2ZNaGJ4V0xBcktXNDFEMW5PT0lzY3hyX1FwZk5MZ1Z1RFVZMXU0YndoZnU0UWlVVV8xU05pTndjLTQ4cUdGbFBpSmZGX19VSnNpdENndGdB?oc=5",
-   "date": "2018-09-20",
-   "summary": "特赞：我们远不止是一家设计服务公司，还是一家人工智能科技公司|创业  动点科技",
-   "body": "特赞：我们远不止是一家设计服务公司，还是一家人工智能科技公司|创业  动点科技",
-   "tags": [
-    "竞品"
-   ]
-  },
-  {
-   "id": "n2c41a20f1f",
-   "category": "竞品",
-   "company": "",
-   "title": "钛动科技创始人兼CEO李述昊发表主旨演讲 - 中国日报网",
-   "source": "中国日报网",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA5am9FcjlRZVhhMEZKaWEyODJKSFJkNm5MYjJBTlZuVGxqUHdaX1A5cXVpb3BtT0w3NTRRdEVJclZFTk9SVFRudWVjTVBFOEEzRS1uSS1hSlVJSG5aZXgweS1GenQxMlhvREd2akg1N25fTnZwblpBM0YwUUQ?oc=5",
-   "date": "2026-11-04",
-   "summary": "钛动科技创始人兼CEO李述昊发表主旨演讲  中国日报网",
-   "body": "钛动科技创始人兼CEO李述昊发表主旨演讲  中国日报网",
-   "tags": [
-    "竞品"
-   ]
-  },
-  {
-   "id": "n68ddfea68c",
-   "category": "竞品",
-   "company": "",
-   "title": "钛动科技把制造业B2B出海的决策链拆成可经营的系统 - 人工智能",
-   "source": "人工智能",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5uZjllR2NfczVwRmk3dXJvei1lMVI2SU5yd1NoTWswRWRsZVVCOTNPR2wxSVRwLXkxR09zMC1IYm5Gel93d0pMN0N1WnhzeXV6NVE?oc=5",
-   "date": "2026-11-04",
-   "summary": "钛动科技把制造业B2B出海的决策链拆成可经营的系统  人工智能",
-   "body": "钛动科技把制造业B2B出海的决策链拆成可经营的系统  人工智能",
-   "tags": [
-    "竞品",
-    "出海"
-   ]
-  },
-  {
-   "id": "n255bff4b3f",
-   "category": "竞品",
-   "company": "",
-   "title": "朱啸虎出手！首投AI硬件项目 今年已布局4个AI项目 - 财联社电报",
-   "source": "财联社电报",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBkSFpCall3Vl9lYW5LbG9rM2FDYkhSVUk2NUFJWWFSdVI1a3pKcHQtdnFDLWV6UE4wMGJuS2U0eWhMLXgyTlE?oc=5",
-   "date": "2024-11-21",
-   "summary": "朱啸虎出手！首投AI硬件项目 今年已布局4个AI项目  财联社电报",
-   "body": "朱啸虎出手！首投AI硬件项目 今年已布局4个AI项目  财联社电报",
-   "tags": [
-    "竞品"
-   ]
-  },
-  {
-   "id": "n2a9c5db8e9",
-   "category": "行业",
-   "company": "",
-   "title": "拆解京东赛博联欢会：AIGC如何把大促“秀场”变成“消费场”？ - https://www.itopmarketing.com/",
-   "source": "https://www.itopmarketing.com/",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBpMV9IQ1pGekNMb09BV05HU2dWclctWmlmcjVFZWVuanZ6VWMzdEdPajZBbS1mdHVMbm1UTWJ6Z0J6ZWMzWFJGZmZWNFZFNmY4?oc=5",
-   "date": "2026-11-04",
-   "summary": "拆解京东赛博联欢会：AIGC如何把大促“秀场”变成“消费场”？  https://www.itopmarketing.com/",
-   "body": "拆解京东赛博联欢会：AIGC如何把大促“秀场”变成“消费场”？  https://www.itopmarketing.com/",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "nba6a416017",
-   "category": "行业",
-   "company": "",
-   "title": "当AIGC遇上人间烟火--中国移动在线营销服务中心以“数智共创”探索服务传播新路径 - 新华网",
-   "source": "新华网",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8xYUtIaFJzMnljTzlPSmdfOGJPV05KaGZoSzZleHBrQVBVN2tEc2tlYm0xb2RoWVRWSE1KWVBEcU8zajMzaG9sbkRHdV9TM0hXWmhGX1VKMXk4UTZZaWlkdU9BRnZvaU1paWpwSExGRy1zLWhPZm1XWXo0LU1GQQ?oc=5",
-   "date": "2026-07-29",
-   "summary": "当AIGC遇上人间烟火--中国移动在线营销服务中心以“数智共创”探索服务传播新路径  新华网",
-   "body": "当AIGC遇上人间烟火--中国移动在线营销服务中心以“数智共创”探索服务传播新路径  新华网",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "n37cedc903a",
-   "category": "行业",
-   "company": "",
-   "title": "华帝携手艾菲发起AIGC命题，以“瓷话套系”演绎东方厨房美学 - 中国家电网",
-   "source": "中国家电网",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKMlJhVjhvWHNJMzJ4U2EtRWUtLUs4ZWthc0hUVnJ6VzZvOG16S2pkT0ZXRDFyWXNoa3dGNHFVdXV1MFRpSFQ2bGVwanBDUWRPUXVYeQ?oc=5",
-   "date": "2026-06-09",
-   "summary": "华帝携手艾菲发起AIGC命题，以“瓷话套系”演绎东方厨房美学  中国家电网",
-   "body": "华帝携手艾菲发起AIGC命题，以“瓷话套系”演绎东方厨房美学  中国家电网",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "nb7f8aabd54",
-   "category": "行业",
-   "company": "",
-   "title": "Koah：在不打扰用户的情况下，让 AI 对话变现。 - quasa.io",
-   "source": "quasa.io",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOYmtaRHRvNkJscHVEMm92Z2xXNHFGZWFvbjlicUV1ZW9DOEVEM01HZVpRa3RfR1lQTHlseS00TkdtbWFzLTM3a1cxUFZlcm5xUUFiT1c0emxZclR0Sm95cDVhTzkySTdzR3dxSXB1ZHdZQ0N4LUd6ZTB0RF9TVE0zenhhOE82bmkxWUJJcWFEMXBuUlZ2N1Y5TVdhZ2M?oc=5",
-   "date": "2026-11-04",
-   "summary": "Koah：在不打扰用户的情况下，让 AI 对话变现。  quasa.io",
-   "body": "Koah：在不打扰用户的情况下，让 AI 对话变现。  quasa.io",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "nb96a59f554",
-   "category": "行业",
-   "company": "",
-   "title": "腾讯广告算法大赛2025：全模态生成式推荐 - alphaXiv",
-   "source": "alphaXiv",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00azBKQjN3QVpSQS11QzlZTVZidXlHMkk0MHdWTXJpNnczcmNJdjd0SF90ZUhXTGEyS0UzX0JNVDRtX2pjaEVwSnI0Tkc0b2lOTmRvVw?oc=5",
-   "date": "2026-04-04",
-   "summary": "腾讯广告算法大赛2025：全模态生成式推荐  alphaXiv",
-   "body": "腾讯广告算法大赛2025：全模态生成式推荐  alphaXiv",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "nf2ae7a1d0c",
-   "category": "行业",
-   "company": "",
-   "title": "谁在 ChatGPT 上投广告？ChatGPT 和 Claude 又在哪投广告？ - 智源社区",
-   "source": "智源社区",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5JLTJfX0tuZC1ZRG84ekVuSUhRMkhna3lacVlFWE9sMHdTS0RQemEtaW91NU1VMEFRem9GZWhOVk5IR21xT1FjLQ?oc=5",
-   "date": "2026-06-20",
-   "summary": "谁在 ChatGPT 上投广告？ChatGPT 和 Claude 又在哪投广告？  智源社区",
-   "body": "谁在 ChatGPT 上投广告？ChatGPT 和 Claude 又在哪投广告？  智源社区",
-   "tags": [
-    "行业"
    ]
   }
  ]
