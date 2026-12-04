@@ -1,10 +1,188 @@
 {
  "meta": {
-  "generated": "2026-12-03",
+  "generated": "2026-12-04",
   "origin": "ingest.py · Google News RSS",
-  "note": "新增 19 条，合计 400 条"
+  "note": "新增 12 条，合计 400 条"
  },
  "items": [
+  {
+   "id": "nd6b50f751d",
+   "category": "竞品",
+   "company": "",
+   "title": "钛动科技 × 腾讯云达成战略合作，用AI打开企业全球增长新空间 - 新浪网",
+   "source": "新浪网",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBieHhHVEo2RDZudWRfT2YtaWRFcmFTZXQ2aWlKWDJ1N3FQWkw3SFp4azlqSW1wX0NhQlFvel9pcGRza21nUVJlejQyUGRUNDlyWUtrRV8ybDJVRmhBTXNXSVVLVG84YkgtS293eVY3blY1WVB2VWtyTXZDLUVDYms?oc=5",
+   "date": "2026-12-04",
+   "summary": "钛动科技 × 腾讯云达成战略合作，用AI打开企业全球增长新空间  新浪网",
+   "body": "钛动科技 × 腾讯云达成战略合作，用AI打开企业全球增长新空间  新浪网",
+   "tags": [
+    "竞品"
+   ]
+  },
+  {
+   "id": "n6fa84f2ea8",
+   "category": "竞品",
+   "company": "",
+   "title": "首发| AI搜索诞生一个天使轮，智推时代融资数千万元 - 投资界",
+   "source": "投资界",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9iRk5DTDRNX0kxQXJaVUVtS18yTmRGTVhCMldSMlFTLWtXZ05MNldCWGppbURSRFpuVWpHR05ONUdLRUpfSFJJUUJURk9jQ0lpb0E5WHV3?oc=5",
+   "date": "2026-07-07",
+   "summary": "首发| AI搜索诞生一个天使轮，智推时代融资数千万元  投资界",
+   "body": "首发| AI搜索诞生一个天使轮，智推时代融资数千万元  投资界",
+   "tags": [
+    "竞品",
+    "融资",
+    "AI搜索"
+   ]
+  },
+  {
+   "id": "n3f7bdfc5b3",
+   "category": "竞品",
+   "company": "",
+   "title": "融资丨PureblueAI清蓝完成数千万元天使轮融资 - 创业邦",
+   "source": "创业邦",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5vbEVFSnpBbnNZa2ZrR1lxSDJoZy1RYXh0Q19NNzBJdk95Y19mV0Q2MlZMa2lQNW1YOERiMjQ0ZXUwLWxVOXlXZGt3?oc=5",
+   "date": "2026-03-08",
+   "summary": "融资丨PureblueAI清蓝完成数千万元天使轮融资  创业邦",
+   "body": "融资丨PureblueAI清蓝完成数千万元天使轮融资  创业邦",
+   "tags": [
+    "竞品",
+    "融资"
+   ]
+  },
+  {
+   "id": "nd7a3f9e139",
+   "category": "行业",
+   "company": "",
+   "title": "抖音生活服务发布AIGC创作新规 严禁使用AI虚构排队抢购等火爆场面 - 驱动之家",
+   "source": "驱动之家",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE16MTVWdU1sdDNYcFBxV0Jwd29LcWtZOGQydVJLVXFOMXVGMDRhUzl3ZE9RcWhpMC15VURoMFBBTmhFTTFKMWoxWEh2aFMwQTJiOW1GUXVLWFA?oc=5",
+   "date": "2026-12-04",
+   "summary": "抖音生活服务发布AIGC创作新规 严禁使用AI虚构排队抢购等火爆场面  驱动之家",
+   "body": "抖音生活服务发布AIGC创作新规 严禁使用AI虚构排队抢购等火爆场面  驱动之家",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "n2b96c15edf",
+   "category": "行业",
+   "company": "",
+   "title": "快手：二季度AIGC短视频营销消耗同比增超70% - 东方财富",
+   "source": "东方财富",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNVkl6Y0RMVXlEeDFaV04zeEJraGphZEVOTGpxM1k2dUd4TWNlbGRBNS04eTFaUzJLck80QmgtWGVsaTRVa2R6TXZJQVdGSlkyenlUQUFjOXNYX3l4dW15ZQ?oc=5",
+   "date": "2026-08-19",
+   "summary": "快手：二季度AIGC短视频营销消耗同比增超70%  东方财富",
+   "body": "快手：二季度AIGC短视频营销消耗同比增超70%  东方财富",
+   "tags": [
+    "行业",
+    "短视频"
+   ]
+  },
+  {
+   "id": "nc37c9bc5ae",
+   "category": "行业",
+   "company": "",
+   "title": "AI搜索商业化提速：广告加速进入AI答案 - 디지털투데이",
+   "source": "디지털투데이",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSVBnbEVwTFFHX1FHdXBoYkJtUVdPVUJZakxMZTdKTnVxeVNEbFBUcHpZSWx6SW1wMFMtU1dyXzRhWWRydU5YM1RNcE9aYWpoVFN3RkRoYnlaTmdyelRWdEE4NjhSLUhhOFo1cElGTWZGVHJNSFQ4RUhodmNfRm95bnFQazBPd1ZKTzRZUE95aUJRS2pJakcza2lqV2w0ZHR5REpQaHh3bnQ?oc=5",
+   "date": "2026-12-03",
+   "summary": "AI搜索商业化提速：广告加速进入AI答案  디지털투데이",
+   "body": "AI搜索商业化提速：广告加速进入AI答案  디지털투데이",
+   "tags": [
+    "行业",
+    "AI搜索"
+   ]
+  },
+  {
+   "id": "n6b7e8f2ee1",
+   "category": "行业",
+   "company": "",
+   "title": "从“多、快、便宜”转向打动人心……HS Ad广告公司AI导演们的挑战 - 매일경제",
+   "source": "매일경제",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5uWlkteFB4NTlpUkw4UTJhUm5qQ3NwRjl4WXFaT2NIbHlTN0YwUnVmWWV2bFZ0eTBMbkhveE9iM0dBb09LZUMzeFg0R2tkbU9RUWc?oc=5",
+   "date": "2026-12-04",
+   "summary": "从“多、快、便宜”转向打动人心……HS Ad广告公司AI导演们的挑战  매일경제",
+   "body": "从“多、快、便宜”转向打动人心……HS Ad广告公司AI导演们的挑战  매일경제",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "nf2ae7a1d0c",
+   "category": "行业",
+   "company": "",
+   "title": "谁在 ChatGPT 上投广告？ChatGPT 和 Claude 又在哪投广告？ - 智源社区",
+   "source": "智源社区",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5JLTJfX0tuZC1ZRG84ekVuSUhRMkhna3lacVlFWE9sMHdTS0RQemEtaW91NU1VMEFRem9GZWhOVk5IR21xT1FjLQ?oc=5",
+   "date": "2026-06-20",
+   "summary": "谁在 ChatGPT 上投广告？ChatGPT 和 Claude 又在哪投广告？  智源社区",
+   "body": "谁在 ChatGPT 上投广告？ChatGPT 和 Claude 又在哪投广告？  智源社区",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "n79c2938925",
+   "category": "政策",
+   "company": "",
+   "title": "Meta AI Agents 扩大广告排序改进的覆盖范围 - remio",
+   "source": "remio",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdk1QRVJqbmk0bkdkYlFvb0hVa1UyMmZZQTlYTWtBOVBfWUpUbnJXSWd5Vk1MNWEyMUtib2taSk5HOEJvdTlSdU1hWG9vaUlCWlp3c05pczNHTnZ1MVhuaHRBUlZ3MVpPYW01WFAtczZtbWh2dm1icDhvV05VMmg2X2dqRQ?oc=5",
+   "date": "2026-11-19",
+   "summary": "Meta AI Agents 扩大广告排序改进的覆盖范围  remio",
+   "body": "Meta AI Agents 扩大广告排序改进的覆盖范围  remio",
+   "tags": [
+    "政策",
+    "Agent"
+   ]
+  },
+  {
+   "id": "nf24cd9853f",
+   "category": "客户",
+   "company": "",
+   "title": "聚焦细分赛道：GTC2026 Shenzhen分会场议程大曝光 - 白鲸出海",
+   "source": "白鲸出海",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9OTEV6M213VnYwN0NpcEc1Vm1lbGQwZGw1UHdvX1hlUFd4WVRLcFR1ZDBQTDZTZVNLQnRjalBua0lEZkFoRzlYbENUeUM?oc=5",
+   "date": "2026-04-13",
+   "summary": "聚焦细分赛道：GTC2026 Shenzhen分会场议程大曝光  白鲸出海",
+   "body": "聚焦细分赛道：GTC2026 Shenzhen分会场议程大曝光  白鲸出海",
+   "tags": [
+    "客户",
+    "出海"
+   ]
+  },
+  {
+   "id": "nb750e59fa8",
+   "category": "客户",
+   "company": "",
+   "title": "PatPat宣布完成5.1亿美金C轮系列、D轮系列融资，有志成为世界级消费品牌 - 36氪出海",
+   "source": "36氪出海",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVXE4ZXBsUEdhMnFYVWZSYjFNdkZxZDlheGY5V0hmN21SMjRPcG1lUFdfRnM4bHp6WDhSUkIxeXdBY0xnSEc0VzBkZGZxc2ctWTZNQ3BXTmxqbjFnN2U3bTd4TXVONUJ1Si1FbkIwTlFQMFpCRzRUaVRFWnFKbXd1QkxXNEpLQm1vbkR6SUcwZEI5bDI0R1JsXzZIWkVqc3FxT2EwdktHcUo5d1Y1VHdJc0NQelE?oc=5",
+   "date": "2021-07-19",
+   "summary": "PatPat宣布完成5.1亿美金C轮系列、D轮系列融资，有志成为世界级消费品牌  36氪出海",
+   "body": "PatPat宣布完成5.1亿美金C轮系列、D轮系列融资，有志成为世界级消费品牌  36氪出海",
+   "tags": [
+    "客户",
+    "融资",
+    "出海"
+   ]
+  },
+  {
+   "id": "n9314bdd025",
+   "category": "消费者",
+   "company": "",
+   "title": "节日种草趋势 | 这届用户爱上「反向过节」 - itopmarketing.com",
+   "source": "itopmarketing.com",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBxNmRNd3liWFNvczl4T2hZNllmVzVfdHM2WDZqU1ZGNTNrcVNVdmF3TkdNZFBvNXJDVmtySG94SUItRnFGeTdwbHVaSWNLXzhT?oc=5",
+   "date": "2026-11-06",
+   "summary": "节日种草趋势 | 这届用户爱上「反向过节」  itopmarketing.com",
+   "body": "节日种草趋势 | 这届用户爱上「反向过节」  itopmarketing.com",
+   "tags": [
+    "消费者",
+    "种草"
+   ]
+  },
   {
    "id": "n7557f2fc1d",
    "category": "竞品",
@@ -5554,182 +5732,6 @@
     "客户",
     "出海",
     "合规"
-   ]
-  },
-  {
-   "id": "n2caad097ca",
-   "category": "客户",
-   "company": "",
-   "title": "探索珠海品牌出海新路径！“助力解锁DTC品牌出海”活动举行 - 珠海网",
-   "source": "珠海网",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91R2NMaGcwY3NxVGZmVG9JbUtmZzFlZU1kVVlNX3doYlBjRElwNFZiVFp2aDB2bXhfbVNxMnAtVTNSUHprMGZlUnFOM09iUzFDRmJndnhCWUFKeHp1RHJROHlFUnM1bzVHSVlnSVdBUUdxVlEySEtN?oc=5",
-   "date": "2024-06-22",
-   "summary": "探索珠海品牌出海新路径！“助力解锁DTC品牌出海”活动举行  珠海网",
-   "body": "探索珠海品牌出海新路径！“助力解锁DTC品牌出海”活动举行  珠海网",
-   "tags": [
-    "客户",
-    "出海"
-   ]
-  },
-  {
-   "id": "n24c9f72a18",
-   "category": "客户",
-   "company": "",
-   "title": "从30000+跨境出海人的奔赴到170+企业的选择——GTC2026 Shenzhen即将启幕 - 量子位",
-   "source": "量子位",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsVnBhVGxkYTdzR2VEUzQxaWpjTTVubERoREpyTVl4dXp3dmNKSk1ublZqQXl2RktkSlpSaVpfTnNfVkE2YnFid1F3VXpSeFdRMkN6Rg?oc=5",
-   "date": "2026-04-03",
-   "summary": "从30000+跨境出海人的奔赴到170+企业的选择——GTC2026 Shenzhen即将启幕  量子位",
-   "body": "从30000+跨境出海人的奔赴到170+企业的选择——GTC2026 Shenzhen即将启幕  量子位",
-   "tags": [
-    "客户",
-    "出海"
-   ]
-  },
-  {
-   "id": "nb5324b9e6a",
-   "category": "客户",
-   "company": "",
-   "title": "COOLPO创始人兼CEO朱雷震将出席亿邦DTC品牌出海峰会- 跨境电商 - 亿邦动力网",
-   "source": "亿邦动力网",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zejJhVmxBX3pjVk9jak1XX0x0eXVFSktRQjZWLVhHcGVZUDBhdEdKVGlrNDZnNElSTzFUeURJbzlwcmdwcGNlNzRQaGdnR1pQQlFCV0Fn?oc=5",
-   "date": "2022-08-17",
-   "summary": "COOLPO创始人兼CEO朱雷震将出席亿邦DTC品牌出海峰会- 跨境电商  亿邦动力网",
-   "body": "COOLPO创始人兼CEO朱雷震将出席亿邦DTC品牌出海峰会- 跨境电商  亿邦动力网",
-   "tags": [
-    "客户",
-    "出海"
-   ]
-  },
-  {
-   "id": "n48d2634a3e",
-   "category": "消费者",
-   "company": "",
-   "title": "2026小红书（居住）趋势：家的100个适我主义提案 - 发现报告",
-   "source": "发现报告",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ySW1GQVVWbnk1SGtfNXRteGxteHhmdlZ2RWVLYUJ3NWtkSEQ1cUIzeHNDT0RoODZGNzh4aWczSmc3TTBCQXdfajVIUTVqeUli?oc=5",
-   "date": "2026-03-24",
-   "summary": "2026小红书（居住）趋势：家的100个适我主义提案  发现报告",
-   "body": "2026小红书（居住）趋势：家的100个适我主义提案  发现报告",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "n8ec2b6456c",
-   "category": "消费者",
-   "company": "",
-   "title": "《2026中国酒店业数字化经营趋势报告》：抖音内容经营助力酒店民宿增收与长效发展_行业新闻 - 证券之星",
-   "source": "证券之星",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBiRVIwQlMzLUJuUEVDVEtiN0QtdzFZWnNRdHNpSnN0d19ZLVlVMmVybWxUMU13T2F1YUVzajA3UnhCZUpYR2N1VU51b0pGTlRvMXhFbmkwc09kTW96TXJhY0ZDMGY?oc=5",
-   "date": "2026-11-07",
-   "summary": "《2026中国酒店业数字化经营趋势报告》：抖音内容经营助力酒店民宿增收与长效发展_行业新闻  证券之星",
-   "body": "《2026中国酒店业数字化经营趋势报告》：抖音内容经营助力酒店民宿增收与长效发展_行业新闻  证券之星",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "na3a6fc8a03",
-   "category": "消费者",
-   "company": "",
-   "title": "2026年，小红书打响文旅种草下半场 - 环球旅讯",
-   "source": "环球旅讯",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5lbHBLeHQ0bVg3ZVF1ckd3b1hWY2pjVlVGTGtFYVR0dXU4WmNpWmpnLWFiRGJoM0QtTTUzZ1VRUWczTllNZ1ZuVHk4aV9KVms?oc=5",
-   "date": "2026-01-27",
-   "summary": "2026年，小红书打响文旅种草下半场  环球旅讯",
-   "body": "2026年，小红书打响文旅种草下半场  环球旅讯",
-   "tags": [
-    "消费者",
-    "种草"
-   ]
-  },
-  {
-   "id": "n6f20498cae",
-   "category": "消费者",
-   "company": "",
-   "title": "兴趣种草新趋势 | 小红书“手搓”生活实录 - https://www.itopmarketing.com/",
-   "source": "https://www.itopmarketing.com/",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBYdEQ3MGVvSmpuamhXMS1NN1hSNlhmWUltQzBZQVZTVHVRcjdDQWs3Nk1QRkRMLW9KX0Z1ZU5tb3RJQ3RJZjVRY0dtOA?oc=5",
-   "date": "2026-05-17",
-   "summary": "兴趣种草新趋势 | 小红书“手搓”生活实录  https://www.itopmarketing.com/",
-   "body": "兴趣种草新趋势 | 小红书“手搓”生活实录  https://www.itopmarketing.com/",
-   "tags": [
-    "消费者",
-    "种草"
-   ]
-  },
-  {
-   "id": "ne55fbc2a69",
-   "category": "竞品",
-   "company": "",
-   "title": "36氪首发 | 特赞获得千万美元D1融资，从营销切入更多模块 - 36氪",
-   "source": "36氪",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE92R3Y1MjVOVHR2UFlFM2xXVjF5aXVPX0R6d1dTMjBOc0pxbVhnNzlhWjkwTmEzOWh3UWpDcWlGdHJzZ1JVM2VCUUdsZ2xlUQ?oc=5",
-   "date": "2021-11-01",
-   "summary": "36氪首发 | 特赞获得千万美元D1融资，从营销切入更多模块  36氪",
-   "body": "36氪首发 | 特赞获得千万美元D1融资，从营销切入更多模块  36氪",
-   "tags": [
-    "竞品",
-    "融资"
-   ]
-  },
-  {
-   "id": "n48dcd9aa79",
-   "category": "竞品",
-   "company": "",
-   "title": "聚焦数字技术创新与国际合作，钛动科技李述昊分享企业级AI应用实践 - 人工智能",
-   "source": "人工智能",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE84bW1wclEzTmNWMzR4MWdBeGZSa1FGV056T0w1RHNYYUFBbGIybkNOWDNVQ2lPV1hxNHg4WHozUzBMbmZjRTR0M3ZydGViakx1LXc?oc=5",
-   "date": "2026-11-06",
-   "summary": "聚焦数字技术创新与国际合作，钛动科技李述昊分享企业级AI应用实践  人工智能",
-   "body": "聚焦数字技术创新与国际合作，钛动科技李述昊分享企业级AI应用实践  人工智能",
-   "tags": [
-    "竞品"
-   ]
-  },
-  {
-   "id": "n9fadada23f",
-   "category": "竞品",
-   "company": "",
-   "title": "2026APEC中小企业部长会之广州企业观察⑦｜钛动科技：“广州造”“超级智能体”，帮广货扬帆海外市场 - 广州市人民政府",
-   "source": "广州市人民政府",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9paW1aVmk2dmpNUElWUFNvWklSQi05UVk4Tk9qZkJhaXdMd2V3Wm4yVnV1azdkM0pQVW5vY1BlaFp5d0ZFVXBXejZCTHFic19YZ3E2bk1EZXdWR1JyOXhlQW5faHduU1E1cG9YblZOWnBodkk?oc=5",
-   "date": "2026-08-31",
-   "summary": "2026APEC中小企业部长会之广州企业观察⑦｜钛动科技：“广州造”“超级智能体”，帮广货扬帆海外市场  广州市人民政府",
-   "body": "2026APEC中小企业部长会之广州企业观察⑦｜钛动科技：“广州造”“超级智能体”，帮广货扬帆海外市场  广州市人民政府",
-   "tags": [
-    "竞品"
-   ]
-  },
-  {
-   "id": "nafa89ac54c",
-   "category": "竞品",
-   "company": "",
-   "title": "2026年短视频矩阵视频混剪软件工具商业分析报告 - 中华网",
-   "source": "中华网",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94VmxpR1pyTU5iX2dXZW43bXBTZVF2Zm1FSGUyWGFfZVplS0ZWeVVEM0hSWGoyLS15eUJmM2JDMkhsWWRTbkdRZ1VmdUoxbExhNzhBY3E1clB5WlExakwyWnBWT19aa3BsSXFyVA?oc=5",
-   "date": "2026-04-25",
-   "summary": "2026年短视频矩阵视频混剪软件工具商业分析报告  中华网",
-   "body": "2026年短视频矩阵视频混剪软件工具商业分析报告  中华网",
-   "tags": [
-    "竞品",
-    "短视频"
-   ]
-  },
-  {
-   "id": "ne04f9d91d7",
-   "category": "竞品",
-   "company": "",
-   "title": "AI内容商业应用智能体平台「筷子科技Kuaizi」完成近亿元B轮融资 - 投资界",
-   "source": "投资界",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1oRnpDbkpiUVlIa2o1S0RrLUVpSDBURFlNS2pNRkNQcGZyN1N3ekZrVjJHQWVqOTk1bFlQNWpfbzlCRlJoeGdZSndSM1ZjVFNwdWo5eEx3?oc=5",
-   "date": "2025-06-23",
-   "summary": "AI内容商业应用智能体平台「筷子科技Kuaizi」完成近亿元B轮融资  投资界",
-   "body": "AI内容商业应用智能体平台「筷子科技Kuaizi」完成近亿元B轮融资  投资界",
-   "tags": [
-    "竞品",
-    "融资"
    ]
   }
  ]
