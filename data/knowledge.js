@@ -1,11 +1,97 @@
 /* 自动生成 by scripts/ingest.py —— 请勿手改 */
 window.KB_DATA = {
  "meta": {
-  "generated": "2026-12-06",
+  "generated": "2026-12-07",
   "origin": "ingest.py · Google News RSS",
-  "note": "新增 16 条，合计 400 条"
+  "note": "新增 6 条，合计 400 条"
  },
  "items": [
+  {
+   "id": "n3b315bd8fc",
+   "category": "行业",
+   "company": "",
+   "title": "AI营销，成长最快+盈利最强的10家企业 - 维科号",
+   "source": "维科号",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1QUko4cEdFYUZYX1VwR1RQT2VBNTQ3eDVsMkU5NlRxN2lxOUpqUVd1WFE4OFhvamFBdGRHNHRlVUxfNTRGUmJrSHBoUkZNSkE?oc=5",
+   "date": "2026-11-05",
+   "summary": "AI营销，成长最快+盈利最强的10家企业  维科号",
+   "body": "AI营销，成长最快+盈利最强的10家企业  维科号",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "nf8fe0d8d72",
+   "category": "行业",
+   "company": "",
+   "title": "2026年网络营销行业分析报告：趋势、竞争与数据洞察 - 新浪财经",
+   "source": "新浪财经",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBrcXN1MDQ0UE1OTE9jMU0talo1aFhuN1M5SjNseC1sSlF5aWVPTHY0VThlQThxX0VDblBoY3VlN0xqMEw4S3VqaU5mc2stZVd4cGlSWlhOa2ZaM0czZWRpZThHOGh2VTJSUzdaWW1paw?oc=5",
+   "date": "2026-04-10",
+   "summary": "2026年网络营销行业分析报告：趋势、竞争与数据洞察  新浪财经",
+   "body": "2026年网络营销行业分析报告：趋势、竞争与数据洞察  新浪财经",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "n8b232b59b7",
+   "category": "行业",
+   "company": "",
+   "title": "Pollo AI 借助 OpenAI 将创意转化为广告 - OpenAI",
+   "source": "OpenAI",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9mRTR6UFhNdm5FVDNaMER0czVNRTIxOEQ4YkZxU2t4bGhzUHlETVU5RmpGdl9hbFF1SkdkX09CSndsT0ZlV25ZR1EyaVQ3VEt2VFZqU1pUd2Q?oc=5",
+   "date": "2026-10-08",
+   "summary": "Pollo AI 借助 OpenAI 将创意转化为广告  OpenAI",
+   "body": "Pollo AI 借助 OpenAI 将创意转化为广告  OpenAI",
+   "tags": [
+    "行业",
+    "IPO"
+   ]
+  },
+  {
+   "id": "n3203bb3c6c",
+   "category": "政策",
+   "company": "",
+   "title": "豆包工作接入TikTok等三大工具：AI打通投放闭环-GlobalPOD - 全球定制网",
+   "source": "全球定制网",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1ab21FbGhaTmhTRlVESUJBMzZFQnR2el9aMlBPM2VMOXhvaEJ4Smh0cEVGTzJsbk9rUC1VZjNzXzczVHdxUEcxd21IcFZlUQ?oc=5",
+   "date": "2026-11-05",
+   "summary": "豆包工作接入TikTok等三大工具：AI打通投放闭环-GlobalPOD  全球定制网",
+   "body": "豆包工作接入TikTok等三大工具：AI打通投放闭环-GlobalPOD  全球定制网",
+   "tags": [
+    "政策",
+    "投放"
+   ]
+  },
+  {
+   "id": "nd5f4471117",
+   "category": "政策",
+   "company": "",
+   "title": "Facebook 和 Instagram：欧盟称 Meta 未能阻止诈骗广告 - Notebookcheck CN",
+   "source": "Notebookcheck CN",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE52bzVqQnc0c0F1aF8yckRFVXN5djlhYzB2VXFUeHVkd25Bd0x0S3E5VUpDTXlTRHFsV2dDaXppTjdfM3lCaWJsQjE1YTY2MnpFNU5hT1VVcWhicldGN1dIdzRsQ0o3WG8yUXNlMVVFcHNHX3JBQ0VMY2xUWQ?oc=5",
+   "date": "2026-12-05",
+   "summary": "Facebook 和 Instagram：欧盟称 Meta 未能阻止诈骗广告  Notebookcheck CN",
+   "body": "Facebook 和 Instagram：欧盟称 Meta 未能阻止诈骗广告  Notebookcheck CN",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n198a68b673",
+   "category": "消费者",
+   "company": "",
+   "title": "趋势爆火、品牌破圈、创作变现：抖音“粉彩系”的趋势新势能 - 新榜",
+   "source": "新榜",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkc3hsVjl3ZkFtRFhyTVh1QkFSZC1GcFdFb2tpdnpoZlNqVHVUSVhpcEN4M0ROZThJS0lQRXdEeUNkbDdrdkJ1cDI4OS1kVHRTYjNKcS13?oc=5",
+   "date": "2026-04-24",
+   "summary": "趋势爆火、品牌破圈、创作变现：抖音“粉彩系”的趋势新势能  新榜",
+   "body": "趋势爆火、品牌破圈、创作变现：抖音“粉彩系”的趋势新势能  新榜",
+   "tags": [
+    "消费者"
+   ]
+  },
   {
    "id": "nacd181fb23",
    "category": "竞品",
@@ -5651,93 +5737,6 @@ window.KB_DATA = {
    "body": "奢游国际受邀 2026 小红书文旅峰会丨与行业大咖共谈高品质旅行新趋势  中国日报网",
    "tags": [
     "消费者"
-   ]
-  },
-  {
-   "id": "n999f4f20d4",
-   "category": "消费者",
-   "company": "",
-   "title": "《2026中国酒店业数字化经营趋势报告》：抖音内容经营助力酒店民宿增收与长效发展_行业新闻_财经 - 证券之星",
-   "source": "证券之星",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1HcDhuaUIyVmRvZXR6SFQwNW52a3Fmem1qeHpzMEMwcWtlSzNseklyZEdtTFhUWHJEcHRKNTJsV1NmeXd6ZlNPbk1nNHhXMldBVHRFU0JLYUtMU1FXRGszbA?oc=5",
-   "date": "2026-11-07",
-   "summary": "《2026中国酒店业数字化经营趋势报告》：抖音内容经营助力酒店民宿增收与长效发展_行业新闻_财经  证券之星",
-   "body": "《2026中国酒店业数字化经营趋势报告》：抖音内容经营助力酒店民宿增收与长效发展_行业新闻_财经  证券之星",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "n2403e06736",
-   "category": "消费者",
-   "company": "",
-   "title": "从趋势引领到事件引爆，从超会买大会看抖音商城如何激活大促消费新体验 - 风闻",
-   "source": "风闻",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1UNDRPd2VYVEV2UEpnUmk0OW1vYlhLVFdHWS11QVdpc1BKSDF3R1VWQ29vaTI5VFJBU3FoeXpsWlktaWlNRU9TUHd4QW1jcUNIdTF6bjJGVll4dnlmRFNTdDFpbTUzNDBxWXc?oc=5",
-   "date": "2026-06-20",
-   "summary": "从趋势引领到事件引爆，从超会买大会看抖音商城如何激活大促消费新体验  风闻",
-   "body": "从趋势引领到事件引爆，从超会买大会看抖音商城如何激活大促消费新体验  风闻",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "n6ab5217f1d",
-   "category": "竞品",
-   "company": "",
-   "title": "中东消费市场加速数字化，钛动科技把出海从“广撒网”接进区域化系统 - 人工智能",
-   "source": "人工智能",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NYXN3ZFQ2dHdLQmFWTnd2S3BVTUVRcC1yRjRFb3ZjbmhXZFFWbHJIOVdyaEJmNUU2bU03M3ppa1VkU0VsZVBjOGg0cmh4bGd0VFE?oc=5",
-   "date": "2026-11-09",
-   "summary": "中东消费市场加速数字化，钛动科技把出海从“广撒网”接进区域化系统  人工智能",
-   "body": "中东消费市场加速数字化，钛动科技把出海从“广撒网”接进区域化系统  人工智能",
-   "tags": [
-    "竞品",
-    "出海"
-   ]
-  },
-  {
-   "id": "n85a55990f1",
-   "category": "竞品",
-   "company": "",
-   "title": "钛动科技转道港交所，出海AI营销龙头迎资本大考 - 东方财富",
-   "source": "东方财富",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtVG5Cdy1zem1STVN4WnNNV2F1MEdLd3A3WjIyUmF2a1dhUjBlUExrX01RUGxlRlpmdmtiM3MyalIyMHBiWk5CVW55NF9uc0pXQWVleVRlQ2szOElLeXZmdQ?oc=5",
-   "date": "2026-03-18",
-   "summary": "钛动科技转道港交所，出海AI营销龙头迎资本大考  东方财富",
-   "body": "钛动科技转道港交所，出海AI营销龙头迎资本大考  东方财富",
-   "tags": [
-    "竞品",
-    "出海"
-   ]
-  },
-  {
-   "id": "n867aaf675d",
-   "category": "竞品",
-   "company": "",
-   "title": "一键成片，内容商业AIGC视频应用平台「筷子科技」完成近5000万元B1轮融资｜36氪首发 - 36氪",
-   "source": "36氪",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1xaVAzaG5ERGtSNlJFUkkzRk1PRU1LV1hqbTF6R005T19EdkhUUVk4N202WUh1ajFOeWVlNklqWTJDX2pXQWtaLVVjRUtFZw?oc=5",
-   "date": "2024-04-11",
-   "summary": "一键成片，内容商业AIGC视频应用平台「筷子科技」完成近5000万元B1轮融资｜36氪首发  36氪",
-   "body": "一键成片，内容商业AIGC视频应用平台「筷子科技」完成近5000万元B1轮融资｜36氪首发  36氪",
-   "tags": [
-    "竞品",
-    "融资"
-   ]
-  },
-  {
-   "id": "n670d185603",
-   "category": "竞品",
-   "company": "",
-   "title": "文旅融合新玩法！筷子科技陈万锋：AI商业编导来给景区讲故事 - 21财经",
-   "source": "21财经",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaW5aWXhUVVR0TkpLQmhpOVBCVEdUZEZxRmVneVp0dXZLLXEtWGtyV1BTd3NoMmtWZFNNTUh1M01jdGVlNHJZcnV4Y043cGdWb2QxdF9BUUxmTE53amZaT2VpeEZQMjhDRUlJaUxUSWQ1UHhxVDg5aXpZSm5iSDlZZURIbDNBSFhqdWxMSg?oc=5",
-   "date": "2024-11-21",
-   "summary": "文旅融合新玩法！筷子科技陈万锋：AI商业编导来给景区讲故事  21财经",
-   "body": "文旅融合新玩法！筷子科技陈万锋：AI商业编导来给景区讲故事  21财经",
-   "tags": [
-    "竞品"
    ]
   }
  ]
