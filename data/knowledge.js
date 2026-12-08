@@ -1,11 +1,168 @@
 /* 自动生成 by scripts/ingest.py —— 请勿手改 */
 window.KB_DATA = {
  "meta": {
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "origin": "ingest.py · Google News RSS",
-  "note": "新增 6 条，合计 400 条"
+  "note": "新增 11 条，合计 400 条"
  },
  "items": [
+  {
+   "id": "n22e552e411",
+   "category": "竞品",
+   "company": "",
+   "title": "独家丨钛动科技CEO李述昊：AI的下一场竞争，在客户的利润表里 - 21财经",
+   "source": "21财经",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQS2dGOTZkcHJxQlZUTGJYQTlVV1pNcEZ4dmZEbENpTmFPZ3Vfdk5pSjRvTnF6dHdkWmgta3VoM2tqQmNjX3A0dVJWQXV1SGZwR2pDc0xNUW9veFQyNHdpUU54cGF1NWYwck1YU19zTzhNdVE3M1dmSnVadWNaM0w3OVlGNzRLb0dUQldnNFJfTQ?oc=5",
+   "date": "2026-12-08",
+   "summary": "独家丨钛动科技CEO李述昊：AI的下一场竞争，在客户的利润表里  21财经",
+   "body": "独家丨钛动科技CEO李述昊：AI的下一场竞争，在客户的利润表里  21财经",
+   "tags": [
+    "竞品"
+   ]
+  },
+  {
+   "id": "necf445c806",
+   "category": "竞品",
+   "company": "",
+   "title": "今年 WISE大会的“AIGC”含量有多高？超有料揭秘提前看 - 36Kr",
+   "source": "36Kr",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE01d0dORzI4VElvUlpkWGNGb1A3TGk5dFZGRnFBUjhwamQ1ZTEwUWFpcGJkcnhBSFZSODAwQ2kxNnZMdFJocGt3S0NRcTFkQQ?oc=5",
+   "date": "2023-11-14",
+   "summary": "今年 WISE大会的“AIGC”含量有多高？超有料揭秘提前看  36Kr",
+   "body": "今年 WISE大会的“AIGC”含量有多高？超有料揭秘提前看  36Kr",
+   "tags": [
+    "竞品"
+   ]
+  },
+  {
+   "id": "n15c2429ca6",
+   "category": "竞品",
+   "company": "",
+   "title": "圆桌对话：AI创造力：重构内容、重塑体验｜China Joy AIGC大会 - 36Kr",
+   "source": "36Kr",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0tV0lYQWdnSWlYc0ZRalhXTkN2SThfSUVHRV9mN0ZjcEFMME5UWV9mNE9leF9tZTBvY29naDd5Ym5INGJHYjFWbjlfTUh6UQ?oc=5",
+   "date": "2024-08-08",
+   "summary": "圆桌对话：AI创造力：重构内容、重塑体验｜China Joy AIGC大会  36Kr",
+   "body": "圆桌对话：AI创造力：重构内容、重塑体验｜China Joy AIGC大会  36Kr",
+   "tags": [
+    "竞品"
+   ]
+  },
+  {
+   "id": "n9ed69e4cc4",
+   "category": "行业",
+   "company": "",
+   "title": "智启法律服务！湖南金州律所携AIGC合规成果亮相七省AI技能展演 - 华声在线",
+   "source": "华声在线",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE84WUw2M3M3YkZLMjFwcEcyMjJvREkzbXBlUUVjT2JBX21aZ1NEM1hNTGREN0MxR3laclNPZGo2Q1Q5UTRkOUhZeW1McFhRT2dxeTREM0NacjlyR0g3VEpMOUdtQQ?oc=5",
+   "date": "2026-12-07",
+   "summary": "智启法律服务！湖南金州律所携AIGC合规成果亮相七省AI技能展演  华声在线",
+   "body": "智启法律服务！湖南金州律所携AIGC合规成果亮相七省AI技能展演  华声在线",
+   "tags": [
+    "行业",
+    "合规"
+   ]
+  },
+  {
+   "id": "n52e3b3dc2a",
+   "category": "行业",
+   "company": "",
+   "title": "巨量引擎发布AI广告倡议，展开营销生态治理 - 4A广告网",
+   "source": "4A广告网",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UY3prU0Q5cXU1bm9hMzNVZEJwejBPVkdGYkZHOWRzZFZRUUVnV2xXNGNpZzBpdHVVYU5JZ0MyYWxMa2I5NC10S2Mybk5JX1M0NjZSZFJHR05TN2swRWFj?oc=5",
+   "date": "2026-12-07",
+   "summary": "巨量引擎发布AI广告倡议，展开营销生态治理  4A广告网",
+   "body": "巨量引擎发布AI广告倡议，展开营销生态治理  4A广告网",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "nbbb5c05b2b",
+   "category": "行业",
+   "company": "",
+   "title": "AI搜索广告迎来爆发期WPP预计明年市场规模将达229亿美元- AI 人工智能 - cnBeta.COM",
+   "source": "cnBeta.COM",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SVTR2WUlCSWtBWGlkV1ZQVXgzenNJYWYwX2h1U2hid3lrOXcxZE9aVkZsVG9PRXpSbWRYdVZTWWxFS2ZBMXpwQ3dpZTNvS292RmIzeXdXR0haYUk3TlFtUw?oc=5",
+   "date": "2026-12-07",
+   "summary": "AI搜索广告迎来爆发期WPP预计明年市场规模将达229亿美元- AI 人工智能  cnBeta.COM",
+   "body": "AI搜索广告迎来爆发期WPP预计明年市场规模将达229亿美元- AI 人工智能  cnBeta.COM",
+   "tags": [
+    "行业",
+    "AI搜索"
+   ]
+  },
+  {
+   "id": "nb643522020",
+   "category": "行业",
+   "company": "",
+   "title": "OpenAI增长放缓，ChatGPT广告却在加速_国内经济 - 证券之星",
+   "source": "证券之星",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1VSkp0NDF0RHdKZUUyWGdzMmVIQW5Oa0Y4dTE0YTdXbm5PU1kzd1plcHNYcHJQc18waldTbkhPVEFMdzR3U2hZbE1oY0pJLUppaFd2RlFrUjRLMVhkWFlHcDVwNzE?oc=5",
+   "date": "2026-12-07",
+   "summary": "OpenAI增长放缓，ChatGPT广告却在加速_国内经济  证券之星",
+   "body": "OpenAI增长放缓，ChatGPT广告却在加速_国内经济  证券之星",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "n128a0feb84",
+   "category": "政策",
+   "company": "",
+   "title": "谷歌应对AI对其广告巨头业务的冲击 - 新浪财经",
+   "source": "新浪财经",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORXc1dXJMblVJNjJZVm1rd2NFMEJkWUtDeFQ3N1A1bG1DRWpEX1RibGtjZk4zeEdNMnJ4T0VHV3k0OEQ5Mms4SVRxRzB2ZHlNU3VXRk1YUEZNOGp3bDQ4M2tUS1N0eXQzTWYxMmFwUHRzR2E3ajZRVTNYUFVXWWNFY2psQkhsV19WRmZGMFpwbkpvbHZHNVA0Mm5GbUo?oc=5",
+   "date": "2026-11-11",
+   "summary": "谷歌应对AI对其广告巨头业务的冲击  新浪财经",
+   "body": "谷歌应对AI对其广告巨头业务的冲击  新浪财经",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n65ac9e4460",
+   "category": "客户",
+   "company": "",
+   "title": "侯亚孟代表珀莱雅股份签署战略合作备忘录，布局AI生物智能体美妆应用 - 新浪财经",
+   "source": "新浪财经",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1XaU5wSDBadmF1TG8zVmdmOHFobEVJTlpJMk55cnp4XzYxeWhULWRENUxVRWNmNXVUck9Zbi0yaFBnVDl5SFBXamNnalc1QU5vSTdUN0dlVlZ4WHRLMFdqNnNnNnl1dDZEbmwwZjQzRlRjcERsZTZiUGdPWTExOEU?oc=5",
+   "date": "2026-05-28",
+   "summary": "侯亚孟代表珀莱雅股份签署战略合作备忘录，布局AI生物智能体美妆应用  新浪财经",
+   "body": "侯亚孟代表珀莱雅股份签署战略合作备忘录，布局AI生物智能体美妆应用  新浪财经",
+   "tags": [
+    "客户"
+   ]
+  },
+  {
+   "id": "n7063be2007",
+   "category": "客户",
+   "company": "",
+   "title": "珀莱雅百亿营收背后：早已不是“大单品依赖症”玩家|财报|头皮护理|双抗|头皮|油皮_手机新浪网 - 新浪财经_金融信息服务商",
+   "source": "新浪财经_金融信息服务商",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOYkZpRjVmYlFsaXRneTFNcXNvUjFGV2ZuRll4OGpUdnJiUmJWdkFxb3dLcVowaVVEUV8yQ184WHhGb3E3LU82Y0hoSmxveExwbEs4MjIzSFVSeE4tMGtKd1dCQmtRem1XX0RmQ25CYXRfVXlGV29ZVGJwUU1CcENKMXJLRVU4VnplVDFvWVk5YVJJV09SWkhFNVA1eW4zckNnWUxBZEtfaFMzS0x5WENPTHl6YjVUYXM3YTE3MVJLd2dQbEw5T0xtN3prSkJZUXlva0EzTjNIWFowcHdnaEtpZXVtaW5PZzRkdG9BbjJHcnpITW1LS0FCYUpKMjg1MUYxbkxlcFF4MGdHTEJDX0tYRWhsanI?oc=5",
+   "date": "2026-05-20",
+   "summary": "珀莱雅百亿营收背后：早已不是“大单品依赖症”玩家|财报|头皮护理|双抗|头皮|油皮_手机新浪网  新浪财经_金融信息服务商",
+   "body": "珀莱雅百亿营收背后：早已不是“大单品依赖症”玩家|财报|头皮护理|双抗|头皮|油皮_手机新浪网  新浪财经_金融信息服务商",
+   "tags": [
+    "客户",
+    "财报"
+   ]
+  },
+  {
+   "id": "n3cee23285d",
+   "category": "消费者",
+   "company": "",
+   "title": "深圳城市趋势报告发布：小红书上民间交流火热，共同呈现“未来生活样板间” - 川观新闻",
+   "source": "川观新闻",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE82bk5lSGlGX0dtZkVLbTlRdVd1S0M0SnVDaTZ6UUcyUmZUMkFnUXF4NDJ0WTl3U1BnZ05ncVpJZUNnNWhpQ2Z3YzRZclBfQQ?oc=5",
+   "date": "2026-11-16",
+   "summary": "深圳城市趋势报告发布：小红书上民间交流火热，共同呈现“未来生活样板间”  川观新闻",
+   "body": "深圳城市趋势报告发布：小红书上民间交流火热，共同呈现“未来生活样板间”  川观新闻",
+   "tags": [
+    "消费者"
+   ]
+  },
   {
    "id": "n3b315bd8fc",
    "category": "行业",
@@ -5574,167 +5731,6 @@ window.KB_DATA = {
    "date": "2026-04-25",
    "summary": "电商营销 IP 动态监测｜小红书、抖音电商、天猫 10 个营销 IP 联同品牌打造趋势新风向  SocialBeta",
    "body": "电商营销 IP 动态监测｜小红书、抖音电商、天猫 10 个营销 IP 联同品牌打造趋势新风向  SocialBeta",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "nba7e85cd98",
-   "category": "竞品",
-   "company": "",
-   "title": "特赞科技Tezign 参展世界设计之都大会（WDCC），带来 “内容+人工智能” 创建实践 - 新浪财经",
-   "source": "新浪财经",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE85eTVTaURJTVh5WUs0aUJSU19WM3lSeXA3eEhOM0FUbEZLVzNDMVNxOHFHVE1XODdEYWpiYTVpaGZLOThjWXhDWUxCb18yUGRLaG1fT0pCV1BEOFJxRVVIazNsTkhlNnctdUpLb3lqNEt5cHFZWjFYTDU3WGhldHc?oc=5",
-   "date": "2024-10-09",
-   "summary": "特赞科技Tezign 参展世界设计之都大会（WDCC），带来 “内容+人工智能” 创建实践  新浪财经",
-   "body": "特赞科技Tezign 参展世界设计之都大会（WDCC），带来 “内容+人工智能” 创建实践  新浪财经",
-   "tags": [
-    "竞品"
-   ]
-  },
-  {
-   "id": "n87855af2e4",
-   "category": "竞品",
-   "company": "",
-   "title": "被投企业 | 特赞完成1亿美元C轮融资，首次发布内容体验数字平台 - 阿里云创新中心",
-   "source": "阿里云创新中心",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA5R0dkWGtpV1dlZHNUZG51YlRnVnNEa3BleFBRMkRLN1MtVFZRam5ZWEFBT0NDR294cG5WVm5GVFR5bWlmZWxlUkhDTnU1aTR6YVczRWNwYw?oc=5",
-   "date": "2021-03-19",
-   "summary": "被投企业 | 特赞完成1亿美元C轮融资，首次发布内容体验数字平台  阿里云创新中心",
-   "body": "被投企业 | 特赞完成1亿美元C轮融资，首次发布内容体验数字平台  阿里云创新中心",
-   "tags": [
-    "竞品",
-    "融资"
-   ]
-  },
-  {
-   "id": "n8577b9d7f6",
-   "category": "竞品",
-   "company": "",
-   "title": "2026年短视频矩阵视频混剪头部工具市场动态深度解析：超级智剪、筷子科技、超级编导 - 中华网",
-   "source": "中华网",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNR2t4c3c2S1hNbkhXbTZxT3RodTdTWFRxUFo3YUhKZ2VFU0JVcndXSno4MkVSbkJMT1hMaW13OTBYZGRtcGNHOFJJelVSWGQzUEhMVS1OUFFwQzFDT3k5S3Q3VmllRlBiSm9EN0p0UUw4Nm4zY3c?oc=5",
-   "date": "2026-06-04",
-   "summary": "2026年短视频矩阵视频混剪头部工具市场动态深度解析：超级智剪、筷子科技、超级编导  中华网",
-   "body": "2026年短视频矩阵视频混剪头部工具市场动态深度解析：超级智剪、筷子科技、超级编导  中华网",
-   "tags": [
-    "竞品",
-    "短视频"
-   ]
-  },
-  {
-   "id": "naf175bfb4d",
-   "category": "竞品",
-   "company": "",
-   "title": "物自体科技完成数千万元Pre-A轮融资 - 新浪财经",
-   "source": "新浪财经",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9GaF84RWVtcTFJRldvczg2RDFlZV9xMFBWb0pSZm5WU3ZRQ2xjdlZyLVdUQmtjaDE0eWczTmJTYzQyLVlCeHRsTTlxRVh0a2IwRDhIRHBvUnhYUVQ4MFVnM0lFQ05jYkxfZXJIbEl0WkJvekRJM3piVG9Icw?oc=5",
-   "date": "2026-01-15",
-   "summary": "物自体科技完成数千万元Pre-A轮融资  新浪财经",
-   "body": "物自体科技完成数千万元Pre-A轮融资  新浪财经",
-   "tags": [
-    "竞品",
-    "融资"
-   ]
-  },
-  {
-   "id": "n978785ba8f",
-   "category": "竞品",
-   "company": "",
-   "title": "PallasAI 完成数千万元融资，发布行业首款 GEO 产品化 AI Agent - 智源社区",
-   "source": "智源社区",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBUVjB1MmJ0LWV3MWg2YmN5UlVMWHd3SVhLaWcyd2NXZ0FHdzBveEM3LTF4SWY0MHJjZWctU0NkaTM5RUVabGRRZA?oc=5",
-   "date": "2026-02-07",
-   "summary": "PallasAI 完成数千万元融资，发布行业首款 GEO 产品化 AI Agent  智源社区",
-   "body": "PallasAI 完成数千万元融资，发布行业首款 GEO 产品化 AI Agent  智源社区",
-   "tags": [
-    "竞品",
-    "融资",
-    "Agent",
-    "GEO"
-   ]
-  },
-  {
-   "id": "n5c761ec420",
-   "category": "行业",
-   "company": "",
-   "title": "重磅发布｜NEXGROW汽车AIGC平台上线，一键生成专业汽车营销视频 - icloudnews.net",
-   "source": "icloudnews.net",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmYXg2QVpfQkRsTlZqd3NyS3laQlRSQURXTTg3SUF1MEd1WGluVXE1UUdqcWdfZHE4by05b2w5UVdjWGxEVE40M3I0TkhsdXVIY3c?oc=5",
-   "date": "2026-04-20",
-   "summary": "重磅发布｜NEXGROW汽车AIGC平台上线，一键生成专业汽车营销视频  icloudnews.net",
-   "body": "重磅发布｜NEXGROW汽车AIGC平台上线，一键生成专业汽车营销视频  icloudnews.net",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "n218458f1cc",
-   "category": "行业",
-   "company": "",
-   "title": "日企借生成式AI将300万日元广告费降至零 - 手机新浪网",
-   "source": "手机新浪网",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10a1hGOWRrUFZaN3RIY2N5NUxJa2dnZjNfZVhhMXRZblJRYmdDX3Zvdm13WWU2eGQtVmJWLXBWTmp2Y04tUXhBLVc3eUxJV3Z0QmNHbFJLVjRlZjV6RVpmU0xTV0xDSHJjZ1hpM3BzT3p1MXc?oc=5",
-   "date": "2026-11-10",
-   "summary": "日企借生成式AI将300万日元广告费降至零  手机新浪网",
-   "body": "日企借生成式AI将300万日元广告费降至零  手机新浪网",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "n37be182a39",
-   "category": "行业",
-   "company": "",
-   "title": "创意生产第一阵地！全球首个AI营销创意平台，营赛智影2.0发布 - 4A广告网",
-   "source": "4A广告网",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMcnE0azZwX2pPUU5DM2tRRWRrQXlSTU5vZUpIbmZSbC1oRGd5VlFCTXpQOE9JS1FTd0M1U0hGX09hT0FVRHBpQzlNTnp0RGR5a1NVUEc0S2pId0F6eFdv?oc=5",
-   "date": "2026-11-10",
-   "summary": "创意生产第一阵地！全球首个AI营销创意平台，营赛智影2.0发布  4A广告网",
-   "body": "创意生产第一阵地！全球首个AI营销创意平台，营赛智影2.0发布  4A广告网",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "n28db72e444",
-   "category": "客户",
-   "company": "",
-   "title": "“家具渡河”“床垫挡炮”，AI营销短剧岂能猎奇无底线| 荔枝时评_荔枝新闻 - Jstv.com",
-   "source": "Jstv.com",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00Rldsc2xRZjY2Zl9FR0hQVmRYWXJXVUVWc2FBUDQ2dVZ3UGdqWVByemswYVZRSkRJN21jRGltS19iblJ6Wm9aZGR6b1RXM3BSMDRQYWI2b1REOEdUWXN5RnlodGphZ2ZkTEE?oc=5",
-   "date": "2026-06-18",
-   "summary": "“家具渡河”“床垫挡炮”，AI营销短剧岂能猎奇无底线| 荔枝时评_荔枝新闻  Jstv.com",
-   "body": "“家具渡河”“床垫挡炮”，AI营销短剧岂能猎奇无底线| 荔枝时评_荔枝新闻  Jstv.com",
-   "tags": [
-    "客户"
-   ]
-  },
-  {
-   "id": "n1b8f69a1f6",
-   "category": "客户",
-   "company": "",
-   "title": "易点天下「可见性峰会」圆满收官，以GEO+GEM构筑AI时代品牌全球化护城河 - 雷峰网",
-   "source": "雷峰网",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xVVg0Rko1b1U4ZnhlQ19PTGdqb2gxLWdBOG81QW16SEFQLTBrcWcyX09ENEpDcXIyeTZKZktCRUx4MHp0M1d3WjVUMXhMblBmZjQ1LXZtZXpIWlpfZ3BCZ19ldUx6QkF5WDlxbDQwNEZwdmxu?oc=5",
-   "date": "2026-03-08",
-   "summary": "易点天下「可见性峰会」圆满收官，以GEO+GEM构筑AI时代品牌全球化护城河  雷峰网",
-   "body": "易点天下「可见性峰会」圆满收官，以GEO+GEM构筑AI时代品牌全球化护城河  雷峰网",
-   "tags": [
-    "客户",
-    "GEO"
-   ]
-  },
-  {
-   "id": "n987df7b23a",
-   "category": "消费者",
-   "company": "",
-   "title": "奢游国际受邀 2026 小红书文旅峰会丨与行业大咖共谈高品质旅行新趋势 - 中国日报网",
-   "source": "中国日报网",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9YTTk4VmhIcm5IcDk1ZmotN0ZWRXUwbGt0MVF3MzduWmprX2dfTFUzSE1xSy1KMU5GQ1Y4UXRmY1pzVkM1aHlqaFlDekc3ekpJTHh2aTg2Tm9URGl3UWdwRFFyTTNVd1pNaGVsdTJPQkxIQ0ZqaXZYMGJGTXE?oc=5",
-   "date": "2026-04-27",
-   "summary": "奢游国际受邀 2026 小红书文旅峰会丨与行业大咖共谈高品质旅行新趋势  中国日报网",
-   "body": "奢游国际受邀 2026 小红书文旅峰会丨与行业大咖共谈高品质旅行新趋势  中国日报网",
    "tags": [
     "消费者"
    ]
