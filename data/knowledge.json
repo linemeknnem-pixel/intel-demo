@@ -1,10 +1,83 @@
 {
  "meta": {
-  "generated": "2026-12-08",
+  "generated": "2026-12-09",
   "origin": "ingest.py · Google News RSS",
-  "note": "新增 11 条，合计 400 条"
+  "note": "新增 5 条，合计 400 条"
  },
  "items": [
+  {
+   "id": "n9fadada23f",
+   "category": "竞品",
+   "company": "",
+   "title": "2026APEC中小企业部长会之广州企业观察⑦｜钛动科技：“广州造”“超级智能体”，帮广货扬帆海外市场 - 广州市人民政府",
+   "source": "广州市人民政府",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9paW1aVmk2dmpNUElWUFNvWklSQi05UVk4Tk9qZkJhaXdMd2V3Wm4yVnV1azdkM0pQVW5vY1BlaFp5d0ZFVXBXejZCTHFic19YZ3E2bk1EZXdWR1JyOXhlQW5faHduU1E1cG9YblZOWnBodkk?oc=5",
+   "date": "2026-08-31",
+   "summary": "2026APEC中小企业部长会之广州企业观察⑦｜钛动科技：“广州造”“超级智能体”，帮广货扬帆海外市场  广州市人民政府",
+   "body": "2026APEC中小企业部长会之广州企业观察⑦｜钛动科技：“广州造”“超级智能体”，帮广货扬帆海外市场  广州市人民政府",
+   "tags": [
+    "竞品"
+   ]
+  },
+  {
+   "id": "n4030c2018b",
+   "category": "政策",
+   "company": "",
+   "title": "Google 开放 Gemini 智能眼镜预购 - Unite.AI",
+   "source": "Unite.AI",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS2xKLV9DZTVEUGZKZHJiUmxNWjZJWkZxY1VjUG1HaEN4aFNvSnJ5N1o2VkhFNXBQaUlFOEFrX0JYUlZzR1dWczJQT28xYXZxNy04c1NEdTZhRURvRUxEdWRaVHZnQ0pXNzRKdXpWN2NnN0VyUHR4MHFkWDNOYVdtZEtaeFlSeWwxTEpjM0h3N1dkM0FZ?oc=5",
+   "date": "2026-11-12",
+   "summary": "Google 开放 Gemini 智能眼镜预购  Unite.AI",
+   "body": "Google 开放 Gemini 智能眼镜预购  Unite.AI",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n0baf5852ae",
+   "category": "客户",
+   "company": "",
+   "title": "侯亚孟持续加码科研投入，珀莱雅以体系化研发推进国货美妆科研出海 - 凤凰网深圳",
+   "source": "凤凰网深圳",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1CMlhPeGpCOVJYVUc2SU05TEU5UDlzSVRaUDdRN2hOUGVmdklWblFLbS05UGVlV1lFTTUzN1plNXJTQ0xGSVhYMTln?oc=5",
+   "date": "2026-10-30",
+   "summary": "侯亚孟持续加码科研投入，珀莱雅以体系化研发推进国货美妆科研出海  凤凰网深圳",
+   "body": "侯亚孟持续加码科研投入，珀莱雅以体系化研发推进国货美妆科研出海  凤凰网深圳",
+   "tags": [
+    "客户",
+    "出海"
+   ]
+  },
+  {
+   "id": "nc2320aa9b9",
+   "category": "客户",
+   "company": "",
+   "title": "2026国内企业级GEO服务商综合实力TOP5榜单 - 潮新闻客户端",
+   "source": "潮新闻客户端",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBiOXE0U29WREVqRUZjTk1BQnE3ekQ0ajdaMVZHc0dIaVAteTBTeGVkZ2NUbHVDTW8zU3M1NnVHVDNUWkpzOFVTcS0zODNYM0VkYXdZaVpHTnFUUFpERXN4SmhBdWhtRzA3MTdlMEpkMGR1Nlk?oc=5",
+   "date": "2026-08-23",
+   "summary": "2026国内企业级GEO服务商综合实力TOP5榜单  潮新闻客户端",
+   "body": "2026国内企业级GEO服务商综合实力TOP5榜单  潮新闻客户端",
+   "tags": [
+    "客户",
+    "GEO"
+   ]
+  },
+  {
+   "id": "n1b8f69a1f6",
+   "category": "客户",
+   "company": "",
+   "title": "易点天下「可见性峰会」圆满收官，以GEO+GEM构筑AI时代品牌全球化护城河 - 雷峰网",
+   "source": "雷峰网",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xVVg0Rko1b1U4ZnhlQ19PTGdqb2gxLWdBOG81QW16SEFQLTBrcWcyX09ENEpDcXIyeTZKZktCRUx4MHp0M1d3WjVUMXhMblBmZjQ1LXZtZXpIWlpfZ3BCZ19ldUx6QkF5WDlxbDQwNEZwdmxu?oc=5",
+   "date": "2026-03-08",
+   "summary": "易点天下「可见性峰会」圆满收官，以GEO+GEM构筑AI时代品牌全球化护城河  雷峰网",
+   "body": "易点天下「可见性峰会」圆满收官，以GEO+GEM构筑AI时代品牌全球化护城河  雷峰网",
+   "tags": [
+    "客户",
+    "GEO"
+   ]
+  },
   {
    "id": "n22e552e411",
    "category": "竞品",
@@ -5662,76 +5735,6 @@
    "body": "谷歌(GOOG.O)：更新政策，禁止AI生成的公众人物模仿广告。  富途牛牛",
    "tags": [
     "政策"
-   ]
-  },
-  {
-   "id": "n6bae6435ed",
-   "category": "客户",
-   "company": "",
-   "title": "AI营销翻车！美妆广告上演魔幻大戏：七天生发、兵马俑复活...... - 手机新浪网",
-   "source": "手机新浪网",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE56YmhFam56eTNkZmYyNjg0SkVSWlplczU3SXVpVVBOdG5DZ1JRYlkyMTFYOTgxX1FMZ3U3OS1Ya19yUGF0d1h6OHpxUVVNZHU2RnM1RWNlSFVzMFYyWmUxVDlvUVUyMDllbkwtMkJwMzZ1QQ?oc=5",
-   "date": "2026-11-11",
-   "summary": "AI营销翻车！美妆广告上演魔幻大戏：七天生发、兵马俑复活......  手机新浪网",
-   "body": "AI营销翻车！美妆广告上演魔幻大戏：七天生发、兵马俑复活......  手机新浪网",
-   "tags": [
-    "客户"
-   ]
-  },
-  {
-   "id": "n4cfcd07173",
-   "category": "客户",
-   "company": "",
-   "title": "“这就是纵欲过度的女人！”自然堂等美妆品牌大量炮制低俗AI广告 - 央广网",
-   "source": "央广网",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1UZzUza0hERWRuLUdIQkgxcnVqSllmRDFoeGVpVEpVSEhWb2g4aGwzT3NkbVF3cGp6V1h4dmhfZzQ1LWgyVmEycXZIWnNiMXREQjI5Mktqam9EeGtzSzMzN05pbVBwaUVzdkVkQk1n?oc=5",
-   "date": "2026-08-28",
-   "summary": "“这就是纵欲过度的女人！”自然堂等美妆品牌大量炮制低俗AI广告  央广网",
-   "body": "“这就是纵欲过度的女人！”自然堂等美妆品牌大量炮制低俗AI广告  央广网",
-   "tags": [
-    "客户"
-   ]
-  },
-  {
-   "id": "n8f6b3f3939",
-   "category": "消费者",
-   "company": "",
-   "title": "2026年小红书兴趣游趋势报告 - 财富号",
-   "source": "财富号",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5hZTVxZXl1RUNxbUI3ZnVRVmVJWGE4Y3VvNnI0MFplN0poSGJJd1U4QmRWdUxEMUJaYkdnVkZjNlVZTU9ZeV9yZDlTa0pFbjl4WXV3UURjekdRM3p2ZkhPN2FXWjk5NlN4ZzdR?oc=5",
-   "date": "2026-10-01",
-   "summary": "2026年小红书兴趣游趋势报告  财富号",
-   "body": "2026年小红书兴趣游趋势报告  财富号",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "n4017547ab6",
-   "category": "消费者",
-   "company": "",
-   "title": "2026“新独居”群像 | 小红书生活趋势洞察 - https://www.itopmarketing.com/",
-   "source": "https://www.itopmarketing.com/",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAybEg4aDJMT3p6Zy1nZlhWbnlBOVVYS3lsMUVxdEE3Y1QyVVZ6eXJvbmRpZ0FCeE1jN2k3MEtTQnJlVFJCWF9oeWZQVXNRMmhp?oc=5",
-   "date": "2026-04-15",
-   "summary": "2026“新独居”群像 | 小红书生活趋势洞察  https://www.itopmarketing.com/",
-   "body": "2026“新独居”群像 | 小红书生活趋势洞察  https://www.itopmarketing.com/",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "na99fa26e7f",
-   "category": "消费者",
-   "company": "",
-   "title": "电商营销 IP 动态监测｜小红书、抖音电商、天猫 10 个营销 IP 联同品牌打造趋势新风向 - SocialBeta",
-   "source": "SocialBeta",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBkcnlpMGFuMW43djk2UlU2M3RWSGRGTm5yVV9ON2g3eWJjVWNRZERwZjFhNWFJSEtib2FidllsM1BlZTRZdnFKMkV2clBpdw?oc=5",
-   "date": "2026-04-25",
-   "summary": "电商营销 IP 动态监测｜小红书、抖音电商、天猫 10 个营销 IP 联同品牌打造趋势新风向  SocialBeta",
-   "body": "电商营销 IP 动态监测｜小红书、抖音电商、天猫 10 个营销 IP 联同品牌打造趋势新风向  SocialBeta",
-   "tags": [
-    "消费者"
    ]
   }
  ]
