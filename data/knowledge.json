@@ -1,10 +1,240 @@
 {
  "meta": {
-  "generated": "2026-12-10",
+  "generated": "2026-12-11",
   "origin": "ingest.py · Google News RSS",
-  "note": "新增 23 条，合计 400 条"
+  "note": "新增 16 条，合计 400 条"
  },
  "items": [
+  {
+   "id": "nf3c0d4296a",
+   "category": "竞品",
+   "company": "",
+   "title": "钛动科技凭Navos Pro入选极客公园InnoForce 50榜单，获年度创新认可！ - 挖贝网",
+   "source": "挖贝网",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBRemlYRnRaQU1qcl9adDhpay1NcDUzRXFtZTVXQVFSSThaRVRWcWJ3aDBuVF9HNjREWHRjYWlPbEZTajFPblo1cg?oc=5",
+   "date": "2026-12-08",
+   "summary": "钛动科技凭Navos Pro入选极客公园InnoForce 50榜单，获年度创新认可！  挖贝网",
+   "body": "钛动科技凭Navos Pro入选极客公园InnoForce 50榜单，获年度创新认可！  挖贝网",
+   "tags": [
+    "竞品"
+   ]
+  },
+  {
+   "id": "ne675697c66",
+   "category": "竞品",
+   "company": "",
+   "title": "凯辉基金领投「奥创光年」千万美元A轮融资 - Cathay Capital",
+   "source": "Cathay Capital",
+   "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPS1A2R05oVXNUbnY2S015d1RFZ0xvTjBuNVFMR3J4cFZJenNHbjVHdGxvZDREVGgwbXY1TGZOMTBXLXlKdE9TZmtkdFJWbXNDOVpFeUliQ19JX0Y0ZWNGMV9vRDRDb19nZG4tcE5UdlltTXdmcG5sNjlJX3ZrdDJjQ0RDRzhXeFdOdURJREY3MkM4Rnh6Y3gwX1paZTJfLWpCSnhLemwyQVBtOFZYUjhPS1JHQmY0dTR6aVIwNUpTeFVkMFZ1Z05QU0FxbHdGSG11M3MzdVZsdHQxU3NsbVJzeWNDcU4wU0JreW1ib1ItdVhJT2NGVlh6T3ZmaXRIXzVwNmhfdW1fTUhUM0xhbzFvYkNCa25zV1NEMDRGUkJRaEdzMTJCUGZMVlUwV2xfUlE?oc=5",
+   "date": "2023-08-09",
+   "summary": "凯辉基金领投「奥创光年」千万美元A轮融资  Cathay Capital",
+   "body": "凯辉基金领投「奥创光年」千万美元A轮融资  Cathay Capital",
+   "tags": [
+    "竞品",
+    "融资"
+   ]
+  },
+  {
+   "id": "n11e96c8586",
+   "category": "竞品",
+   "company": "",
+   "title": "Gojiberry 获 400 万 $ $融资，将在美国拓展 AI 销售代理业务 - Unite.AI",
+   "source": "Unite.AI",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1pVVQtTi1TZ2psUDdDSEQxSVVNekh6VDUzVHlNZ3lXank3VXRRdWpwMUZ4MjdQOVIxTE96OEJIV0JERjB0OWdVbDJTZlpTeGFIT0dVTk9RaHZ2SjREdHVTcUdJUjhKWTc2eGxmdDUxaklqLWhUMGc?oc=5",
+   "date": "2026-12-10",
+   "summary": "Gojiberry 获 400 万 $ $融资，将在美国拓展 AI 销售代理业务  Unite.AI",
+   "body": "Gojiberry 获 400 万 $ $融资，将在美国拓展 AI 销售代理业务  Unite.AI",
+   "tags": [
+    "竞品",
+    "融资"
+   ]
+  },
+  {
+   "id": "nf12432e83b",
+   "category": "竞品",
+   "company": "",
+   "title": "速递｜AI营销创企Profound完成D轮1.8亿美元融资，估值达18亿美元 - 新浪财经",
+   "source": "新浪财经",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fM05CcHlqTnM0UzAwY0hDMVlXMTdNVVJJb0RtRkpBYzgyYkgtOEN1TU5pZHBCWDh2ZVpOdC04OTJId2Z1eUdvOGdnRkdnc19VT3ZDZXU2M2lBeGtFeF9hWUQ2eTJIQWZtckNTVG42QW1aMktLa2c?oc=5",
+   "date": "2026-09-16",
+   "summary": "速递｜AI营销创企Profound完成D轮1.8亿美元融资，估值达18亿美元  新浪财经",
+   "body": "速递｜AI营销创企Profound完成D轮1.8亿美元融资，估值达18亿美元  新浪财经",
+   "tags": [
+    "竞品",
+    "融资"
+   ]
+  },
+  {
+   "id": "n96590ff99a",
+   "category": "行业",
+   "company": "",
+   "title": "趣致集团快速拉升涨近8%，携AIGC平台亮相WAIC，AI营销收入同比翻倍 - Sohu",
+   "source": "Sohu",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQb2xQeDAxdVVTbVNfb0pQaFloMVFJcXo1cmpVZFlHYlY0NHdJR25VT1BRc0ZUempERm0xbVBLclYwREk1YTZVeFI0dk9pVGZnYlItSlhTUkZXaHBlZlBHNFROMlZ2bW9KTGctSXNnWWZPV3VTTDkteEszamN1SUpNSnBqME1tUk9mSWoybg?oc=5",
+   "date": "2026-12-11",
+   "summary": "趣致集团快速拉升涨近8%，携AIGC平台亮相WAIC，AI营销收入同比翻倍  Sohu",
+   "body": "趣致集团快速拉升涨近8%，携AIGC平台亮相WAIC，AI营销收入同比翻倍  Sohu",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "na678424917",
+   "category": "行业",
+   "company": "",
+   "title": "研究报告 |《2026 文旅行业 AIGC 营销创新实践》发布：四大错配、六大玩法与一套工作流 - QQ News",
+   "source": "QQ News",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBxZ3RmSnZsQmlZVDc0ZVdWSHhYaWROYUNiaVJCeXQ3UkIwR3ExdnpObC1JTk5kNFhtR05JN0wxa3ByZGppR1RQaFFPMGgxRmZFbG5jZmdB?oc=5",
+   "date": "2026-11-25",
+   "summary": "研究报告 |《2026 文旅行业 AIGC 营销创新实践》发布：四大错配、六大玩法与一套工作流  QQ News",
+   "body": "研究报告 |《2026 文旅行业 AIGC 营销创新实践》发布：四大错配、六大玩法与一套工作流  QQ News",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "n14f3f0b4a7",
+   "category": "行业",
+   "company": "",
+   "title": "央视市场研究股份有限公司&国家广告研究院&中国传媒大学广告与品牌学院:《2026中国广告主营销趋势调查报告》 - 发现报告",
+   "source": "发现报告",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qcWhBSHJwMFJNOGNtcWFCWlVCSlVXNFRjdmhzclFvX1puLUNSdXdwUHFRZlNheTJsei1zSXVRdlJ6WkhPN3ZzY3BCMlNwZDVn?oc=5",
+   "date": "2026-04-28",
+   "summary": "央视市场研究股份有限公司&国家广告研究院&中国传媒大学广告与品牌学院:《2026中国广告主营销趋势调查报告》  发现报告",
+   "body": "央视市场研究股份有限公司&国家广告研究院&中国传媒大学广告与品牌学院:《2026中国广告主营销趋势调查报告》  发现报告",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "na7e6817ae0",
+   "category": "行业",
+   "company": "",
+   "title": "Google还是没忍住，终于要在Gemini里卖广告了？ - 白鲸出海",
+   "source": "白鲸出海",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE56dWRMeElIa0NNRzhsVlhCVTZuajA5Y3ZyOGd6ZTRDNEJ1clZPeXFxQ1ZSanhuR2h2TS14cTZGZmFsdE1LU21WeFdSU2Y?oc=5",
+   "date": "2026-12-11",
+   "summary": "Google还是没忍住，终于要在Gemini里卖广告了？  白鲸出海",
+   "body": "Google还是没忍住，终于要在Gemini里卖广告了？  白鲸出海",
+   "tags": [
+    "行业",
+    "出海"
+   ]
+  },
+  {
+   "id": "na597d12d61",
+   "category": "政策",
+   "company": "",
+   "title": "AI初创Bigged获100万美元融资预测Meta广告表现- 业界 - 亿邦动力",
+   "source": "亿邦动力",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE45QUEtTWhqdkN4clJ6SXB5d3hkQ2pSODMwVnl3cWxTYUJDeGxUWEMxOGc1OU9wSTUxbzlJUUM4U3BlR0hqWTRCRnVSUVk4Rzh4VHhidGhn?oc=5",
+   "date": "2026-12-11",
+   "summary": "AI初创Bigged获100万美元融资预测Meta广告表现- 业界  亿邦动力",
+   "body": "AI初创Bigged获100万美元融资预测Meta广告表现- 业界  亿邦动力",
+   "tags": [
+    "政策",
+    "融资"
+   ]
+  },
+  {
+   "id": "nb077d16852",
+   "category": "政策",
+   "company": "",
+   "title": "手握36亿用户，Meta能否成为AI应用时代最大的商业赢家？ - 白鲸出海",
+   "source": "白鲸出海",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9MNUFYcWlNSGZZS3YweTd1LTVTdG1LYmhPeDdnWVE0UTUtdGl1eFhKQkJpYzV6Qjc1SjNadkdXeWl2ZV9rd1dQZVNxTFlGVG9DOGVN?oc=5",
+   "date": "2026-12-09",
+   "summary": "手握36亿用户，Meta能否成为AI应用时代最大的商业赢家？  白鲸出海",
+   "body": "手握36亿用户，Meta能否成为AI应用时代最大的商业赢家？  白鲸出海",
+   "tags": [
+    "政策",
+    "出海"
+   ]
+  },
+  {
+   "id": "nfef5317f95",
+   "category": "政策",
+   "company": "",
+   "title": "高管揭示Meta AI订阅变现新路：Muse免广告但企业服务收费，智能体购物抽成 - 华尔街见闻",
+   "source": "华尔街见闻",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1KMFVrbEVRY0x1QWhIdGxCWXluc0V6a0FYLWkzUWxDUlo3c0RHMEFkUmdOR01BWGxTT3BqUWFWekN3OWtuSm83Q2Z3anFCMkZseDBv?oc=5",
+   "date": "2026-10-23",
+   "summary": "高管揭示Meta AI订阅变现新路：Muse免广告但企业服务收费，智能体购物抽成  华尔街见闻",
+   "body": "高管揭示Meta AI订阅变现新路：Muse免广告但企业服务收费，智能体购物抽成  华尔街见闻",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "ne039ce6c75",
+   "category": "政策",
+   "company": "",
+   "title": "谷歌(GOOG.O)：更新政策，禁止AI生成的公众人物模仿广告。 - 富途牛牛",
+   "source": "富途牛牛",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPN1BBMWZRU2U3dm9VWS16UFEybi16ODFWcEdKMFhrekRlTk0tRVNXV2E4UDdPY3ZndVdydWUxc3o2WU8xNExCWEc1SnQyMng3QWJTczYwcHBYOTNFVURUSmxtUWtJRlczemNKR0ptTk50aGI1MW12eXBId0RuVkNOX0xlNFRaR2RNZW1IRFVUNGpJOGszUERqclVNNEdxdURnMC0yRA?oc=5",
+   "date": "2026-11-11",
+   "summary": "谷歌(GOOG.O)：更新政策，禁止AI生成的公众人物模仿广告。  富途牛牛",
+   "body": "谷歌(GOOG.O)：更新政策，禁止AI生成的公众人物模仿广告。  富途牛牛",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n620a728431",
+   "category": "客户",
+   "company": "",
+   "title": "珀莱雅“二代”接任花知晓董事长 - 凤凰网财经",
+   "source": "凤凰网财经",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YdTE5bl9maDMxRFFrYXR1R25DbDRXUVdzZUw3dDBETkMySHY4QnJ3WUY0NGdEUUdpemppOGJtNHo5bzAwMDZhTC1XcWhBMkdU?oc=5",
+   "date": "2026-07-21",
+   "summary": "珀莱雅“二代”接任花知晓董事长  凤凰网财经",
+   "body": "珀莱雅“二代”接任花知晓董事长  凤凰网财经",
+   "tags": [
+    "客户"
+   ]
+  },
+  {
+   "id": "n5c37ed1ff8",
+   "category": "客户",
+   "company": "",
+   "title": "AI赋能千行百业一线观察｜AI深度渗透美妆产业链 驱动行业智能变革 - 新华网",
+   "source": "新华网",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRThIVXFadVh5c2ZKQjRqUnNvZW9Ia05FSG16WXQ4cUQxRDAwVnhBWHNkdE9hNHhaZ2tCb3Q4dmJ0dGlTalNJVDRZbTJnUGZVeERJR21GYVFMOFg4RGpIbTJlWHVTdzlwZUx6OU1STWJNZE8zdDNOSHMzWDl5RDdrRUVIejlJM2U5?oc=5",
+   "date": "2026-04-27",
+   "summary": "AI赋能千行百业一线观察｜AI深度渗透美妆产业链 驱动行业智能变革  新华网",
+   "body": "AI赋能千行百业一线观察｜AI深度渗透美妆产业链 驱动行业智能变革  新华网",
+   "tags": [
+    "客户"
+   ]
+  },
+  {
+   "id": "n79b2766eda",
+   "category": "客户",
+   "company": "",
+   "title": "【敢当锐评】AI不该成为广告营销翻车的“背锅侠” - 泰山财经",
+   "source": "泰山财经",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfUUdrS0ZOQ01nRXFnYl9DNGRZLUxGNDhiWmxmc1dqNER5UzA5X2E1dm9MNG9YT3IzaFVfYVoyV2JScmlGX2NJX2t3TGF2bm1sVGgtcW1FbzUxZ3RSbkdxNTJKRVVQVms?oc=5",
+   "date": "2026-12-10",
+   "summary": "【敢当锐评】AI不该成为广告营销翻车的“背锅侠”  泰山财经",
+   "body": "【敢当锐评】AI不该成为广告营销翻车的“背锅侠”  泰山财经",
+   "tags": [
+    "客户"
+   ]
+  },
+  {
+   "id": "n28db72e444",
+   "category": "客户",
+   "company": "",
+   "title": "“家具渡河”“床垫挡炮”，AI营销短剧岂能猎奇无底线| 荔枝时评_荔枝新闻 - 江苏荔枝网",
+   "source": "江苏荔枝网",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00Rldsc2xRZjY2Zl9FR0hQVmRYWXJXVUVWc2FBUDQ2dVZ3UGdqWVByemswYVZRSkRJN21jRGltS19iblJ6Wm9aZGR6b1RXM3BSMDRQYWI2b1REOEdUWXN5RnlodGphZ2ZkTEE?oc=5",
+   "date": "2026-06-18",
+   "summary": "“家具渡河”“床垫挡炮”，AI营销短剧岂能猎奇无底线| 荔枝时评_荔枝新闻  江苏荔枝网",
+   "body": "“家具渡河”“床垫挡炮”，AI营销短剧岂能猎奇无底线| 荔枝时评_荔枝新闻  江苏荔枝网",
+   "tags": [
+    "客户"
+   ]
+  },
   {
    "id": "nba7e85cd98",
    "category": "竞品",
@@ -5507,233 +5737,6 @@
    "body": "微播易&CAAC：2026年3C数码行业AIGC内容营销实战指南  Sohu",
    "tags": [
     "行业"
-   ]
-  },
-  {
-   "id": "nd1c6c62926",
-   "category": "行业",
-   "company": "",
-   "title": "App Growing:《2026全球手游与应用营销趋势：AI打败AI》 - 发现报告",
-   "source": "发现报告",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45d1FvYVp0Q0hRUmlMVTJnYXE5OXNsMkZVRExZYUFEcnkwblZVQkxfamJ2dXM4RUloTFBITEFpMFBTcE1TYW96TVFOTG1fQms4?oc=5",
-   "date": "2026-04-08",
-   "summary": "App Growing:《2026全球手游与应用营销趋势：AI打败AI》  发现报告",
-   "body": "App Growing:《2026全球手游与应用营销趋势：AI打败AI》  发现报告",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "n3f215b2b1d",
-   "category": "行业",
-   "company": "",
-   "title": "2026年TOP5 AI营销服务商：智达明远AI亮剑双盛会|破解获客难、成本高痛点，做懂企业需求的AI营销获客公司 - China Daily",
-   "source": "China Daily",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZkJ4SjA3Z2VncnpYdER0NVJQYWhaTVZIYnRFM3N4c0xmaXpHWWlRQWs3MVJzSS1wV1VycGpadmgxMS1NejlUZWhzaFRGLVZULXl2VUFNcmt3U09mWHdiMnQ4UDRueWZjRjFMWnNBRlVqVnRTMGoxcUdBU09JVFFhR2hwVQ?oc=5",
-   "date": "2026-05-20",
-   "summary": "2026年TOP5 AI营销服务商：智达明远AI亮剑双盛会|破解获客难、成本高痛点，做懂企业需求的AI营销获客公司  China Daily",
-   "body": "2026年TOP5 AI营销服务商：智达明远AI亮剑双盛会|破解获客难、成本高痛点，做懂企业需求的AI营销获客公司  China Daily",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "nffca431f0c",
-   "category": "行业",
-   "company": "",
-   "title": "2026年的10个营销趋势 - 36氪",
-   "source": "36氪",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zZzc3c2dKTHlDQ2tWallLZHBlVmZ4WTlRSzR5WHh1V1BydHEzRHFDVENrbVlDR056MXkzdUVoWkZNRTdHZmppOVJPYnR5QQ?oc=5",
-   "date": "2025-12-30",
-   "summary": "2026年的10个营销趋势  36氪",
-   "body": "2026年的10个营销趋势  36氪",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "n0e906bac27",
-   "category": "行业",
-   "company": "",
-   "title": "Dior假日广告惹AI争议，奢侈品牌的“手工叙事”遭遇信任考验 - 经济观察网",
-   "source": "经济观察网",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0wRGgtTGxHNXloZks3Vmg5WGNERTk5TjlDdWhBS2lRRW9EX3ZXTmVYdEVVLUNFekVER2Foc2gtYk1oWm03TEhyUnhzSXN1RWtELVVDd01RWUU?oc=5",
-   "date": "2026-11-12",
-   "summary": "Dior假日广告惹AI争议，奢侈品牌的“手工叙事”遭遇信任考验  经济观察网",
-   "body": "Dior假日广告惹AI争议，奢侈品牌的“手工叙事”遭遇信任考验  经济观察网",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "n35a1d22e83",
-   "category": "行业",
-   "company": "",
-   "title": "快手搜索广告落地生成式检索新范式：UniGD生成-判别一体化重塑检索链路 - 智源社区",
-   "source": "智源社区",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBrZ2pDSDJ5NHRMbWg4WjFQaS04R0RhaWlST0tpeS1xRGFhYVl3M0ZfaV9weF84NGo4djNHd25aaV9DR0RZOHZrOQ?oc=5",
-   "date": "2026-09-17",
-   "summary": "快手搜索广告落地生成式检索新范式：UniGD生成-判别一体化重塑检索链路  智源社区",
-   "body": "快手搜索广告落地生成式检索新范式：UniGD生成-判别一体化重塑检索链路  智源社区",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "n104b001664",
-   "category": "政策",
-   "company": "",
-   "title": "TikTok Shop美区政策生变！自发货保住了 - 雨果跨境",
-   "source": "雨果跨境",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8wSXNKdWRPa2VzS0NKS3k1dkZrUVFRd29zTG9GZFRpcmM1TmtidllXTGNkZzRPMjQwZ3B4T1FkSHg0NzRHSG5OU1M2Qk0?oc=5",
-   "date": "2026-02-25",
-   "summary": "TikTok Shop美区政策生变！自发货保住了  雨果跨境",
-   "body": "TikTok Shop美区政策生变！自发货保住了  雨果跨境",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "nb93ff9fb08",
-   "category": "政策",
-   "company": "",
-   "title": "Meta muse首支电视广告：AI产品大众传播与破圈策略解析 - CSDN",
-   "source": "CSDN",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPU0NfYkNBT2J2d3JRdk1iRmE5UVIxX0RqR3RJb2tieFhMaEtJQ19iVXhSX1JDdGJKT1cyYUZLT1pGLThrVUZNSkp0ZmVmTlp6UW5mU1c5Y2hLMVcwUDFJ?oc=5",
-   "date": "2026-11-03",
-   "summary": "Meta muse首支电视广告：AI产品大众传播与破圈策略解析  CSDN",
-   "body": "Meta muse首支电视广告：AI产品大众传播与破圈策略解析  CSDN",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "na77eddeca1",
-   "category": "政策",
-   "company": "",
-   "title": "谷歌更新广告政策 禁止AI生成公众人物模仿广告 - 凤凰网",
-   "source": "凤凰网",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9TSlMtWHFJcUhmVUgyU2JLRlNmOWhkRmJqNlEtMFQyNF9nSl84R1htUXRCaWJvNEhseFQ3bmZJa3B1LVdDQ2tkOFNqdm4?oc=5",
-   "date": "2026-11-12",
-   "summary": "谷歌更新广告政策 禁止AI生成公众人物模仿广告  凤凰网",
-   "body": "谷歌更新广告政策 禁止AI生成公众人物模仿广告  凤凰网",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "n316e119ebe",
-   "category": "客户",
-   "company": "",
-   "title": "前第四范式总裁创业，用营销AI Agent解构内容社交平台的“营销玄学”，已获千万元融资 - 36氪",
-   "source": "36氪",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1pWi1wdmNxZ05xREZXVDJ1ZnRqWFZ6ekhiVlFGNm9rQVJIazh2cDNJMEpEV01SUnFZQUQwSzQ5NVVZajVyamV0dUVfb0Rydw?oc=5",
-   "date": "2026-01-18",
-   "summary": "前第四范式总裁创业，用营销AI Agent解构内容社交平台的“营销玄学”，已获千万元融资  36氪",
-   "body": "前第四范式总裁创业，用营销AI Agent解构内容社交平台的“营销玄学”，已获千万元融资  36氪",
-   "tags": [
-    "客户",
-    "融资",
-    "Agent"
-   ]
-  },
-  {
-   "id": "nac282de158",
-   "category": "消费者",
-   "company": "",
-   "title": "抖音“520”消费趋势观察：95后下单量同比增长57%，50岁以上增长76% - 亿欧",
-   "source": "亿欧",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GQ01RY2Q5ampYbHRQMktlTVRrTGowTGUtdkdZMHFEeDI4YWgyZUNtU2JRd3V4bkRuckVlaHhjWklyb0tDb29yM3M1VVhtenhOSFhBMQ?oc=5",
-   "date": "2026-05-19",
-   "summary": "抖音“520”消费趋势观察：95后下单量同比增长57%，50岁以上增长76%  亿欧",
-   "body": "抖音“520”消费趋势观察：95后下单量同比增长57%，50岁以上增长76%  亿欧",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "n09b3f9c803",
-   "category": "消费者",
-   "company": "",
-   "title": "2026春夏抖音电商时尚消费趋势报告 - 发现报告",
-   "source": "发现报告",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ma1NIanZZM1VCQmczTk1DTzN3WTZySUktWUlNcnExazFOLTc2dWRXcTE1RjVHZ2ZrZFVkdVJ6QkxGUXBLdC1pdWJmWWItbmxW?oc=5",
-   "date": "2026-01-09",
-   "summary": "2026春夏抖音电商时尚消费趋势报告  发现报告",
-   "body": "2026春夏抖音电商时尚消费趋势报告  发现报告",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "nacedb71765",
-   "category": "竞品",
-   "company": "",
-   "title": "AI泰斗在钛动科技大会上预言：利润，将是AI经营企业最直接的反馈信号 - Sohu",
-   "source": "Sohu",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUkRkSF9JcWdqZlRJNThXQ2tiekI0ZENSSXBGTTZtckdlTEx0YnpUbU5zQTVFR3VLNGFrSVZEeWtlLWRqVHNWYXAwMWhzaWZEeERfNkVvbUhJRm9NRjh4c0lHWEpTUXVZZDM2dmxkOG96QnJ0X1RQSm8yeFVKZzlqWGNBMEYyN3Vr?oc=5",
-   "date": "2026-11-12",
-   "summary": "AI泰斗在钛动科技大会上预言：利润，将是AI经营企业最直接的反馈信号  Sohu",
-   "body": "AI泰斗在钛动科技大会上预言：利润，将是AI经营企业最直接的反馈信号  Sohu",
-   "tags": [
-    "竞品"
-   ]
-  },
-  {
-   "id": "n7388e086d6",
-   "category": "行业",
-   "company": "",
-   "title": "虎啸盛典AI论坛举办并发布《2025中国数字营销行业人工智能应用趋势研究报告》 - 新华网客户端",
-   "source": "新华网客户端",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORzNzTzVWQTR5NC1jSjJRYnU2ckFYcWRLWUJkNkdwYlNFczF2WF9UNUlTcEpGSlROdzA5RXFTTUFoQ0pFM1VzNEtpN0hmbWZkQ2IyRXg2ZXdpY3dRTjR3WlRlRjJKZVh3WmF6UGo1VG9fZm9VQ0Y2RXkxWkVJdFZkc3d4MlAyQlduLXF5UlVEQQ?oc=5",
-   "date": "2025-06-16",
-   "summary": "虎啸盛典AI论坛举办并发布《2025中国数字营销行业人工智能应用趋势研究报告》  新华网客户端",
-   "body": "虎啸盛典AI论坛举办并发布《2025中国数字营销行业人工智能应用趋势研究报告》  新华网客户端",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "n0e282d4d8c",
-   "category": "行业",
-   "company": "",
-   "title": "Dior假日广告惹AI争议，奢侈品牌的“手工叙事”遭遇信任考验_国内经济 - 证券之星",
-   "source": "证券之星",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Sbi1JbzdKa2NhZ2p0Z1ZGbnRDYlZYYkc3dGlIS29IMnZ2UEE0U2F1RllPX0taanJSOXZqcHcwOTBIb1Zic1p4WlVHdzB6R3dwaXJ5Mm5mLWhYdGNleDVzZFZ2Qks?oc=5",
-   "date": "2026-11-12",
-   "summary": "Dior假日广告惹AI争议，奢侈品牌的“手工叙事”遭遇信任考验_国内经济  证券之星",
-   "body": "Dior假日广告惹AI争议，奢侈品牌的“手工叙事”遭遇信任考验_国内经济  证券之星",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "n9ad7d52f5b",
-   "category": "行业",
-   "company": "",
-   "title": "智推时代GEM上线 开启AI营销“广告+推荐”双引擎时代 - 中国科技网",
-   "source": "中国科技网",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCdWhvbEdQU0ZyeGZQU0o3RFZZUW9RTlU0REtlbDRzRDFSS0YyQjRmZWpLeXJNaF9Na24xXzJkMURqcVIwRzBENEI3RUlpUHVVcTh0WXlTc3NwTFEwLW00S0NwRS1Qb3RaZ1ExUXUtMjA?oc=5",
-   "date": "2026-09-28",
-   "summary": "智推时代GEM上线 开启AI营销“广告+推荐”双引擎时代  中国科技网",
-   "body": "智推时代GEM上线 开启AI营销“广告+推荐”双引擎时代  中国科技网",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "nc7cc9f4518",
-   "category": "行业",
-   "company": "",
-   "title": "Taboola向生成式AI企业开放广告变现技术 - 36氪出海",
-   "source": "36氪出海",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBwTVIzN3U2UUJfSkRRMzcyV1NJMlE1TS1nQkhoNVlYUUFUOG1hTFBCbTdXckd3cW04b2pxc0xMXzFwQ0pvRVE?oc=5",
-   "date": "2026-06-20",
-   "summary": "Taboola向生成式AI企业开放广告变现技术  36氪出海",
-   "body": "Taboola向生成式AI企业开放广告变现技术  36氪出海",
-   "tags": [
-    "行业",
-    "出海"
    ]
   }
  ]
