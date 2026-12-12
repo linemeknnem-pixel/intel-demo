@@ -1,11 +1,182 @@
 /* 自动生成 by scripts/ingest.py —— 请勿手改 */
 window.KB_DATA = {
  "meta": {
-  "generated": "2026-12-11",
+  "generated": "2026-12-12",
   "origin": "ingest.py · Google News RSS",
-  "note": "新增 16 条，合计 400 条"
+  "note": "新增 12 条，合计 400 条"
  },
  "items": [
+  {
+   "id": "ndd0c131064",
+   "category": "竞品",
+   "company": "",
+   "title": "钛动科技 × 腾讯云达成战略合作，用AI打开企业全球增长新空间！ - 经理人网",
+   "source": "经理人网",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE12cFdham1UY0sydzZFc1lpbXBQTTNqRkNmLUh4aVpDMjFrd2dfSFR4SEJLTk1PeXNOSXEtZjlyV2s1T0hqTEJkeVVGdDRyOXJ0WGE0?oc=5",
+   "date": "2026-11-27",
+   "summary": "钛动科技 × 腾讯云达成战略合作，用AI打开企业全球增长新空间！  经理人网",
+   "body": "钛动科技 × 腾讯云达成战略合作，用AI打开企业全球增长新空间！  经理人网",
+   "tags": [
+    "竞品"
+   ]
+  },
+  {
+   "id": "n28607bf2cc",
+   "category": "行业",
+   "company": "",
+   "title": "平台、用户、品牌都在变,《2026 AI重构下的社交媒体营销趋势报告》拆解五大趋势 - 36氪",
+   "source": "36氪",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBSOFR4RHpIVlJiZmRUQk83WUt4eWpidWt6LXJoQkJxS09ZdkZ1dHhCZ09HSGYzWVlSX3U5a0l5dUtSZHlhZ0pIVGZtOGVldw?oc=5",
+   "date": "2026-05-26",
+   "summary": "平台、用户、品牌都在变,《2026 AI重构下的社交媒体营销趋势报告》拆解五大趋势  36氪",
+   "body": "平台、用户、品牌都在变,《2026 AI重构下的社交媒体营销趋势报告》拆解五大趋势  36氪",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "n3f215b2b1d",
+   "category": "行业",
+   "company": "",
+   "title": "2026年TOP5 AI营销服务商：智达明远AI亮剑双盛会|破解获客难、成本高痛点，做懂企业需求的AI营销获客公司 - China Daily",
+   "source": "China Daily",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOZkJ4SjA3Z2VncnpYdER0NVJQYWhaTVZIYnRFM3N4c0xmaXpHWWlRQWs3MVJzSS1wV1VycGpadmgxMS1NejlUZWhzaFRGLVZULXl2VUFNcmt3U09mWHdiMnQ4UDRueWZjRjFMWnNBRlVqVnRTMGoxcUdBU09JVFFhR2hwVQ?oc=5",
+   "date": "2026-05-20",
+   "summary": "2026年TOP5 AI营销服务商：智达明远AI亮剑双盛会|破解获客难、成本高痛点，做懂企业需求的AI营销获客公司  China Daily",
+   "body": "2026年TOP5 AI营销服务商：智达明远AI亮剑双盛会|破解获客难、成本高痛点，做懂企业需求的AI营销获客公司  China Daily",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "n4f5a3cb735",
+   "category": "行业",
+   "company": "",
+   "title": "《2026汽车社交营销实战与趋势报告》深度解读：六大趋势，看懂AI时代的车企分水岭 - 腾讯新闻",
+   "source": "腾讯新闻",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05cnpwamRPMGdLekVDbzBBT0FKT3EwaXBjcFhaa0tZcHBNRy1Pb3EwdEpCNkJITFRLWHY0VXFfaFBUa1p6cFlMeGlhal84YllFV2dJQ2NB?oc=5",
+   "date": "2026-05-25",
+   "summary": "《2026汽车社交营销实战与趋势报告》深度解读：六大趋势，看懂AI时代的车企分水岭  腾讯新闻",
+   "body": "《2026汽车社交营销实战与趋势报告》深度解读：六大趋势，看懂AI时代的车企分水岭  腾讯新闻",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "n0ac295b021",
+   "category": "行业",
+   "company": "",
+   "title": "AI时代两大高决策行业的社交营销进化 | 第十届社交媒体风向大会数码家电与汽车分论坛 - 中华网",
+   "source": "中华网",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9EeVdXdHpGN0hJSzlxTGlELWpPNUZxd2VMV3V1Yms4MmR1Vm9ZWHUwQzRuTklNN1dfQWJsaThDWXowaVJrTzloU2dPQXZNNjhkZUVWNnh0cGhnUG5wMkE?oc=5",
+   "date": "2026-05-25",
+   "summary": "AI时代两大高决策行业的社交营销进化 | 第十届社交媒体风向大会数码家电与汽车分论坛  中华网",
+   "body": "AI时代两大高决策行业的社交营销进化 | 第十届社交媒体风向大会数码家电与汽车分论坛  中华网",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "n8e21de24c3",
+   "category": "行业",
+   "company": "",
+   "title": "WPP Media预测2027年生成式AI搜索广告收入达229亿美元，传统搜索广告2028年见顶 - 凤凰网",
+   "source": "凤凰网",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBuQWhCZkpuNi0zMEN4VmRfcmNoQ1hkcTlmQlg3WS1VUWd5ZlFEV1B2a3AzTXNzcGlYUzZiQXJYSUNQd3hJbmtpYw?oc=5",
+   "date": "2026-12-07",
+   "summary": "WPP Media预测2027年生成式AI搜索广告收入达229亿美元，传统搜索广告2028年见顶  凤凰网",
+   "body": "WPP Media预测2027年生成式AI搜索广告收入达229亿美元，传统搜索广告2028年见顶  凤凰网",
+   "tags": [
+    "行业",
+    "AI搜索"
+   ]
+  },
+  {
+   "id": "n9ad7d52f5b",
+   "category": "行业",
+   "company": "",
+   "title": "智推时代GEM上线 开启AI营销“广告+推荐”双引擎时代 - 中国科技网",
+   "source": "中国科技网",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCdWhvbEdQU0ZyeGZQU0o3RFZZUW9RTlU0REtlbDRzRDFSS0YyQjRmZWpLeXJNaF9Na24xXzJkMURqcVIwRzBENEI3RUlpUHVVcTh0WXlTc3NwTFEwLW00S0NwRS1Qb3RaZ1ExUXUtMjA?oc=5",
+   "date": "2026-09-28",
+   "summary": "智推时代GEM上线 开启AI营销“广告+推荐”双引擎时代  中国科技网",
+   "body": "智推时代GEM上线 开启AI营销“广告+推荐”双引擎时代  中国科技网",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "nd65f68b2a4",
+   "category": "政策",
+   "company": "",
+   "title": "Google 隐私政策新增例外：连接 Gmail、照片等数据或影响个性化广告 - 白鲸出海",
+   "source": "白鲸出海",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wZWN1d25WV1BadzhjTlFMQ19DX1BVc1hrUWt3MjhVSVlLTHlPZFhpcVBmTDhXYW1WNnNCbnV3clQtRDlmYlZHMnFMUWVkZDRoNU42SXR3Tko?oc=5",
+   "date": "2026-10-26",
+   "summary": "Google 隐私政策新增例外：连接 Gmail、照片等数据或影响个性化广告  白鲸出海",
+   "body": "Google 隐私政策新增例外：连接 Gmail、照片等数据或影响个性化广告  白鲸出海",
+   "tags": [
+    "政策",
+    "出海"
+   ]
+  },
+  {
+   "id": "na60e877089",
+   "category": "客户",
+   "company": "",
+   "title": "珀莱雅又出手做LP，投了正心谷资本 - 投资界",
+   "source": "投资界",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5kd3RnMVI1ZzJfcFhUSzBtMWpNeHNyTTFmTjl0ZWhaUlNLR2xQOWJWTzVBVjBEX1pzcEtpTUw4TVJXbFBNTlZEdmNMYnpndXhCczNLdWRB?oc=5",
+   "date": "2026-09-10",
+   "summary": "珀莱雅又出手做LP，投了正心谷资本  投资界",
+   "body": "珀莱雅又出手做LP，投了正心谷资本  投资界",
+   "tags": [
+    "客户"
+   ]
+  },
+  {
+   "id": "n9a6cf806fb",
+   "category": "客户",
+   "company": "",
+   "title": "宜家中国集中出售8座闲置卖场；珀莱雅接管花知晓董事会；火锅品牌巴奴即将进军香港市场 | 日报 - 凤凰网财经",
+   "source": "凤凰网财经",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE12Z1VsRWs3V0QtUWVLaE9BMWszOVBLTWl0WjdXTFdYUVNDdG1YN0xzdTZoZWJiV2JvQUJDaUZZZ1pTSl9OeUV6VkthdGEwQ1Zw?oc=5",
+   "date": "2026-07-21",
+   "summary": "宜家中国集中出售8座闲置卖场；珀莱雅接管花知晓董事会；火锅品牌巴奴即将进军香港市场 | 日报  凤凰网财经",
+   "body": "宜家中国集中出售8座闲置卖场；珀莱雅接管花知晓董事会；火锅品牌巴奴即将进军香港市场 | 日报  凤凰网财经",
+   "tags": [
+    "客户"
+   ]
+  },
+  {
+   "id": "nf9bbe30aac",
+   "category": "客户",
+   "company": "",
+   "title": "当AI遇上DTC：是降维打击，还是重塑品牌信任的新杠杆？ - 白鲸出海",
+   "source": "白鲸出海",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA4YWxRWUI3X05tNEdJd0ZKS3pzNG9Hb01NR2RIMFo2UmZxYjdxMXJ2dmVuX0xtRXFsWlRxRnFnQW9pWWFsYk12T21DTjc?oc=5",
+   "date": "2026-11-10",
+   "summary": "当AI遇上DTC：是降维打击，还是重塑品牌信任的新杠杆？  白鲸出海",
+   "body": "当AI遇上DTC：是降维打击，还是重塑品牌信任的新杠杆？  白鲸出海",
+   "tags": [
+    "客户",
+    "出海"
+   ]
+  },
+  {
+   "id": "nac282de158",
+   "category": "消费者",
+   "company": "",
+   "title": "抖音“520”消费趋势观察：95后下单量同比增长57%，50岁以上增长76% - 亿欧",
+   "source": "亿欧",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9GQ01RY2Q5ampYbHRQMktlTVRrTGowTGUtdkdZMHFEeDI4YWgyZUNtU2JRd3V4bkRuckVlaHhjWklyb0tDb29yM3M1VVhtenhOSFhBMQ?oc=5",
+   "date": "2026-05-19",
+   "summary": "抖音“520”消费趋势观察：95后下单量同比增长57%，50岁以上增长76%  亿欧",
+   "body": "抖音“520”消费趋势观察：95后下单量同比增长57%，50岁以上增长76%  亿欧",
+   "tags": [
+    "消费者"
+   ]
+  },
   {
    "id": "nf3c0d4296a",
    "category": "竞品",
@@ -5564,180 +5735,6 @@ window.KB_DATA = {
     "竞品",
     "融资",
     "AI搜索"
-   ]
-  },
-  {
-   "id": "n2f74788d4b",
-   "category": "竞品",
-   "company": "",
-   "title": "融资12亿，收入暴涨300%：一家AI广告公司爆了 - 36Kr",
-   "source": "36Kr",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5wQUw5Q1NIVUFPbFBmQ1JGNVBCd3h1ZWRMblllNUNrX1FGN2VPUkJkaG5TN1NjSmNXdmtBYTNGelhUcFpsazc1dnd6YWRJZw?oc=5",
-   "date": "2026-09-20",
-   "summary": "融资12亿，收入暴涨300%：一家AI广告公司爆了  36Kr",
-   "body": "融资12亿，收入暴涨300%：一家AI广告公司爆了  36Kr",
-   "tags": [
-    "竞品",
-    "融资"
-   ]
-  },
-  {
-   "id": "n0a07735ce7",
-   "category": "行业",
-   "company": "",
-   "title": "AI自有光丨AIGC引发智能化营销变革 梅赛德斯-奔驰周娟：科技为营销插上翅膀 - 每日经济新闻",
-   "source": "每日经济新闻",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SMjlpOFdnZzJDVEVqc1UwbGxrSENiaFI3TlUydVBpbHF1ejlUVG04TjBQOVBwR2Rwa1k1aVltekg3NEJwREZhWW9BSEFyLS1iUjlhbXFtZnNOYThUVzdKZlRfblJPQQ?oc=5",
-   "date": "2026-04-26",
-   "summary": "AI自有光丨AIGC引发智能化营销变革 梅赛德斯-奔驰周娟：科技为营销插上翅膀  每日经济新闻",
-   "body": "AI自有光丨AIGC引发智能化营销变革 梅赛德斯-奔驰周娟：科技为营销插上翅膀  每日经济新闻",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "nea3b6908dc",
-   "category": "行业",
-   "company": "",
-   "title": "纵横通信（603602.SH）涨停复盘：AIGC营销为主线，低空经济增添想象空间 - 财富号",
-   "source": "财富号",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QMnFlRzMwVlVSV0xMY3FXQTlma0kxVzVXd2N0T2hnc3ptUi1xbDJvMGZ1Q05OT21MZVJlcnhOZjhxN1E2OXBfQ0o5QzZLQWVPWUJEbW5KeHNKMnJsUDVkZVFGYkhhcFlzd19B?oc=5",
-   "date": "2026-09-30",
-   "summary": "纵横通信（603602.SH）涨停复盘：AIGC营销为主线，低空经济增添想象空间  财富号",
-   "body": "纵横通信（603602.SH）涨停复盘：AIGC营销为主线，低空经济增添想象空间  财富号",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "nd115dc1514",
-   "category": "行业",
-   "company": "",
-   "title": "中国商务广告协会《生成式引擎优化（GEO）》团体标准发布会在上海成功举办 - 36氪",
-   "source": "36氪",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9LQ0dQVERaS3QwWW5sV2hRT2FWTDk0Mk1VTGFmMnVhUHJOdmFzTzljZlduXzFLX1VvUTJ5QnZCTkRlMmdOVTVkN2JGOGk2Zw?oc=5",
-   "date": "2026-10-22",
-   "summary": "中国商务广告协会《生成式引擎优化（GEO）》团体标准发布会在上海成功举办  36氪",
-   "body": "中国商务广告协会《生成式引擎优化（GEO）》团体标准发布会在上海成功举办  36氪",
-   "tags": [
-    "行业",
-    "GEO",
-    "发布会"
-   ]
-  },
-  {
-   "id": "naacd7b78f9",
-   "category": "政策",
-   "company": "",
-   "title": "Google搜索广告增速放缓：AI模式变现承压，市场担忧加剧 - 디지털투데이",
-   "source": "디지털투데이",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPWlp5cUdJaTVPSTdKclFRZi1nU2M1cVh2TGl1UnNhaU1nSnF1QjlLc050aDF5WE1xM01VWm1Qd3RuODctUkw4Nm1PZVJ4bXBkVnpkSENnQzROZEFSQlRlREU2d2xHRTlBYmlpeVl3SEdNVTYyOTFXNmg4SU9CRUg5T3pMUWloeUxGTnczd1l0VmlTWHkySjVrd1Z0TEU4RXJyVV8tQlZZVC0yZkpuMl83N2haZGQyc19zdmF3?oc=5",
-   "date": "2026-11-14",
-   "summary": "Google搜索广告增速放缓：AI模式变现承压，市场担忧加剧  디지털투데이",
-   "body": "Google搜索广告增速放缓：AI模式变现承压，市场担忧加剧  디지털투데이",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "n791b5773e3",
-   "category": "客户",
-   "company": "",
-   "title": "珀莱雅与蚂蚁集团数字蚂力达成战略合作：以科技重塑美妆未来 以绿色定义可持续生态 - 雪球",
-   "source": "雪球",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5LcksxbEphVlJER0lFdXBtOTdIRmtiS0N1RmhqQVVCZ1JZZUQ4ZC04WXJDN2ExOVN5aWtjZXJVZkVnY1IyWGpVTE1tVGkxOWly?oc=5",
-   "date": "2025-05-22",
-   "summary": "珀莱雅与蚂蚁集团数字蚂力达成战略合作：以科技重塑美妆未来 以绿色定义可持续生态  雪球",
-   "body": "珀莱雅与蚂蚁集团数字蚂力达成战略合作：以科技重塑美妆未来 以绿色定义可持续生态  雪球",
-   "tags": [
-    "客户"
-   ]
-  },
-  {
-   "id": "n7448513e2c",
-   "category": "客户",
-   "company": "",
-   "title": "美妆品牌AI广告频频“翻车”，创意先过合规关 - 凤凰网",
-   "source": "凤凰网",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5MWWRoQjFWNzA1NmNmUk9VN185djZiV255NHBJc3REbzdfcFFzRkZCLU51dk1ZMXZHLS1rcjhrbXZ2WVktV1g3eDVicGU?oc=5",
-   "date": "2026-11-13",
-   "summary": "美妆品牌AI广告频频“翻车”，创意先过合规关  凤凰网",
-   "body": "美妆品牌AI广告频频“翻车”，创意先过合规关  凤凰网",
-   "tags": [
-    "客户",
-    "合规"
-   ]
-  },
-  {
-   "id": "nd3e0c7d77c",
-   "category": "消费者",
-   "company": "",
-   "title": "【营销周报】小红书 10 大年度新品趋势：从「功能」到「共生」 - SocialBeta",
-   "source": "SocialBeta",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5jTlFOMVBmVWlnWDRDUmI3cTlLdHlqTzlPcWtaa0o2cUFkWkc3RWFKbTRGejBTSGNObVRfXzBqQk9sZ3pSU25panJGMkZaUQ?oc=5",
-   "date": "2026-03-15",
-   "summary": "【营销周报】小红书 10 大年度新品趋势：从「功能」到「共生」  SocialBeta",
-   "body": "【营销周报】小红书 10 大年度新品趋势：从「功能」到「共生」  SocialBeta",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "n6d9b90c0bb",
-   "category": "消费者",
-   "company": "",
-   "title": "小红书2026种草趋势：“适我主义”如何重塑中国消费者决策 - China Trading Desk",
-   "source": "China Trading Desk",
-   "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPM3V3bUtPYTNRemlyLXNpS0Q3ak5kUTkxOGY0eFBhNUt4eFdmV3FjRk1WNkZDVEFMZlAyV1I0eXVHT2FuVlFlWGQ4ampQTDZ6RFF2bDJzQjR6dWoxZDExTzFOTkJNWWItS3F0RC15dWdHcGRoM1Fpd2NkOWZ2TmFNLXFuQnU2aGhnUVdITk1iYThibjNKWm9RV2x3UlU2YXJPMUMxcC13QjdIRmdTbGxIb01TM05CTUxyYVFpMjFUWVNUWWVMX1pLcG1DYWZDOVFLTUtNM0Zrb3NFM0VtOEd2OU1xdnNMMWtKXzhFVko0UmFXRUhLTHVuUVU5RHdPbGxNVW94Z0hOQlR1ZnlQeGlmNnhoOEhSZ0pudVE5alV0NEdMQWVPTGh5clZ3TGc2SV9wb1J1VHl1UGRxaHJVOEJlV3J2MTA1aUVOTm41WFFrZ2R1U3pqNG1JOTFFSllFeUluaWFxYVczRE1FY1p6Q0RsWXk5b1haZw?oc=5",
-   "date": "2026-09-04",
-   "summary": "小红书2026种草趋势：“适我主义”如何重塑中国消费者决策  China Trading Desk",
-   "body": "小红书2026种草趋势：“适我主义”如何重塑中国消费者决策  China Trading Desk",
-   "tags": [
-    "消费者",
-    "种草"
-   ]
-  },
-  {
-   "id": "n02092bfbe9",
-   "category": "竞品",
-   "company": "",
-   "title": "钛动科技发布营销智能体Navos Pro，尝试把AI接入出海营销流程 - 新浪财经",
-   "source": "新浪财经",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBsbU15S0h1aUNNcGtjVVo1Y0piVzdfZkVYRXFMQjIxZUN3TXl4M3hYcU9JR2JzSktpMnlOc2dqQ1lmamRmUW5Ia2ItajNSYm5iWTVuYzF4NGNuQ0Z5TlZ0Wkx6WE1JUXc5azZWdjBEUU1falFsVW5UMnBYTQ?oc=5",
-   "date": "2026-10-24",
-   "summary": "钛动科技发布营销智能体Navos Pro，尝试把AI接入出海营销流程  新浪财经",
-   "body": "钛动科技发布营销智能体Navos Pro，尝试把AI接入出海营销流程  新浪财经",
-   "tags": [
-    "竞品",
-    "出海"
-   ]
-  },
-  {
-   "id": "n2977fd8ba1",
-   "category": "竞品",
-   "company": "",
-   "title": "AI+SaaS制作内容 让商家既省钱又赚钱？ - 亿邦动力网",
-   "source": "亿邦动力网",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBESWN3QnJPd3RZX3lVdFhJZVRYd2ZFSWlxTmlMQ1p6YkFzODY3ZWtSMTA4X2JyWEQxWHZMSHpwRWRwMDQzX2k0Skl4eWZyclRERjA3Tnhn?oc=5",
-   "date": "2025-04-10",
-   "summary": "AI+SaaS制作内容 让商家既省钱又赚钱？  亿邦动力网",
-   "body": "AI+SaaS制作内容 让商家既省钱又赚钱？  亿邦动力网",
-   "tags": [
-    "竞品"
-   ]
-  },
-  {
-   "id": "nf541f52ed8",
-   "category": "行业",
-   "company": "",
-   "title": "微播易&CAAC：2026年3C数码行业AIGC内容营销实战指南 - Sohu",
-   "source": "Sohu",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT2NHME5IVXNSMHlFbWpkTW92TU1GZDVBckJHX2VRS0phQ213TFZFYkllc3h5ZGUtQzBTTHBOWXNrbEN0eERyVDdiN1E0dWo2NFFqREt1bUJXd3BrNDhnVEpFUTY2cEdCN0xHUjRwWXJ0OW95bFZMd0RjNVBaMG1TVFJsUzdQRDd0T1Uxdg?oc=5",
-   "date": "2026-11-13",
-   "summary": "微播易&CAAC：2026年3C数码行业AIGC内容营销实战指南  Sohu",
-   "body": "微播易&CAAC：2026年3C数码行业AIGC内容营销实战指南  Sohu",
-   "tags": [
-    "行业"
    ]
   }
  ]
