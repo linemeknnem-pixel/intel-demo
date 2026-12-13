@@ -1,10 +1,168 @@
 {
  "meta": {
-  "generated": "2026-12-12",
+  "generated": "2026-12-13",
   "origin": "ingest.py · Google News RSS",
-  "note": "新增 12 条，合计 400 条"
+  "note": "新增 11 条，合计 400 条"
  },
  "items": [
+  {
+   "id": "n2f74788d4b",
+   "category": "竞品",
+   "company": "",
+   "title": "融资12亿，收入暴涨300%：一家AI广告公司爆了 - 36Kr",
+   "source": "36Kr",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5wQUw5Q1NIVUFPbFBmQ1JGNVBCd3h1ZWRMblllNUNrX1FGN2VPUkJkaG5TN1NjSmNXdmtBYTNGelhUcFpsazc1dnd6YWRJZw?oc=5",
+   "date": "2026-09-20",
+   "summary": "融资12亿，收入暴涨300%：一家AI广告公司爆了  36Kr",
+   "body": "融资12亿，收入暴涨300%：一家AI广告公司爆了  36Kr",
+   "tags": [
+    "竞品",
+    "融资"
+   ]
+  },
+  {
+   "id": "n557fe536aa",
+   "category": "行业",
+   "company": "",
+   "title": "智启无境，共擎增长：巨量引擎以AI新质生产力，助力代理商破局增长- 中国日报网 - China Daily",
+   "source": "China Daily",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjJpQ3ViS3VKZkxaeXV2dVp3ZFpyODhaamIxY1hYVksxZURHeDVvUnFwbVZOVkFGZnFfRm5rb09lTVJPTTBWM2NYRWxOdzNtMktkbnc2NDRKTzJiaTF3MGVuaFFWOG0yQ0FYQzEtaXlabzFpT3dlejNFRW5tdEQ3S1RCYw?oc=5",
+   "date": "2026-04-23",
+   "summary": "智启无境，共擎增长：巨量引擎以AI新质生产力，助力代理商破局增长- 中国日报网  China Daily",
+   "body": "智启无境，共擎增长：巨量引擎以AI新质生产力，助力代理商破局增长- 中国日报网  China Daily",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "n3d5dbaaa4d",
+   "category": "行业",
+   "company": "",
+   "title": "Token-Level Advertising：生成式内容里的广告粒度、计费与审计新范式 - CSDN",
+   "source": "CSDN",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91dEpXQlZSV0tISF9KczIzRUdZazdVYXpuamxSTTNnQ3RaTng4SjJINjhnYmNZRXJDd3NGZTlPSDRrMklTRVpqeFZ1ZDdqVEVBRUpyamhCSk5Nb3I4UlJz?oc=5",
+   "date": "2026-12-12",
+   "summary": "Token-Level Advertising：生成式内容里的广告粒度、计费与审计新范式  CSDN",
+   "body": "Token-Level Advertising：生成式内容里的广告粒度、计费与审计新范式  CSDN",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "neaab18c4cc",
+   "category": "行业",
+   "company": "",
+   "title": "AI搜索广告迎来爆发期，WPP预计明年市场规模将达229亿美元 - Sohu",
+   "source": "Sohu",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XTEpuNWtKMU5SWVd0OUF4TldKX3FVZzhNYjJZQzVTNWFFT21saXFVTG9nbGx4cU1jazFNWmxJVWFMeHFsV2ZMUm5ZWHBDWllPWWc?oc=5",
+   "date": "2026-12-08",
+   "summary": "AI搜索广告迎来爆发期，WPP预计明年市场规模将达229亿美元  Sohu",
+   "body": "AI搜索广告迎来爆发期，WPP预计明年市场规模将达229亿美元  Sohu",
+   "tags": [
+    "行业",
+    "AI搜索"
+   ]
+  },
+  {
+   "id": "n5ccecb309f",
+   "category": "行业",
+   "company": "",
+   "title": "全球今年广告支出大涨11%，人工智能与商业广告助推行业繁荣 - 新浪财经",
+   "source": "新浪财经",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdzdCUUx3RXJQZXpZOGt2c3pUR2hKTDZteDVSYWpveWNGbmFHV01ucEtZWEdEOTFiX2traTZyYUh3RE93dnRXODlubnR4X1ZQeTc0TDdsS1lZdldiRlI0TWh4aUVLd2ZuYXUzaDQtN0pnclp1QVY1NW1lWldpLVpobW9jYXVvVlU?oc=5",
+   "date": "2026-12-07",
+   "summary": "全球今年广告支出大涨11%，人工智能与商业广告助推行业繁荣  新浪财经",
+   "body": "全球今年广告支出大涨11%，人工智能与商业广告助推行业繁荣  新浪财经",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "nb73e488371",
+   "category": "政策",
+   "company": "",
+   "title": "AI重塑广告市场效果对比：Meta广告收入增长26% 谷歌搜索业务承压 - Moomoo",
+   "source": "Moomoo",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS28zWmhNQVUyWXdmN2RRcTZHTlJRTDFZVzJGY3ZOcjBnbV9VRDJTbFcyaHBiWEhUdTJiaFpRMEJ5RGVHWmpybV9sQkNMeVRJV0J4UEUxdDB0UHdRRG00WkhqNXhzNS1VdDVjYUFCLS1zbmZZT3JQNGI5NUcxejE4SGxWS2RKenA1TzM0NlFhdTVvZExzSndNYzNFemZGTmhUY2lRNlhqYThoM3hMVE4xdDF3?oc=5",
+   "date": "2026-11-02",
+   "summary": "AI重塑广告市场效果对比：Meta广告收入增长26% 谷歌搜索业务承压  Moomoo",
+   "body": "AI重塑广告市场效果对比：Meta广告收入增长26% 谷歌搜索业务承压  Moomoo",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n8359bbb55c",
+   "category": "客户",
+   "company": "",
+   "title": "东方证券：双十一大促去繁就简 美妆格局向上集中 - 金融界",
+   "source": "金融界",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ka2o4SnVJRVVuaU1hdWs2emtDOWRpUXhmbjZtenJuZEpQODJ0dUozb3NKaVNvUF8tZ2ZhY1lFWExVajRzX2NvZXpwUmlGWFlsMVZTQ1FUZVVJVzhQMF9nYW1veFdVWkdFN3l0eElmZmFPa3Fl?oc=5",
+   "date": "2026-11-19",
+   "summary": "东方证券：双十一大促去繁就简 美妆格局向上集中  金融界",
+   "body": "东方证券：双十一大促去繁就简 美妆格局向上集中  金融界",
+   "tags": [
+    "客户"
+   ]
+  },
+  {
+   "id": "n23d0a17ef2",
+   "category": "客户",
+   "company": "",
+   "title": "天猫双11终榜来了！珀莱雅、波司登、山下有松冲上行业榜首- 零售 - 亿邦动力",
+   "source": "亿邦动力",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9rOUJjZ21fMHZKT3dYZkE1dWs1YjFoQVJJek1SY1NLT29IakhrcmFaOUNpV19fcEJoWHRBSHE5dDVLMUVRWk96ZWU5ODlGbGVwMUJfSUdB?oc=5",
+   "date": "2026-11-16",
+   "summary": "天猫双11终榜来了！珀莱雅、波司登、山下有松冲上行业榜首- 零售  亿邦动力",
+   "body": "天猫双11终榜来了！珀莱雅、波司登、山下有松冲上行业榜首- 零售  亿邦动力",
+   "tags": [
+    "客户"
+   ]
+  },
+  {
+   "id": "n7448513e2c",
+   "category": "客户",
+   "company": "",
+   "title": "美妆品牌AI广告频频“翻车”，创意先过合规关 - 凤凰网",
+   "source": "凤凰网",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5MWWRoQjFWNzA1NmNmUk9VN185djZiV255NHBJc3REbzdfcFFzRkZCLU51dk1ZMXZHLS1rcjhrbXZ2WVktV1g3eDVicGU?oc=5",
+   "date": "2026-11-13",
+   "summary": "美妆品牌AI广告频频“翻车”，创意先过合规关  凤凰网",
+   "body": "美妆品牌AI广告频频“翻车”，创意先过合规关  凤凰网",
+   "tags": [
+    "客户",
+    "合规"
+   ]
+  },
+  {
+   "id": "nd3e0c7d77c",
+   "category": "消费者",
+   "company": "",
+   "title": "【营销周报】小红书 10 大年度新品趋势：从「功能」到「共生」 - SocialBeta",
+   "source": "SocialBeta",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5jTlFOMVBmVWlnWDRDUmI3cTlLdHlqTzlPcWtaa0o2cUFkWkc3RWFKbTRGejBTSGNObVRfXzBqQk9sZ3pSU25panJGMkZaUQ?oc=5",
+   "date": "2026-03-15",
+   "summary": "【营销周报】小红书 10 大年度新品趋势：从「功能」到「共生」  SocialBeta",
+   "body": "【营销周报】小红书 10 大年度新品趋势：从「功能」到「共生」  SocialBeta",
+   "tags": [
+    "消费者"
+   ]
+  },
+  {
+   "id": "n6d9b90c0bb",
+   "category": "消费者",
+   "company": "",
+   "title": "小红书2026种草趋势：“适我主义”如何重塑中国消费者决策 - China Trading Desk",
+   "source": "China Trading Desk",
+   "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxPM3V3bUtPYTNRemlyLXNpS0Q3ak5kUTkxOGY0eFBhNUt4eFdmV3FjRk1WNkZDVEFMZlAyV1I0eXVHT2FuVlFlWGQ4ampQTDZ6RFF2bDJzQjR6dWoxZDExTzFOTkJNWWItS3F0RC15dWdHcGRoM1Fpd2NkOWZ2TmFNLXFuQnU2aGhnUVdITk1iYThibjNKWm9RV2x3UlU2YXJPMUMxcC13QjdIRmdTbGxIb01TM05CTUxyYVFpMjFUWVNUWWVMX1pLcG1DYWZDOVFLTUtNM0Zrb3NFM0VtOEd2OU1xdnNMMWtKXzhFVko0UmFXRUhLTHVuUVU5RHdPbGxNVW94Z0hOQlR1ZnlQeGlmNnhoOEhSZ0pudVE5alV0NEdMQWVPTGh5clZ3TGc2SV9wb1J1VHl1UGRxaHJVOEJlV3J2MTA1aUVOTm41WFFrZ2R1U3pqNG1JOTFFSllFeUluaWFxYVczRE1FY1p6Q0RsWXk5b1haZw?oc=5",
+   "date": "2026-09-04",
+   "summary": "小红书2026种草趋势：“适我主义”如何重塑中国消费者决策  China Trading Desk",
+   "body": "小红书2026种草趋势：“适我主义”如何重塑中国消费者决策  China Trading Desk",
+   "tags": [
+    "消费者",
+    "种草"
+   ]
+  },
   {
    "id": "ndd0c131064",
    "category": "竞品",
@@ -5573,167 +5731,6 @@
    "body": "钛动科技携手阿里云万镜一刻，验证AI创意规模化落地路径  雪球",
    "tags": [
     "竞品"
-   ]
-  },
-  {
-   "id": "n7307cde695",
-   "category": "竞品",
-   "company": "",
-   "title": "估值366亿！AI视频独角兽又融资，英特尔投了 - 智东西",
-   "source": "智东西",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9laEwtdm04RU04eDg4VUJPZ3RBZnZkZVQ3YkVRaHB3NXY4bzZsRGxSbHNybVZRNmJERk1VcUVidGtPUlFBQ3hjRw?oc=5",
-   "date": "2026-08-17",
-   "summary": "估值366亿！AI视频独角兽又融资，英特尔投了  智东西",
-   "body": "估值366亿！AI视频独角兽又融资，英特尔投了  智东西",
-   "tags": [
-    "竞品",
-    "融资",
-    "独角兽"
-   ]
-  },
-  {
-   "id": "n25e9ed8548",
-   "category": "政策",
-   "company": "",
-   "title": "Meta为Muse投电视广告：AI创作工具大众化传播与产品逻辑解析 - CSDN",
-   "source": "CSDN",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9zSDRVVEhJcFl4OVdUaVhFOEpKVHVkSW9CaTNIYXUxcGk3dS1zOEdneVlrT3ZvMlN6aW9tZ1poZHJnWk1YV2MtX3M2Z3dmcHNJTDB1YWxiYnFtZkVYU1pz?oc=5",
-   "date": "2026-11-03",
-   "summary": "Meta为Muse投电视广告：AI创作工具大众化传播与产品逻辑解析  CSDN",
-   "body": "Meta为Muse投电视广告：AI创作工具大众化传播与产品逻辑解析  CSDN",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "na8bbf716ed",
-   "category": "政策",
-   "company": "",
-   "title": "谷歌调整K-12教育AI政策：Gemini、搜索等服务默认关闭 - 凤凰网科技",
-   "source": "凤凰网科技",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5RYkhzTlFZTjNoXzEzYk1nYXE5NUpsRm1EVUhTdDdxRUxPYjNkSDdHc1N4eDN2SUpHWVJJdkRFSlhMY0NsVFJ2TEVrV0M?oc=5",
-   "date": "2026-11-04",
-   "summary": "谷歌调整K-12教育AI政策：Gemini、搜索等服务默认关闭  凤凰网科技",
-   "body": "谷歌调整K-12教育AI政策：Gemini、搜索等服务默认关闭  凤凰网科技",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "n9193f190ce",
-   "category": "客户",
-   "company": "",
-   "title": "美妆品牌AI广告频频“翻车”，创意先过合规关 - 手机新浪网",
-   "source": "手机新浪网",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ1BhUmhqWnJlVHRYc2NkalhWYk84c0tRT3NvSTUtOWx4Tjdrb2NadV94TlJyMDNmUmI4TV8zMEh2NVlYc1hUaWpZaGRDbFdhTGl3bG9yZjhkdzBFOFE4TUJWWm1lTk5XSmJfV3RZdjJFOExfTV9ZVmIzTElLZTlISjhUVDdCQUEzLXlpaVVRZw?oc=5",
-   "date": "2026-11-15",
-   "summary": "美妆品牌AI广告频频“翻车”，创意先过合规关  手机新浪网",
-   "body": "美妆品牌AI广告频频“翻车”，创意先过合规关  手机新浪网",
-   "tags": [
-    "客户",
-    "合规"
-   ]
-  },
-  {
-   "id": "n890f18d9ab",
-   "category": "客户",
-   "company": "",
-   "title": "知名美妆品牌“翻车”，AI营销乱象频发 - 财富号",
-   "source": "财富号",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9JeFZXdlRib0R0MXN4Y0wwZDRpWmxtaTRXZmRuS190aHNTcHR1eTJxNXo1aDNMa2g3T2swZWdyTVl3TkFGaTJ2b0lGdDZId0NVTlVkZWl4Y3NoUXpBZkdEZ3I1U3VUOXRZQ2t3?oc=5",
-   "date": "2026-10-04",
-   "summary": "知名美妆品牌“翻车”，AI营销乱象频发  财富号",
-   "body": "知名美妆品牌“翻车”，AI营销乱象频发  财富号",
-   "tags": [
-    "客户"
-   ]
-  },
-  {
-   "id": "n60aad05b90",
-   "category": "客户",
-   "company": "",
-   "title": "钛镁AI成为中国商务广告协会数字营销专业委员会理事单位 - 新京报",
-   "source": "新京报",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE81Wk5WT29MWGxBbkw5al9FVHo3VXgydGpsZFE4dzlId0U0azFZM0NsS0tVYmFXUDJWUmlDejQwbWxoYl9INHQ4eGdJMHMxYktIcm5SR01peFl5emFIcUIxQ2dn?oc=5",
-   "date": "2026-06-02",
-   "summary": "钛镁AI成为中国商务广告协会数字营销专业委员会理事单位  新京报",
-   "body": "钛镁AI成为中国商务广告协会数字营销专业委员会理事单位  新京报",
-   "tags": [
-    "客户"
-   ]
-  },
-  {
-   "id": "nee1cf76ab2",
-   "category": "消费者",
-   "company": "",
-   "title": "抖音生活服务2026文旅消费趋势报告：AI重塑用户体验，升级商家经营_行业动态 - 投资界",
-   "source": "投资界",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82QUQwMWRrdWFTNG8zNHlGd1diVnJLMDhVbUhDUWZwTkl1VFpBQ0hEUHZKdktudlJ4V0JRRVhUZTJxS3gxNGxENm1pSEk2LXR3OW9VaXlNSFQ?oc=5",
-   "date": "2026-06-26",
-   "summary": "抖音生活服务2026文旅消费趋势报告：AI重塑用户体验，升级商家经营_行业动态  投资界",
-   "body": "抖音生活服务2026文旅消费趋势报告：AI重塑用户体验，升级商家经营_行业动态  投资界",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "n47a0d33f2e",
-   "category": "消费者",
-   "company": "",
-   "title": "种草情报局|小红书宠物营销,9月趋势洞察 - 流媒体网",
-   "source": "流媒体网",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9CWXdVeF95MDNlUG9PbWpjUEt2N0VHVm4tQmRyMUlJWl9iU0dUR19fY3k1aXQ0dVExYU9pcXBkSktDMFdUMDdXTDZERFVIX3I3c2lZZGxiMlZ3eW8?oc=5",
-   "date": "2026-09-28",
-   "summary": "种草情报局|小红书宠物营销,9月趋势洞察  流媒体网",
-   "body": "种草情报局|小红书宠物营销,9月趋势洞察  流媒体网",
-   "tags": [
-    "消费者",
-    "种草"
-   ]
-  },
-  {
-   "id": "n2b285a44eb",
-   "category": "消费者",
-   "company": "",
-   "title": "2026年的美妆趋势，都藏在年轻人让自己“更好”的愿望里 - 中华网生活",
-   "source": "中华网生活",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBqS1JMYVJFOC14N0pqenVucWdLUEE3RVZxQUdQaFZoVzl6TUZvSXQ1YXZSNFl3a0E3UG9BN1kwTWlVS2YwV3pXSWlDNjlNOXhPWG5FcnJONEFkaE5oc3ZPNjRybw?oc=5",
-   "date": "2026-03-31",
-   "summary": "2026年的美妆趋势，都藏在年轻人让自己“更好”的愿望里  中华网生活",
-   "body": "2026年的美妆趋势，都藏在年轻人让自己“更好”的愿望里  中华网生活",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "n802e0237b5",
-   "category": "竞品",
-   "company": "",
-   "title": "钛动科技港股IPO：规模扩张依赖高杠杆财务模式应收款激增远超收入规模实控人减持、股东清仓离场 - 新浪财经",
-   "source": "新浪财经",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVHRaQ0IzTEtISmdYZjVXYm9objR4MmJrTG5fV1BmaWJEbjAycGpvZmFSWDJOZndzWmEwX0dZdUN6S1BYWnZENDF2WGQ3X0EwQVRMcXhOVkhjOFRocmNfSGlMbk5ucV9xZmdYbGthV29PendPZVpNQVNqY2lCQmdROEZzZ2w?oc=5",
-   "date": "2026-03-06",
-   "summary": "钛动科技港股IPO：规模扩张依赖高杠杆财务模式应收款激增远超收入规模实控人减持、股东清仓离场  新浪财经",
-   "body": "钛动科技港股IPO：规模扩张依赖高杠杆财务模式应收款激增远超收入规模实控人减持、股东清仓离场  新浪财经",
-   "tags": [
-    "竞品",
-    "IPO"
-   ]
-  },
-  {
-   "id": "n91681a7fd8",
-   "category": "竞品",
-   "company": "",
-   "title": "AI搜索营销公司Profound获1.8亿美元D轮融资，估值达18亿美元 - TradingView",
-   "source": "TradingView",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0yT0N5UDNVaGxWUWYwMDUycHBGQmJLa29RSDBZeWwzXzdWajVqSExLdlFCQU1Kbm9IMC1yY01hVFBMcUc5N3BKWlE5QlZrY3ZVdENsbzIyV21FZlp6bE1mQ0xwVTQ0Zw?oc=5",
-   "date": "2026-09-15",
-   "summary": "AI搜索营销公司Profound获1.8亿美元D轮融资，估值达18亿美元  TradingView",
-   "body": "AI搜索营销公司Profound获1.8亿美元D轮融资，估值达18亿美元  TradingView",
-   "tags": [
-    "竞品",
-    "融资",
-    "AI搜索"
    ]
   }
  ]
