@@ -1,10 +1,155 @@
 {
  "meta": {
-  "generated": "2026-12-13",
+  "generated": "2026-12-14",
   "origin": "ingest.py · Google News RSS",
-  "note": "新增 11 条，合计 400 条"
+  "note": "新增 10 条，合计 400 条"
  },
  "items": [
+  {
+   "id": "n1525de4759",
+   "category": "竞品",
+   "company": "",
+   "title": "从Token到场景，“AI第一岛”琶洲重塑数字文化产业范式 - 21财经",
+   "source": "21财经",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdGRQTlh5SmY1OWlQbWUwS2d1QWpueld4VUFPQjluZFFTVmFTOFgxSnlYdklxR2E3WGxTSkVWQWZQTGhDcDJwOG5rSVFndVR1Wk1HX2c4aDJORTB4d0lOZXNoRU5uQkIwRmh6dHNTTVBHNkU1NEVoWk5nWGM0emVDekVzTkpMNklObTJXMkg5OA?oc=5",
+   "date": "2026-11-24",
+   "summary": "从Token到场景，“AI第一岛”琶洲重塑数字文化产业范式  21财经",
+   "body": "从Token到场景，“AI第一岛”琶洲重塑数字文化产业范式  21财经",
+   "tags": [
+    "竞品"
+   ]
+  },
+  {
+   "id": "na681e91db2",
+   "category": "竞品",
+   "company": "",
+   "title": "AI搜索营销公司Profound获1.8亿美元D轮融资，估值达18亿美元 - TradingView",
+   "source": "TradingView",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1wencwMjczOHZncllaLWJZYUI4VUk4Njl2MDdJOE9WbDlMaVVlel9GQzd6TGVfQldTN05LY1NSUDJRa2FQZVNzZ2JBX2tEbVBCSXY5R0xpeG92WVlIdFVBV1VXamZIQQ?oc=5",
+   "date": "2026-09-15",
+   "summary": "AI搜索营销公司Profound获1.8亿美元D轮融资，估值达18亿美元  TradingView",
+   "body": "AI搜索营销公司Profound获1.8亿美元D轮融资，估值达18亿美元  TradingView",
+   "tags": [
+    "竞品",
+    "融资",
+    "AI搜索"
+   ]
+  },
+  {
+   "id": "nd1c6c62926",
+   "category": "行业",
+   "company": "",
+   "title": "App Growing:《2026全球手游与应用营销趋势：AI打败AI》 - 发现报告",
+   "source": "发现报告",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE45d1FvYVp0Q0hRUmlMVTJnYXE5OXNsMkZVRExZYUFEcnkwblZVQkxfamJ2dXM4RUloTFBITEFpMFBTcE1TYW96TVFOTG1fQms4?oc=5",
+   "date": "2026-04-08",
+   "summary": "App Growing:《2026全球手游与应用营销趋势：AI打败AI》  发现报告",
+   "body": "App Growing:《2026全球手游与应用营销趋势：AI打败AI》  发现报告",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "nf760ae618f",
+   "category": "政策",
+   "company": "",
+   "title": "共振成势：TikTok for Business年度出海营销峰会揭示2027年新方向 - 36氪出海",
+   "source": "36氪出海",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9ieGY1a25ZMXh0YnFjQi1lZ0R1bWJMMThKQWRTTHVGR1B4ZWppSWNIMXNneTFQMk9GaWlKYnVGM1JiQUR3dFE?oc=5",
+   "date": "2026-12-14",
+   "summary": "共振成势：TikTok for Business年度出海营销峰会揭示2027年新方向  36氪出海",
+   "body": "共振成势：TikTok for Business年度出海营销峰会揭示2027年新方向  36氪出海",
+   "tags": [
+    "政策",
+    "出海"
+   ]
+  },
+  {
+   "id": "nadf44e2d47",
+   "category": "政策",
+   "company": "",
+   "title": "Meta的AI优势不在模型，在广告——腾讯和字节也在走同一条路 - 36氪",
+   "source": "36氪",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAwYVA1OF9DMGtSZ1RLWDdsTXpEWkZ1YzVfQXhLb1VpMnN3eWRvRjNyaW1KQ0c2eVYxMy1KWlRibnc3TXJGZWFKQ2dTdlNtZw?oc=5",
+   "date": "2026-10-15",
+   "summary": "Meta的AI优势不在模型，在广告——腾讯和字节也在走同一条路  36氪",
+   "body": "Meta的AI优势不在模型，在广告——腾讯和字节也在走同一条路  36氪",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n20900954df",
+   "category": "客户",
+   "company": "",
+   "title": "营销AI落地四步法：砍需求、压场景、锁闭环、养数据 - CSDN",
+   "source": "CSDN",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50aWprVHQza3lvdkVNdDZHUUo1OUZfTVJ6WFNIZ1JLY25oX0s1cDMzUXF4ODl0WFlURGpoRXNCRzlSeTdPVjMwSW80MUt2WEgzSGMwUGFNb1hGb3A0N3Jz?oc=5",
+   "date": "2026-12-13",
+   "summary": "营销AI落地四步法：砍需求、压场景、锁闭环、养数据  CSDN",
+   "body": "营销AI落地四步法：砍需求、压场景、锁闭环、养数据  CSDN",
+   "tags": [
+    "客户"
+   ]
+  },
+  {
+   "id": "nc32f8e7e58",
+   "category": "客户",
+   "company": "",
+   "title": "AI硬件出海，别当“背景板”，GTC2026 Shanghai「AI硬件专区」邀你占位 - 品牌方舟BrandArk",
+   "source": "品牌方舟BrandArk",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9qOXUxWVJwb2QwSFZjT3dKeWl5YWdOVjVkc0NDQUFSUG54aTJpMUVGVW5SaGJNNjRGUDdWb2daaENVRDE5b1g5S2l6TQ?oc=5",
+   "date": "2026-10-21",
+   "summary": "AI硬件出海，别当“背景板”，GTC2026 Shanghai「AI硬件专区」邀你占位  品牌方舟BrandArk",
+   "body": "AI硬件出海，别当“背景板”，GTC2026 Shanghai「AI硬件专区」邀你占位  品牌方舟BrandArk",
+   "tags": [
+    "客户",
+    "出海"
+   ]
+  },
+  {
+   "id": "n6f20498cae",
+   "category": "消费者",
+   "company": "",
+   "title": "兴趣种草新趋势 | 小红书“手搓”生活实录 - https://www.itopmarketing.com/",
+   "source": "https://www.itopmarketing.com/",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBYdEQ3MGVvSmpuamhXMS1NN1hSNlhmWUltQzBZQVZTVHVRcjdDQWs3Nk1QRkRMLW9KX0Z1ZU5tb3RJQ3RJZjVRY0dtOA?oc=5",
+   "date": "2026-05-17",
+   "summary": "兴趣种草新趋势 | 小红书“手搓”生活实录  https://www.itopmarketing.com/",
+   "body": "兴趣种草新趋势 | 小红书“手搓”生活实录  https://www.itopmarketing.com/",
+   "tags": [
+    "消费者",
+    "种草"
+   ]
+  },
+  {
+   "id": "nee1cf76ab2",
+   "category": "消费者",
+   "company": "",
+   "title": "抖音生活服务2026文旅消费趋势报告：AI重塑用户体验，升级商家经营_行业动态 - 投资界",
+   "source": "投资界",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE82QUQwMWRrdWFTNG8zNHlGd1diVnJLMDhVbUhDUWZwTkl1VFpBQ0hEUHZKdktudlJ4V0JRRVhUZTJxS3gxNGxENm1pSEk2LXR3OW9VaXlNSFQ?oc=5",
+   "date": "2026-06-26",
+   "summary": "抖音生活服务2026文旅消费趋势报告：AI重塑用户体验，升级商家经营_行业动态  投资界",
+   "body": "抖音生活服务2026文旅消费趋势报告：AI重塑用户体验，升级商家经营_行业动态  投资界",
+   "tags": [
+    "消费者"
+   ]
+  },
+  {
+   "id": "n2b285a44eb",
+   "category": "消费者",
+   "company": "",
+   "title": "2026年的美妆趋势，都藏在年轻人让自己“更好”的愿望里 - 中华网生活",
+   "source": "中华网生活",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBqS1JMYVJFOC14N0pqenVucWdLUEE3RVZxQUdQaFZoVzl6TUZvSXQ1YXZSNFl3a0E3UG9BN1kwTWlVS2YwV3pXSWlDNjlNOXhPWG5FcnJONEFkaE5oc3ZPNjRybw?oc=5",
+   "date": "2026-03-31",
+   "summary": "2026年的美妆趋势，都藏在年轻人让自己“更好”的愿望里  中华网生活",
+   "body": "2026年的美妆趋势，都藏在年轻人让自己“更好”的愿望里  中华网生活",
+   "tags": [
+    "消费者"
+   ]
+  },
   {
    "id": "n2f74788d4b",
    "category": "竞品",
@@ -5590,147 +5735,6 @@
    "body": "Jiro 的“Dropshot AI”内容创作量突破 440 万……7 个月内增长 10 倍  벤처스퀘어",
    "tags": [
     "行业"
-   ]
-  },
-  {
-   "id": "n40dd4b6ade",
-   "category": "行业",
-   "company": "",
-   "title": "世界杯上的广告，都是AI做的？ - 36Kr",
-   "source": "36Kr",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5kSnBQZi1BNFQ2SE9Jam5RcnFpeU5NZlByZDZsekpyNnQyajBfTEZEREhZY0I5LW51WXZncUp0bkxpOEJBVW1KTzRudExaUQ?oc=5",
-   "date": "2026-06-03",
-   "summary": "世界杯上的广告，都是AI做的？  36Kr",
-   "body": "世界杯上的广告，都是AI做的？  36Kr",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "n6f4ec17471",
-   "category": "政策",
-   "company": "",
-   "title": "Meta、TikTok和Google反对印尼AI版权法修订草案 - 维度网",
-   "source": "维度网",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VWGVsdWVCYjNlSG4yRV9OOTZnUldIc3NTUmxIUW5mdHZkdVB2cW1obmhQd3VjbHZwaE5BNGFnLVVCRkJ3am90eFIxTFJjYndxaUVZQ3Uza0c?oc=5",
-   "date": "2026-11-16",
-   "summary": "Meta、TikTok和Google反对印尼AI版权法修订草案  维度网",
-   "body": "Meta、TikTok和Google反对印尼AI版权法修订草案  维度网",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "n15730b6bcc",
-   "category": "政策",
-   "company": "",
-   "title": "TikTok 推出 Buy Direct Checkout 和 AI Shopping Assistant - Unite.AI",
-   "source": "Unite.AI",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNT2VLRmFwVDNHMFdDcXRveE91TG03YVdDLU9aeUt0Q2FzYnFFTy1naHlDTy1RYURqdEJTNkFTX1lxLTU5UW5EZzhPVF9BenBGYXRHY2VTdmVCNk9ISm1CVkxtNDk3SnY1WXBaREY2NUh6VFkwWGJfQl9RU0RPaFhYUldVYWM4eklBR2ZPQ0ZkTGh1Zw?oc=5",
-   "date": "2026-10-05",
-   "summary": "TikTok 推出 Buy Direct Checkout 和 AI Shopping Assistant  Unite.AI",
-   "body": "TikTok 推出 Buy Direct Checkout 和 AI Shopping Assistant  Unite.AI",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "n42c26baf53",
-   "category": "政策",
-   "company": "",
-   "title": "TikTok单月分账破亿，2026短剧出海都在卷什么？ - ThePaper.cn",
-   "source": "ThePaper.cn",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rbzVxMkVXZzM1QUlrTjMtbk1BaTd6d2ZjbU8xQXRvTU9wRGU4bkswR25RUDd0ZmZDcWFKNktpRjdNWGczTkFDVDc0dnhWcElGR0VkWjFqU2c5VHNka2VHZw?oc=5",
-   "date": "2026-05-26",
-   "summary": "TikTok单月分账破亿，2026短剧出海都在卷什么？  ThePaper.cn",
-   "body": "TikTok单月分账破亿，2026短剧出海都在卷什么？  ThePaper.cn",
-   "tags": [
-    "政策",
-    "出海"
-   ]
-  },
-  {
-   "id": "n65586cbe82",
-   "category": "政策",
-   "company": "",
-   "title": "谷歌调整K-12教育AI政策：Gemini、搜索等服务默认关闭 - 凤凰网",
-   "source": "凤凰网",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBMUUdYODdkUWZUbTdYcU9BbjhORW5Yb1ZWQ3dxZ2pUVTB2NE9BTlhRSlJMQTVibWNYdXUzWFRSQnZ4ZzFDNkRMMg?oc=5",
-   "date": "2026-11-04",
-   "summary": "谷歌调整K-12教育AI政策：Gemini、搜索等服务默认关闭  凤凰网",
-   "body": "谷歌调整K-12教育AI政策：Gemini、搜索等服务默认关闭  凤凰网",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "nccc1a37da6",
-   "category": "消费者",
-   "company": "",
-   "title": "深圳城市趋势报告发布：小红书上民间交流火热，共同呈现“未来生活样板间” - ThePaper.cn",
-   "source": "ThePaper.cn",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43ZnBHQlpJWGpBT0hGQ0hFRWpVYVpFY1d1NWxlOEdRZmxOd002cElQVTdsd1JoNDBYT2U4OEZMOW02YkhhLUU0amRiRHh2cFNTR09NTVZGUWZKVHh3QzRSVA?oc=5",
-   "date": "2026-11-16",
-   "summary": "深圳城市趋势报告发布：小红书上民间交流火热，共同呈现“未来生活样板间”  ThePaper.cn",
-   "body": "深圳城市趋势报告发布：小红书上民间交流火热，共同呈现“未来生活样板间”  ThePaper.cn",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "n7822e43d60",
-   "category": "消费者",
-   "company": "",
-   "title": "小红书联合南方日报发布《2026小红书深圳未来城市趋势观察报告》 - Sohu",
-   "source": "Sohu",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdkE4dEt0cGN0Yi14SUN4UmxzWDBWcml2YXZZQ3hJUkdHM1ZPLXhXR2llc1ZLczJUeHV2VUFRdTNyTUxGTmFHY3VBMnNVVXFxWFJwT3VYWFYtSWZFdzN6ZklPU19iVTI5NXFIOC1sdG5SLXJRSzhWT2RfYmszM0NjX2hBMGFrVUxrN0cyQw?oc=5",
-   "date": "2026-11-16",
-   "summary": "小红书联合南方日报发布《2026小红书深圳未来城市趋势观察报告》  Sohu",
-   "body": "小红书联合南方日报发布《2026小红书深圳未来城市趋势观察报告》  Sohu",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "n13e27f406a",
-   "category": "竞品",
-   "company": "",
-   "title": "越理解人，AI才越有用——专访特赞科技Tezign总裁王雨婷 - 新华网上海频道",
-   "source": "新华网上海频道",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1YbGhiVHhjRjZ1RUIwdjMxaXFFRGlzMjJndVhNdVNuWHk3NWllVWtjbkZsZGNyX3RjRjlKR0U4VTlaVlBZVHBRUkhLZmtwUzFjWklQaF93WXp5MlFua3EybzkxU2VJZHRIbUFLampZNFkycTQ4?oc=5",
-   "date": "2026-10-24",
-   "summary": "越理解人，AI才越有用——专访特赞科技Tezign总裁王雨婷  新华网上海频道",
-   "body": "越理解人，AI才越有用——专访特赞科技Tezign总裁王雨婷  新华网上海频道",
-   "tags": [
-    "竞品"
-   ]
-  },
-  {
-   "id": "n4a63dc6a80",
-   "category": "竞品",
-   "company": "",
-   "title": "特赞科技创始人范凌：“我一直想做的事情就是把科技带到创意领域里” - 上海新闻",
-   "source": "上海新闻",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PRUJrN1pqdU1DMWlwZk5yMzZOc1RuTzRVLUZtclFKaEl5LWZpQ1F5WkdKZ0hoWUJXNjh3SmFyOWRrTXhwd2pCbjl1VnM0dkg1NkpyaWJNalZnbGQwVmNuYzlvdjI2X2NtSmZHVQ?oc=5",
-   "date": "2025-04-30",
-   "summary": "特赞科技创始人范凌：“我一直想做的事情就是把科技带到创意领域里”  上海新闻",
-   "body": "特赞科技创始人范凌：“我一直想做的事情就是把科技带到创意领域里”  上海新闻",
-   "tags": [
-    "竞品"
-   ]
-  },
-  {
-   "id": "n0658123edb",
-   "category": "竞品",
-   "company": "",
-   "title": "钛动科技携手阿里云万镜一刻，验证AI创意规模化落地路径 - 雪球",
-   "source": "雪球",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JMGFkMTdLUUhNQS0xZnRkUEtIdnNoYzFUY1d0Sl9QLWhkdUFPWVNCUmFoOTVLQjU3b0w4RDN4Yi1CQmRTNFQyTHBuSXFQYndF?oc=5",
-   "date": "2026-05-26",
-   "summary": "钛动科技携手阿里云万镜一刻，验证AI创意规模化落地路径  雪球",
-   "body": "钛动科技携手阿里云万镜一刻，验证AI创意规模化落地路径  雪球",
-   "tags": [
-    "竞品"
    ]
   }
  ]
