@@ -1,11 +1,207 @@
 /* 自动生成 by scripts/ingest.py —— 请勿手改 */
 window.KB_DATA = {
  "meta": {
-  "generated": "2026-12-14",
+  "generated": "2026-12-15",
   "origin": "ingest.py · Google News RSS",
-  "note": "新增 10 条，合计 400 条"
+  "note": "新增 14 条，合计 400 条"
  },
  "items": [
+  {
+   "id": "n4a63dc6a80",
+   "category": "竞品",
+   "company": "",
+   "title": "特赞科技创始人范凌：“我一直想做的事情就是把科技带到创意领域里” - 上海新闻",
+   "source": "上海新闻",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PRUJrN1pqdU1DMWlwZk5yMzZOc1RuTzRVLUZtclFKaEl5LWZpQ1F5WkdKZ0hoWUJXNjh3SmFyOWRrTXhwd2pCbjl1VnM0dkg1NkpyaWJNalZnbGQwVmNuYzlvdjI2X2NtSmZHVQ?oc=5",
+   "date": "2025-04-30",
+   "summary": "特赞科技创始人范凌：“我一直想做的事情就是把科技带到创意领域里”  上海新闻",
+   "body": "特赞科技创始人范凌：“我一直想做的事情就是把科技带到创意领域里”  上海新闻",
+   "tags": [
+    "竞品"
+   ]
+  },
+  {
+   "id": "n4e678dbb29",
+   "category": "行业",
+   "company": "",
+   "title": "港股异动丨趣致集团快速拉升涨近8%，携AIGC平台亮相WAIC，AI营销收入同比翻倍-证券之星 - 证券之星",
+   "source": "证券之星",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCcjdrZXJIOWp5VmYtZTU4LW5FUlBPblZOVUJzellpWjYxakdhUk44bE5Ya2pzb0c4SlFYbnlHOFdyWkhWczgtYTlLUlQ2THpnNmVGdGk0c2tXN2RvcEE?oc=5",
+   "date": "2026-12-11",
+   "summary": "港股异动丨趣致集团快速拉升涨近8%，携AIGC平台亮相WAIC，AI营销收入同比翻倍-证券之星  证券之星",
+   "body": "港股异动丨趣致集团快速拉升涨近8%，携AIGC平台亮相WAIC，AI营销收入同比翻倍-证券之星  证券之星",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "n167471c414",
+   "category": "行业",
+   "company": "",
+   "title": "巨量引擎发布AIGC营销倡议，明确后续治理重点_科技 - 中金在线",
+   "source": "中金在线",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1jQkdPZ2IwSEQzNmVVa3dlMzhVVjhBazAtcDlJSC1TR2RraFVHbHFmMldnSFFtR2w5R182LXhkNzJYLUZ3VVZqaE14SlF5ckdodmRQR0FTQVk2VmNUX3JEMDE3LVlLbnZic05ORzBQTnQwaU5POVE?oc=5",
+   "date": "2026-12-07",
+   "summary": "巨量引擎发布AIGC营销倡议，明确后续治理重点_科技  中金在线",
+   "body": "巨量引擎发布AIGC营销倡议，明确后续治理重点_科技  中金在线",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "n90db25ed63",
+   "category": "行业",
+   "company": "",
+   "title": "AI营销专家灵狐副总裁崔娜娜：品牌如何用AI重筑618增长新路径 - 中华网",
+   "source": "中华网",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtNTVFUXFTVTRhSlBvY0xiazRUWXh6Z29ieUt6UkZUempFWkFCd1ZYbmJiT1BGRk9YZzZRYjJFSjJ3SlpMcjl1TWtld1hIenNOOEpXTDJGM1NmNU9FYmc?oc=5",
+   "date": "2026-06-18",
+   "summary": "AI营销专家灵狐副总裁崔娜娜：品牌如何用AI重筑618增长新路径  中华网",
+   "body": "AI营销专家灵狐副总裁崔娜娜：品牌如何用AI重筑618增长新路径  中华网",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "n3e10c455ae",
+   "category": "行业",
+   "company": "",
+   "title": "七部门印发《广告产业发展“十五五”规划》，规范AI生成式广告 - 21财经",
+   "source": "21财经",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdTBGMnlKdmZoaFZpQWRZNXJ6c3RrNkNrczJjcnRoTVhCdHlIaElHbldWOWgySkZRSS0xMjVzVUt5eEZMSUFhak5qV3djSUJfRU53c3RKNEJmNmtSeGR1QkhaT09jZTdPVFFaemJkS0ZYOXZOU2RiNjl0aDVjVUFCY1hmTHVkR3hkRHdBRmFNcw?oc=5",
+   "date": "2026-10-20",
+   "summary": "七部门印发《广告产业发展“十五五”规划》，规范AI生成式广告  21财经",
+   "body": "七部门印发《广告产业发展“十五五”规划》，规范AI生成式广告  21财经",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "n0f66610d4b",
+   "category": "政策",
+   "company": "",
+   "title": "2亿人的红果：最后的流量神话 - CBNData-第一财经商业数据中心",
+   "source": "CBNData-第一财经商业数据中心",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5MTHhMQWxWR0Jnbl9ENVZLZmIySzNlM1V6QXRFUzZiRmN1SzJFRV9JM1V0U2FYTlg5dVV0djBxZl91ajRSVTd0QTdCUjIzRFNBTW1TXw?oc=5",
+   "date": "2026-11-19",
+   "summary": "2亿人的红果：最后的流量神话  CBNData-第一财经商业数据中心",
+   "body": "2亿人的红果：最后的流量神话  CBNData-第一财经商业数据中心",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n6f4ec17471",
+   "category": "政策",
+   "company": "",
+   "title": "Meta、TikTok和Google反对印尼AI版权法修订草案 - 维度网",
+   "source": "维度网",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VWGVsdWVCYjNlSG4yRV9OOTZnUldIc3NTUmxIUW5mdHZkdVB2cW1obmhQd3VjbHZwaE5BNGFnLVVCRkJ3am90eFIxTFJjYndxaUVZQ3Uza0c?oc=5",
+   "date": "2026-11-16",
+   "summary": "Meta、TikTok和Google反对印尼AI版权法修订草案  维度网",
+   "body": "Meta、TikTok和Google反对印尼AI版权法修订草案  维度网",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n612c115e77",
+   "category": "政策",
+   "company": "",
+   "title": "Meta(META.US)遭法国重罚2.75亿欧元，欧洲反垄断风暴剑指广告与AI两大增长引擎_全球市场 - 证券之星",
+   "source": "证券之星",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BdlktOFZqYjV5Tmx1WHRIT1ZidlUwT0d3MmhVcHV1TkJQUW5EdThIUHNXRkNvdGtWRURxY213WjRFbmdXZzc2M3l4blpLNWtRckRqT19zb285Sm9OdlRxUk5jWTI?oc=5",
+   "date": "2026-12-15",
+   "summary": "Meta(META.US)遭法国重罚2.75亿欧元，欧洲反垄断风暴剑指广告与AI两大增长引擎_全球市场  证券之星",
+   "body": "Meta(META.US)遭法国重罚2.75亿欧元，欧洲反垄断风暴剑指广告与AI两大增长引擎_全球市场  证券之星",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n7285e73afe",
+   "category": "政策",
+   "company": "",
+   "title": "Opinion: “Ads Based Companies Might Do Very Well” as AI Floods the Market, per Andon Labs. Time to Buy Meta? - TIKR.com",
+   "source": "TIKR.com",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNc0hKMk4tMVpaZDAycXp4dUlIUFUzOVI3LVJsbGlfTnkyRmdyeFYxaE1Xa0s5bEVjejFsZEhUcGltNUdnZzFGZDd2VnZ5MHFZMXBBdDY2WlBUazhzV0MyR05FV2VDZVRIU1ZzWENPVHc1MzVpbGE5RVRmT050QnBTNjRfcVJoS2VFd1g4TXVRS01iTTZFcmI2dDNlb0xHSTZoVndHbWdLa3RlTXBIeW55NXFKWEg2cTFQM3ZxdWkxUVg1R0JlOHVLMFdqTQ?oc=5",
+   "date": "2026-12-15",
+   "summary": "Opinion: “Ads Based Companies Might Do Very Well” as AI Floods the Market, per Andon Labs. Time to Buy Meta?  TIKR.com",
+   "body": "Opinion: “Ads Based Companies Might Do Very Well” as AI Floods the Market, per Andon Labs. Time to Buy Meta?  TIKR.com",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n5922fac4cd",
+   "category": "政策",
+   "company": "",
+   "title": "谷歌Gemini入侵三家公司，系其AI的首次已知“越界”行动 - 华尔街日报中文网",
+   "source": "华尔街日报中文网",
+   "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPVV8yMUxsSHhuYzg0ZnRldXlGOEZKS050ck5CZGdVR2Z6dThockxReVRRRFhYWXFQdEl6M1ctRXNlSklRdldWUlV5TFdGbjF6WmthcU5GZjZncVh5RUFPU2R4UHJicllUdnBPaUNYVWhUa2Q4b0pjMzZOOWl5bzRaUzFzVjBnMG1sM1lmTTF4WDFDU2NmNTk3czFidFJIV3BTdjdwR3paWEYzdXJNam9fU1ZOVDJtbjdYQ1EwQ3hZdExobXdXZ29uNnNDOXRBcV84MDlYZ1luazUxMExLN0prdkNVY29hRi1BaFFjV0x3a3JtdUppNWtua090aWg3cnlsZHJWRm4xd3l4Mzd6T25oVk1Dc3ZEZ240TmVxbmpiUmEyNEwtNEtfMGdiWWJGUFlHVXQzSjZHakQwajdPYUlpdQ?oc=5",
+   "date": "2026-09-19",
+   "summary": "谷歌Gemini入侵三家公司，系其AI的首次已知“越界”行动  华尔街日报中文网",
+   "body": "谷歌Gemini入侵三家公司，系其AI的首次已知“越界”行动  华尔街日报中文网",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n319256ca8e",
+   "category": "客户",
+   "company": "",
+   "title": "招聘一周 | 奥美、Blank、森博科技、Interone 等 10 家公司招聘汇总 - SocialBeta",
+   "source": "SocialBeta",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5uVTlQbTExSHlBWUFkLUs1Rm5leDl3a3RMdEhzcXFGOHpXSjhLN2luSGFWRmlQOE43MEg3c0psZjNFRkF1REFYeTF6aUdDUQ?oc=5",
+   "date": "2026-12-13",
+   "summary": "招聘一周 | 奥美、Blank、森博科技、Interone 等 10 家公司招聘汇总  SocialBeta",
+   "body": "招聘一周 | 奥美、Blank、森博科技、Interone 等 10 家公司招聘汇总  SocialBeta",
+   "tags": [
+    "客户"
+   ]
+  },
+  {
+   "id": "n9f61b719c0",
+   "category": "客户",
+   "company": "",
+   "title": "【敢当锐评】AI不该成为广告营销翻车的“背锅侠” - 新浪财经",
+   "source": "新浪财经",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBVUE5UnppOXE1VWxzWEkya1VQWklZUDEtamM1QnF3MDJFNFZlZUhuUGFoTUdsS2ktNUwzckp3ekdlUm5sUUxwVEstS1FBYlFCTk41Ny1la2VTOVE1UjlsT3BoNlZ6MWtmY0RhbXdQSU1ETGdXVVE?oc=5",
+   "date": "2026-12-10",
+   "summary": "【敢当锐评】AI不该成为广告营销翻车的“背锅侠”  新浪财经",
+   "body": "【敢当锐评】AI不该成为广告营销翻车的“背锅侠”  新浪财经",
+   "tags": [
+    "客户"
+   ]
+  },
+  {
+   "id": "nf36fa5e458",
+   "category": "客户",
+   "company": "",
+   "title": "从流量竞争到智能竞争，SHOPLINE 发布 2027 全新战略及 Horizon 27 产品布局 - 驱动中国",
+   "source": "驱动中国",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rVEMzN0ZpcFRzUmZGcVBXc2NCS0hFTWNNMVk2SEM5QkJRRG9qRHJUZkZKR3BKbFNxSm5HWlZRcjB5djBHZmE4eEJ4WnZWdDhOekE?oc=5",
+   "date": "2026-12-14",
+   "summary": "从流量竞争到智能竞争，SHOPLINE 发布 2027 全新战略及 Horizon 27 产品布局  驱动中国",
+   "body": "从流量竞争到智能竞争，SHOPLINE 发布 2027 全新战略及 Horizon 27 产品布局  驱动中国",
+   "tags": [
+    "客户"
+   ]
+  },
+  {
+   "id": "ndc2bcd6118",
+   "category": "消费者",
+   "company": "",
+   "title": "小红书发布《2026寻香灵感图鉴》，解码香水行业消费趋势 - 中国日报网",
+   "source": "中国日报网",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE02dmY0VFM1UDZHSmZicmNJcXZjdU14MjJoY09ZT1NZWjZjendTVmc1UXpvM2JoS1JpTXRjbjF0S0k3cDZ1U2ZJZVJLX25xZzZYb3ZMaVF0WkhvQWlYSVl1SzdhZ1F6UU41VzFhR1VkQ3VTb2c1dEdzX2Zfa0U?oc=5",
+   "date": "2026-10-20",
+   "summary": "小红书发布《2026寻香灵感图鉴》，解码香水行业消费趋势  中国日报网",
+   "body": "小红书发布《2026寻香灵感图鉴》，解码香水行业消费趋势  中国日报网",
+   "tags": [
+    "消费者"
+   ]
+  },
   {
    "id": "n1525de4759",
    "category": "竞品",
@@ -5535,207 +5731,6 @@ window.KB_DATA = {
    "tags": [
     "行业",
     "数字人"
-   ]
-  },
-  {
-   "id": "n5d18ddf640",
-   "category": "政策",
-   "company": "",
-   "title": "突发！TikTok启动全球裁员重组：全面适配AI及合规 - 维科号",
-   "source": "维科号",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1LckR6Zjc4YnA3M2pKNmtRZjZYZVpZWVJuaG5OcjJqUkxNQk1zZmJkWDhxalp1ZDQtaDJvZEw3WWNoQTRhemY5OVM5NUNLenM?oc=5",
-   "date": "2026-07-07",
-   "summary": "突发！TikTok启动全球裁员重组：全面适配AI及合规  维科号",
-   "body": "突发！TikTok启动全球裁员重组：全面适配AI及合规  维科号",
-   "tags": [
-    "政策",
-    "合规"
-   ]
-  },
-  {
-   "id": "ncc7501b9e7",
-   "category": "政策",
-   "company": "",
-   "title": "同样砸钱AI，Alphabet和Meta该买谁？ - NAI500",
-   "source": "NAI500",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQLUtFMU9kZmpLRmlWczc1Ym1BUFdMLXRaYlR3c2ZrcnZsM2F1ZWJRMGxZNVlBbVZldXI1bFdLT0VZX0wxN2QzVTZ0bFlWbEtvcng2dHYzcDZzTUNWaDBnVFdZMlZVVkltWXl5eVRuTWVSN1M2Tm5JemNlTG1oNko1WkcwNWozTkN5MjJ1RGRRenpkcG5TTDBZRm1BS3hxd3lTWlBsc0hnRGI5U0JTRnV4blZLQXpMT3puLXBGcjFCc2lpWG1RZHNSNDVzbE1qaHIyTmU4QTlKcWNoMUVwNUE?oc=5",
-   "date": "2026-11-17",
-   "summary": "同样砸钱AI，Alphabet和Meta该买谁？  NAI500",
-   "body": "同样砸钱AI，Alphabet和Meta该买谁？  NAI500",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "nc9b8a5bace",
-   "category": "政策",
-   "company": "",
-   "title": "市議長要求谷歌澄清學校AI政策 - 大紀元",
-   "source": "大紀元",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5fMU9uelB5ZG1Qd0l3YjdWdzluNzlFejBKOEd4d3FWOWlYOGQ4X21TWEpneDdsVkFNNlFjUHRhN3FkMHRlSnBpUERsYmYxb0F0amFueEY3TkNVc2lzbWw0QzZB0gFnQVVfeXFMUEl2alFGYkxpc0ZMTkl6YzEwUU1wSWZOSlhXeGxWRmpvTFVYRTZnZURnaXpVMklCMy0tNnQzSG81VmNHbXBqVUI3Qjh2SXRfU1k2SWFkMTZldmNXdThDemU0T0daYmxtUQ?oc=5",
-   "date": "2026-11-16",
-   "summary": "市議長要求谷歌澄清學校AI政策  大紀元",
-   "body": "市議長要求谷歌澄清學校AI政策  大紀元",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "nbabd16f744",
-   "category": "客户",
-   "company": "",
-   "title": "百亿美妆品牌珀莱雅首次设立CDO：向AI找增量 - Morketing",
-   "source": "Morketing",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDNGZqZUs1amFERDBvcHFPTnIxQm9FaXpDdnhFQndHUlA3eHpUX3RqcmRHdDE0eWN3NkJXZ3YyWWloRGl2SkVvbk83SHdYaXc?oc=5",
-   "date": "2025-05-06",
-   "summary": "百亿美妆品牌珀莱雅首次设立CDO：向AI找增量  Morketing",
-   "body": "百亿美妆品牌珀莱雅首次设立CDO：向AI找增量  Morketing",
-   "tags": [
-    "客户"
-   ]
-  },
-  {
-   "id": "n54e30f0b82",
-   "category": "客户",
-   "company": "",
-   "title": "美妆AI营销亟待拧紧合规阀 - 新浪财经",
-   "source": "新浪财经",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBiRmd4Wkp5d0YzQTJFTW5wampwSmI1RHVzaHdybkhJSVVTNlFoOWhSZ0hJaU5FbW9DUWxKTkYzcFp1N2ZCdzFlMkFaN3E3XzhJaUhJb2xmd3phSFdmcTJlOGlLWG5PR3BRR2hUblllTUM5Z3lzY2tBaQ?oc=5",
-   "date": "2026-11-06",
-   "summary": "美妆AI营销亟待拧紧合规阀  新浪财经",
-   "body": "美妆AI营销亟待拧紧合规阀  新浪财经",
-   "tags": [
-    "客户",
-    "合规"
-   ]
-  },
-  {
-   "id": "ne30ec4f608",
-   "category": "客户",
-   "company": "",
-   "title": "GTC2026 全球流量大会（上海）火热招商中：11月，把出海生意聊透 - 动点科技",
-   "source": "动点科技",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQOTNXRFg5VWh5My16MjJSWDB5eUFNSk5aWk82eE5uZ092dVdST3dpQmN1S0Z5V0JnY0NUMVBMLVZWcTZMS0tYNl9zQ1l2bVNQOE12RE9pQWJRanVHOTg3V0JDS1NIRXJjQmpxNVNqMk9zbElVQzVVWU9UZE4xX0xtZmdhcElLcXU5ekR2VTNBNGdtMHlhbVFqdEF5TENlS3NNZndsel9vS1ZxWjR1YWRqVFJkWi1KQQ?oc=5",
-   "date": "2026-10-19",
-   "summary": "GTC2026 全球流量大会（上海）火热招商中：11月，把出海生意聊透  动点科技",
-   "body": "GTC2026 全球流量大会（上海）火热招商中：11月，把出海生意聊透  动点科技",
-   "tags": [
-    "客户",
-    "出海"
-   ]
-  },
-  {
-   "id": "n19bd25cb22",
-   "category": "消费者",
-   "company": "",
-   "title": "深圳城市趋势报告发布：小红书上民间交流火热，共同呈现“未来生活样板间” - 中国新闻网",
-   "source": "中国新闻网",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0aUg1WlRMSnMxWTNPbmlWb2s3aWl3UktaQ1lGWjNZUXdGbU4zdDBwdHBiTS1UbjFZRWRxSlhnMVJ3RWxuZmE0YmZScklUZDU0TlJMT0N6c3lFT0JWN29YU253X3BHYng0?oc=5",
-   "date": "2026-11-17",
-   "summary": "深圳城市趋势报告发布：小红书上民间交流火热，共同呈现“未来生活样板间”  中国新闻网",
-   "body": "深圳城市趋势报告发布：小红书上民间交流火热，共同呈现“未来生活样板间”  中国新闻网",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "nefa15a9168",
-   "category": "消费者",
-   "company": "",
-   "title": "深圳城市趋势报告发布：小红书上民间交流火热，共同呈现“未来生活样板间” - 东方财富",
-   "source": "东方财富",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1BV3RoVjRHVEMxeklJYm1CUkM5VzRXQ3haSjRWV3JoeEpIZjQ0b2wxYzktWDViVHZobUVVai1xSWZtbUV4TjQ2bldjMmNpcnc4aFVoU3NWVnZUaUpGM0JEdGhWOXhHUQ?oc=5",
-   "date": "2026-11-17",
-   "summary": "深圳城市趋势报告发布：小红书上民间交流火热，共同呈现“未来生活样板间”  东方财富",
-   "body": "深圳城市趋势报告发布：小红书上民间交流火热，共同呈现“未来生活样板间”  东方财富",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "n15b57fc520",
-   "category": "消费者",
-   "company": "",
-   "title": "从酒店 “出圈” 到文旅 “长红”：抖音生活服务以内容经营激活文旅新动能 - 品玩",
-   "source": "品玩",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE04M1U4UzQwV3l2NDVpODZZWEItNDJlM1lWZGdxd0xfOVp4Ny12V2UzOFYxZG5wWUQtOW1oUFE5bV83Q0pHeGgtcA?oc=5",
-   "date": "2026-11-17",
-   "summary": "从酒店 “出圈” 到文旅 “长红”：抖音生活服务以内容经营激活文旅新动能  品玩",
-   "body": "从酒店 “出圈” 到文旅 “长红”：抖音生活服务以内容经营激活文旅新动能  品玩",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "n85955ba78b",
-   "category": "消费者",
-   "company": "",
-   "title": "不只种草，更能履约，抖音生活服务做实本地生意全链路 - 潮新闻客户端",
-   "source": "潮新闻客户端",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lbzhvTGZsaV9KendiU1hXVVpFYnk0U3V3aktsNW9aNGR4WDc4cEhLVmhhSVo5LXpiSU8tSW1uZVFha2xFSmc1c2F2M0NOT3dsOU80MndfbXM1M2t4WGYyMWlxTlZ3WERHUjhpM2lJdzVwcEU?oc=5",
-   "date": "2026-04-21",
-   "summary": "不只种草，更能履约，抖音生活服务做实本地生意全链路  潮新闻客户端",
-   "body": "不只种草，更能履约，抖音生活服务做实本地生意全链路  潮新闻客户端",
-   "tags": [
-    "消费者",
-    "种草"
-   ]
-  },
-  {
-   "id": "n46a691b43e",
-   "category": "消费者",
-   "company": "",
-   "title": "洞察家生活趋势，小红书「哇塞生活家」助力品牌生意增长 - 中国日报网",
-   "source": "中国日报网",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBKQ0pFUHkweUs3RWpMOUpCdHVkUGhzdmFJYjJMS1pIbExLOGZrdVVleEIxV3lEYmJ1R1BKNkJiTW1vR0tEc01kTkxvRmV1OS1mbDJLamppbmgyaEw0d052RnN3aldtSHNUMVZ6N0loZGNpbGQ1U1g3UmN3YUg?oc=5",
-   "date": "2024-09-12",
-   "summary": "洞察家生活趋势，小红书「哇塞生活家」助力品牌生意增长  中国日报网",
-   "body": "洞察家生活趋势，小红书「哇塞生活家」助力品牌生意增长  中国日报网",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "n03022cfc23",
-   "category": "消费者",
-   "company": "",
-   "title": "2025社交媒体营销与电商融合趋势报告：抖音、小红书、短剧、直播 - ThePaper.cn",
-   "source": "ThePaper.cn",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoWmFjNUVaWHNSVFdBSFY1R05XemJSSXJTZXVmUmsxTVdpaDZJVDhLYzQwY3VqbUxWSE5HYmtHV1pIaHBTbW80eTFraFVfR1dyZXJmNGpYS25NejlwMFl6cA?oc=5",
-   "date": "2026-02-05",
-   "summary": "2025社交媒体营销与电商融合趋势报告：抖音、小红书、短剧、直播  ThePaper.cn",
-   "body": "2025社交媒体营销与电商融合趋势报告：抖音、小红书、短剧、直播  ThePaper.cn",
-   "tags": [
-    "消费者",
-    "直播"
-   ]
-  },
-  {
-   "id": "naf3577287f",
-   "category": "行业",
-   "company": "",
-   "title": "AI+营销行业发展白皮书（2026） - AgeClub",
-   "source": "AgeClub",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsLUxrUWFKTGJJX0ozRGlCdWRoWlpDSUhiMDl2cWxRSHVKTWFXb2ROcHo5dHYzT1Vkb3Q5TEVYQlRZM2gyRFk3NkJSLVJVMXRTbUt3Mw?oc=5",
-   "date": "2026-09-03",
-   "summary": "AI+营销行业发展白皮书（2026）  AgeClub",
-   "body": "AI+营销行业发展白皮书（2026）  AgeClub",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "neac8e88dd9",
-   "category": "行业",
-   "company": "",
-   "title": "Jiro 的“Dropshot AI”内容创作量突破 440 万……7 个月内增长 10 倍 - 벤처스퀘어",
-   "source": "벤처스퀘어",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5sUDdNTzM3ZUdwRkpPVmJxclhYckN5QklIT3NpWFZQMEtFd1lkRkpfcjdYeGV1aUJCUVVRNkFJN0Z4Y2VKVERHZlBRbnpZN2tya1NF?oc=5",
-   "date": "2026-11-16",
-   "summary": "Jiro 的“Dropshot AI”内容创作量突破 440 万……7 个月内增长 10 倍  벤처스퀘어",
-   "body": "Jiro 的“Dropshot AI”内容创作量突破 440 万……7 个月内增长 10 倍  벤처스퀘어",
-   "tags": [
-    "行业"
    ]
   }
  ]
