@@ -1,11 +1,156 @@
 /* 自动生成 by scripts/ingest.py —— 请勿手改 */
 window.KB_DATA = {
  "meta": {
-  "generated": "2026-12-16",
+  "generated": "2026-12-17",
   "origin": "ingest.py · Google News RSS",
-  "note": "新增 14 条，合计 400 条"
+  "note": "新增 10 条，合计 400 条"
  },
  "items": [
+  {
+   "id": "n880b8dfc23",
+   "category": "竞品",
+   "company": "",
+   "title": "发现独角兽 | 大品牌短视频出自AI之手？奥创光年用科学打造了营销新模式 - QQ News",
+   "source": "QQ News",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4yN2h2a2JBQzJHbWVITmh0V3RxTmVoMW9abm9zcWdrVHZpRG02WU56RUpSRmhtYlFBUVpUU1h6SDJCMTFqSHpTLVlmMjA2bXowRGtYOVNR?oc=5",
+   "date": "2024-02-21",
+   "summary": "发现独角兽 | 大品牌短视频出自AI之手？奥创光年用科学打造了营销新模式  QQ News",
+   "body": "发现独角兽 | 大品牌短视频出自AI之手？奥创光年用科学打造了营销新模式  QQ News",
+   "tags": [
+    "竞品",
+    "独角兽",
+    "短视频"
+   ]
+  },
+  {
+   "id": "nabf4b6096e",
+   "category": "竞品",
+   "company": "",
+   "title": "AI营销科技公司钛动科技完成新一轮融资，创始人李述昊有华为阿里背景 - Sohu",
+   "source": "Sohu",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85TEFjd1lhOTcwdlVBXzVfQ1c2U0I1R1V6NkpXZklxUEFCWjN1Q05UM3FYaC1sS0lpbWhoeExCdWszYlpMMEhaMGJwWkZPNGlLc3lTdWdR?oc=5",
+   "date": "2026-08-20",
+   "summary": "AI营销科技公司钛动科技完成新一轮融资，创始人李述昊有华为阿里背景  Sohu",
+   "body": "AI营销科技公司钛动科技完成新一轮融资，创始人李述昊有华为阿里背景  Sohu",
+   "tags": [
+    "竞品",
+    "融资"
+   ]
+  },
+  {
+   "id": "nfdc724739e",
+   "category": "行业",
+   "company": "",
+   "title": "营销方案:《可口可乐AI增长战略【AIGC】【创意营销】》 - 发现报告",
+   "source": "发现报告",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAtNHBuMHlSR3pSVEVabUN4UU5EMHJPXzFMSUIwaENOazFhUEh4WVZnSUdNajA0dXQwQ0VhTWZTMmkwWHBKbk5iSjd2dGZsOHRZ?oc=5",
+   "date": "2026-04-15",
+   "summary": "营销方案:《可口可乐AI增长战略【AIGC】【创意营销】》  发现报告",
+   "body": "营销方案:《可口可乐AI增长战略【AIGC】【创意营销】》  发现报告",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "n4265fc0176",
+   "category": "行业",
+   "company": "",
+   "title": "AI大模型商业化新路径：广告投放系统的技术架构与运营策略 - Baidu AI Cloud",
+   "source": "Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82VVNHVnpTUVJ5enI4OXVodlowaTVpOE1WaGhmQWNGWU1zcEF6RnJTNU96UU5wWTUtei1JaHZKYnNEc0RLeUtwMmNCQktZanhQZkszYXpIUkVrbFU?oc=5",
+   "date": "2026-12-15",
+   "summary": "AI大模型商业化新路径：广告投放系统的技术架构与运营策略  Baidu AI Cloud",
+   "body": "AI大模型商业化新路径：广告投放系统的技术架构与运营策略  Baidu AI Cloud",
+   "tags": [
+    "行业",
+    "大模型",
+    "投放"
+   ]
+  },
+  {
+   "id": "n5d6f56b5c6",
+   "category": "行业",
+   "company": "",
+   "title": "AI正在重塑制药广告：值得关注的三大变化 - Unite.AI",
+   "source": "Unite.AI",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PV2xZVDBaYnBoZFd4SDVlZW5yUWQxOWpwREFZa0c5Y3VWQUFaa2xCaFY3dHFlWk9HdWl0eGJtR1JuNTVURlBuczQwaDQ2Ym9oWmxlT1hQODNBX2djd0ljUmxfeXlvTUNPZGNBMi1XYkk?oc=5",
+   "date": "2026-12-16",
+   "summary": "AI正在重塑制药广告：值得关注的三大变化  Unite.AI",
+   "body": "AI正在重塑制药广告：值得关注的三大变化  Unite.AI",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "n726e6cdb24",
+   "category": "行业",
+   "company": "",
+   "title": "AI商业化路径之争：广告模式与用户体验的终极博弈 - Baidu AI Cloud",
+   "source": "Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WMlR5dlItS3BqZkVPUV81TVNOcU1mS2ZabkJTVTkwWlhNNXRwcTFxb1ozQXd6dWl5b2ItTmg0WFBJcHNaYVFRTjVtaGY0T1h2QUhpcXFIYjJsM1k?oc=5",
+   "date": "2026-12-15",
+   "summary": "AI商业化路径之争：广告模式与用户体验的终极博弈  Baidu AI Cloud",
+   "body": "AI商业化路径之争：广告模式与用户体验的终极博弈  Baidu AI Cloud",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "na5525fc161",
+   "category": "政策",
+   "company": "",
+   "title": "3天定生死，TikTok “搬运工” 的最后一根稻草 - 雨果跨境",
+   "source": "雨果跨境",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE15NFVlVFNHTTZYa2VjbHFteC1xc292S2lyVmpYaXp1VmhDcVE4d19hb2p2SUNrVjJaZ20tQ0hEVXNFYzFlaVN2VFh1UG8?oc=5",
+   "date": "2026-08-13",
+   "summary": "3天定生死，TikTok “搬运工” 的最后一根稻草  雨果跨境",
+   "body": "3天定生死，TikTok “搬运工” 的最后一根稻草  雨果跨境",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "nfacc52a6ca",
+   "category": "政策",
+   "company": "",
+   "title": "Playful Rewards 可靠吗？TikTok 证实并无「Screentime to Cash」项目，应用文件显示了什么 - Pasquale Pillitteri",
+   "source": "Pasquale Pillitteri",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORUtncXNJam54TEQ2bUZqTWp6SGZrY1Z2amdMaUZnUzE2ZVBYZlMwa3RJaFJkWnZiQUhlODBGYnNhWWZGYmF2azQwREVPMmN3YTkzWGFWa2VmVXMzZmNKSEhkd193WXNNMk9ORnV3b1J6TkJEWHNoOHo2ZEVobE5sQWxnRWp3NVNxMHd6UXV6YlcyTGJyYnpDMw?oc=5",
+   "date": "2026-10-11",
+   "summary": "Playful Rewards 可靠吗？TikTok 证实并无「Screentime to Cash」项目，应用文件显示了什么  Pasquale Pillitteri",
+   "body": "Playful Rewards 可靠吗？TikTok 证实并无「Screentime to Cash」项目，应用文件显示了什么  Pasquale Pillitteri",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n93ec4a1d89",
+   "category": "政策",
+   "company": "",
+   "title": "谷歌更新广告政策 禁止AI生成公众人物模仿广告 - 观点网",
+   "source": "观点网",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sMEZvaGFabGlMS0oxdDFJdU5xemhXQkRFZlRVeHFBbkdmQ0xZRHUzdEZGVV9lM2dINVpUZkx1U0d2TmVpdjhmUGFSb2NPNmJaeURpbDBETEtWZXM4MTRrY3lB?oc=5",
+   "date": "2026-11-12",
+   "summary": "谷歌更新广告政策 禁止AI生成公众人物模仿广告  观点网",
+   "body": "谷歌更新广告政策 禁止AI生成公众人物模仿广告  观点网",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n131375dc94",
+   "category": "客户",
+   "company": "",
+   "title": "孟子义成为珀莱雅护肤代言人 - SocialBeta",
+   "source": "SocialBeta",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBtdnRLZEhGUmlsVzhnMGZhRnFYV2x5cmJMMVBOUWhIemxUSFFlRlVKeVZXQlRPYU9ZLURvSThzcldPTXlpNjRuOXNCVk5oQQ?oc=5",
+   "date": "2026-09-08",
+   "summary": "孟子义成为珀莱雅护肤代言人  SocialBeta",
+   "body": "孟子义成为珀莱雅护肤代言人  SocialBeta",
+   "tags": [
+    "客户"
+   ]
+  },
   {
    "id": "n9d25c92427",
    "category": "行业",
@@ -5584,148 +5729,6 @@ window.KB_DATA = {
    "body": "不仅颠覆搜索！谷歌计划将生成式AI引入广告业务  华尔街见闻",
    "tags": [
     "政策"
-   ]
-  },
-  {
-   "id": "nf529c125da",
-   "category": "政策",
-   "company": "",
-   "title": "【政策&指南]Google广告客户验证完成了吗？未验证，广告停止 - 雨果跨境",
-   "source": "雨果跨境",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1XdTdZZ0h0SFZjZFZrR0ZxdE1JekJjV3RnTks2V1l3TXhKaWhtVDFHZDdSLVhyZVBxQmtnTHkwQ25PTTRRbTY0VDNhbnc?oc=5",
-   "date": "2024-12-25",
-   "summary": "【政策&指南]Google广告客户验证完成了吗？未验证，广告停止  雨果跨境",
-   "body": "【政策&指南]Google广告客户验证完成了吗？未验证，广告停止  雨果跨境",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "nb1a3f76353",
-   "category": "客户",
-   "company": "",
-   "title": "复盘今年美妆618 - 新华网",
-   "source": "新华网",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOM24yUVlVcjFYc1AtVTlEYWtrUUZGbmNIMlFJOFZsWlBaOTBrZG5oWDUwWE9SbTVLQ0ExWUk5c2xxUDBoYTlhOU9CTXhNb25LSk9QZ0ZOcUdTUkZER3NPdGllUHByeks3bHJjNEN2bkxhOW9DaFl5alNFVVlPNEVzdlRn?oc=5",
-   "date": "2026-06-26",
-   "summary": "复盘今年美妆618  新华网",
-   "body": "复盘今年美妆618  新华网",
-   "tags": [
-    "客户"
-   ]
-  },
-  {
-   "id": "n3f183c85ea",
-   "category": "客户",
-   "company": "",
-   "title": "从借船出海到造船出海 DTC品牌如何掌握全球增长主权｜超级会氪厅 - 36Kr",
-   "source": "36Kr",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jMEJZVGtwU2MxNEZCYWlyYlY3YnlkRGpUNVd2cmlKUU5kNW5RN2lrWmVWeWhGelU1ZzZJcFNqYjE5aG84WnNRbER3WFQ5U0tPLVA0?oc=5",
-   "date": "2026-11-18",
-   "summary": "从借船出海到造船出海 DTC品牌如何掌握全球增长主权｜超级会氪厅  36Kr",
-   "body": "从借船出海到造船出海 DTC品牌如何掌握全球增长主权｜超级会氪厅  36Kr",
-   "tags": [
-    "客户",
-    "出海"
-   ]
-  },
-  {
-   "id": "n589e8975df",
-   "category": "客户",
-   "company": "",
-   "title": "【报名开启】Wati受邀出席Shopify官方大会｜9.19深圳共探AI赋能独立站增长新路径 - 中华网",
-   "source": "中华网",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1heGVHQ0Ftdkk5NElhRVRMR1VUVFZCT194aWU4RXlsc0g5S3dSX19IVUtjUHRCWllUbzlPLXNkYlFfUjg3eDNwS05Ob3MwTWhfNW9ZUGZJT29PRk9PUzJKU2JDZlhKQmlRYzhueQ?oc=5",
-   "date": "2025-08-25",
-   "summary": "【报名开启】Wati受邀出席Shopify官方大会｜9.19深圳共探AI赋能独立站增长新路径  中华网",
-   "body": "【报名开启】Wati受邀出席Shopify官方大会｜9.19深圳共探AI赋能独立站增长新路径  中华网",
-   "tags": [
-    "客户"
-   ]
-  },
-  {
-   "id": "nbc2bedcf4f",
-   "category": "消费者",
-   "company": "",
-   "title": "小红书2026年度居住趋势：正在向“全龄友好”转变 - AgeClub",
-   "source": "AgeClub",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1PTWRSWDdMNXh4NlRGNl9HdFE2OGFFRGMtTDFObGc5MmVuRldfd1BDNWtFOE1uZHRZWVRpcTkyck12S2xKdDl4UHRvcm45WVJ6RlhN?oc=5",
-   "date": "2026-04-28",
-   "summary": "小红书2026年度居住趋势：正在向“全龄友好”转变  AgeClub",
-   "body": "小红书2026年度居住趋势：正在向“全龄友好”转变  AgeClub",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "n67b407aeab",
-   "category": "消费者",
-   "company": "",
-   "title": "从酒店“出圈” 到文旅“长红”：抖音生活服务以内容经营激活文旅新动能_行业新闻 - 证券之星",
-   "source": "证券之星",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA0Tl81alp4ZmtONkxBaU9jNW1rVmtYWmNvenVUWWY5aDMzYm12VEZSTERfUC1LbnRwSGtvTnFBSmRtelNWUWh4bzZUcVRaSktTdWVGRWZsRVVGYm54c1ZJV0lDMDM?oc=5",
-   "date": "2026-11-17",
-   "summary": "从酒店“出圈” 到文旅“长红”：抖音生活服务以内容经营激活文旅新动能_行业新闻  证券之星",
-   "body": "从酒店“出圈” 到文旅“长红”：抖音生活服务以内容经营激活文旅新动能_行业新闻  证券之星",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "n7ed6f7cec9",
-   "category": "消费者",
-   "company": "",
-   "title": "特色内容驱动“体验式旅行” - 人民日报",
-   "source": "人民日报",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNUxDTkpKYUVudDVOUGw0MGVqQnF2ckJwNDdDYzE0dFNNckVhWi1nTFZDRmFsX0RWWHpKeFcwMGlJUjcxY2ZGQk4zX01LOGhSNlZyUnlvQm1PSVF0R0pxOXozeVlJeGo1R2g2YWs4TDBpVWstWmsxNGlWRmdmMW02bDVBVQ?oc=5",
-   "date": "2026-06-19",
-   "summary": "特色内容驱动“体验式旅行”  人民日报",
-   "body": "特色内容驱动“体验式旅行”  人民日报",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "na3979e90f9",
-   "category": "消费者",
-   "company": "",
-   "title": "品星双11大促营销指南发布｜让好内容入心，让品牌生意出彩 - 中国日报网",
-   "source": "中国日报网",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5sbUpzVFFtNFIzb1VERkd4cl9sOHpVT2hIV0diR3hsZHhTT0plWXN3UDVRN0tPWDJhT1FhbjdSTm9hcm5xTGE5dXR2dEQ2RHdxSS1MNnVsWFQ5bXRjY0ZwZ2MtdEt6RlUyQ0g2VUV2c0pxUHZ4MTl4eXZnUXY?oc=5",
-   "date": "2026-10-21",
-   "summary": "品星双11大促营销指南发布｜让好内容入心，让品牌生意出彩  中国日报网",
-   "body": "品星双11大促营销指南发布｜让好内容入心，让品牌生意出彩  中国日报网",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "n853356d1fb",
-   "category": "竞品",
-   "company": "",
-   "title": "港股AI上市潮再添新军！钛动科技递表港交所 卡位Multi-Agent第一股 - 财联社",
-   "source": "财联社",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA5X1ZfMEs2U2RfcWxPQnM4bkp1N1Z2WjdNSi1YZTE2R2h1WDFNcW1aVzhXQi1oOXg2MjZxbUVXcEJ5c3h0R1R6RQ?oc=5",
-   "date": "2026-03-02",
-   "summary": "港股AI上市潮再添新军！钛动科技递表港交所 卡位Multi-Agent第一股  财联社",
-   "body": "港股AI上市潮再添新军！钛动科技递表港交所 卡位Multi-Agent第一股  财联社",
-   "tags": [
-    "竞品",
-    "Agent"
-   ]
-  },
-  {
-   "id": "n80d3e5c503",
-   "category": "竞品",
-   "company": "",
-   "title": "从“买AI工具”到统一管理营销能力，筷子科技推出KP钱包 - Morketing",
-   "source": "Morketing",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE50eVhsRWNTejUzZGVKcG1rdUpoTTItUUo4WnJ2T2RmZjNwSG1iR0NxMUw4dk1RNGw3bHB4Rlh4UV9wSGM2TzN4Sy1GODVlblE?oc=5",
-   "date": "2026-08-31",
-   "summary": "从“买AI工具”到统一管理营销能力，筷子科技推出KP钱包  Morketing",
-   "body": "从“买AI工具”到统一管理营销能力，筷子科技推出KP钱包  Morketing",
-   "tags": [
-    "竞品"
    ]
   }
  ]
