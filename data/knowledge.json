@@ -1,10 +1,137 @@
 {
  "meta": {
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "origin": "ingest.py · Google News RSS",
-  "note": "新增 10 条，合计 400 条"
+  "note": "新增 9 条，合计 400 条"
  },
  "items": [
+  {
+   "id": "nbd3debaef9",
+   "category": "竞品",
+   "company": "",
+   "title": "#筷子科技# - 爱范儿",
+   "source": "爱范儿",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTjcwbU5QUER4NHk2bnhVU19YdDdqTGNYeDJZeDZhVzFId0VTQ2dLaHRMOE1iU1lLOHR1dmdGY2RKS1hYY2MxVkRoZm41Qmhvb1V5bkx0UVA1NDdza1NHQVhfcTV6cjJMWlo2UHNXYlRNLUhKNTNVNlZSdDdvWU5jZzdaVTdvUHVPUndFYUlhUkJ5VzJZN0phQ2sxTC0?oc=5",
+   "date": "2026-12-17",
+   "summary": "#筷子科技#  爱范儿",
+   "body": "#筷子科技#  爱范儿",
+   "tags": [
+    "竞品"
+   ]
+  },
+  {
+   "id": "n80d3e5c503",
+   "category": "竞品",
+   "company": "",
+   "title": "从“买AI工具”到统一管理营销能力，筷子科技推出KP钱包 - Morketing",
+   "source": "Morketing",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE50eVhsRWNTejUzZGVKcG1rdUpoTTItUUo4WnJ2T2RmZjNwSG1iR0NxMUw4dk1RNGw3bHB4Rlh4UV9wSGM2TzN4Sy1GODVlblE?oc=5",
+   "date": "2026-08-31",
+   "summary": "从“买AI工具”到统一管理营销能力，筷子科技推出KP钱包  Morketing",
+   "body": "从“买AI工具”到统一管理营销能力，筷子科技推出KP钱包  Morketing",
+   "tags": [
+    "竞品"
+   ]
+  },
+  {
+   "id": "n6d4f2884e8",
+   "category": "竞品",
+   "company": "",
+   "title": "Freebuff完成1,330万美元A轮融资，加速招聘与营销 - Unite.AI",
+   "source": "Unite.AI",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZVU0VWxIZFhwRHd5NW5BUVVIZ0RpVGhQVGc0TmN0TExRaVRjc0NpYnh1RTdmRUd4eG9kMlBxbmF4SzQ3UWxteno1aC0tUXRZLVBZa1hGcHE2Q1JkNjQ1Ump3dTdmUXhCaGZVcHZtY3I1ajdLWkhpMU5rei01T1NkamVSVGQ3WmI4bnlnZXlPaWdQb0FQOVY4MQ?oc=5",
+   "date": "2026-12-15",
+   "summary": "Freebuff完成1,330万美元A轮融资，加速招聘与营销  Unite.AI",
+   "body": "Freebuff完成1,330万美元A轮融资，加速招聘与营销  Unite.AI",
+   "tags": [
+    "竞品",
+    "融资"
+   ]
+  },
+  {
+   "id": "n51b4a0ea07",
+   "category": "行业",
+   "company": "",
+   "title": "LLM-拍卖：生成式拍卖，迈向LLM原生广告 - alphaXiv",
+   "source": "alphaXiv",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFByTUxNWllXazZEemZDMVdpa3pFWlRHdnBycG9Bd00zRnVmazNNV2JWR0JvZ05DT252YThLNEFRNndKZVFuX043Sm5adnliQUpMYURQV05LYw?oc=5",
+   "date": "2026-10-22",
+   "summary": "LLM-拍卖：生成式拍卖，迈向LLM原生广告  alphaXiv",
+   "body": "LLM-拍卖：生成式拍卖，迈向LLM原生广告  alphaXiv",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "n4919c2479c",
+   "category": "行业",
+   "company": "",
+   "title": "通讯局检视电视业务守则 倡容「广告彩蛋」及屏幕边缘广告 禁新闻用AI生成内容 - 星島頭條",
+   "source": "星島頭條",
+   "url": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxNS3htTnFMcEJjVl92MERKTmpZa2hkdVM0OFdvdmx5TUhjT2pFVnhqbmIxRnZsZERuVlpQV3ZJQ0R5d3E2TmRYM0pQS1VKZ3F5N3hYUHdocVNUTzhVN2dFdnVPZEllVzhUSFhrXzBpcUN5UnE5VmdiTUlZcC0yVkktSkFjekJEV0oyT1FrUl9Za0h1bVAyM1N2UXVHQVhQWl8zS2ZSNF9rNnZEYzlUc3dUWkwxTkVFc1puNlZKX2hpRHdCWGlxcXpZbnk3aEdPcmc0VHdjaHBrcFRhT2tWU1FBRGlPOVFqeGgwT1NwWXN5Z2RUQjl4ZndiX0Nhb1kxc2JaODZjZ2IyaE5zeVpjQ2l0cUlyV1Z2bS1PTk0xYWM4Ukp0RGJkN0pBSW1sSHdUZi11RGZ1M21DLUpLU3NZTnFTWFhObWZJdjBVNXV0NkhFRkk1cEw3VmY4UTNkbGlVdEpoOEdEeTlzUG9HeERYMjJXME9vYjNpdWRRRnlIRmlITVV2N19TSmhoQ2dxZW9UdWI5dFRwNk5WVlc2S3V4eFFvaXpPOEZncHFOOHBWZjhUMGxfWk05Y3UzNnFaZVlQZExCQmhjZVNDWjV6SmhnVW1qNTFwd0lxV19kdEhVdDdadGdDbV9vSnc?oc=5",
+   "date": "2026-12-17",
+   "summary": "通讯局检视电视业务守则 倡容「广告彩蛋」及屏幕边缘广告 禁新闻用AI生成内容  星島頭條",
+   "body": "通讯局检视电视业务守则 倡容「广告彩蛋」及屏幕边缘广告 禁新闻用AI生成内容  星島頭條",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "na71be79557",
+   "category": "客户",
+   "company": "",
+   "title": "珀莱雅：百亿之后，以可持续增长的美妆生态保持经营主动权 - 中国日报网",
+   "source": "中国日报网",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE95UFVQdUI4SmM3a25aeWtLTEdyNERFckczUDAteVBYSkFicFI3bEgyZmFOcEx5c3o5Zk1uc1BxUkM5bUtEb2x2V0c5QnJrcGI0X2FxblNHQlNCRXJpT3hMWFhLZ3M0ZlJZblp6QnpyNFJZOUU0c3FLU05zbG4?oc=5",
+   "date": "2026-04-28",
+   "summary": "珀莱雅：百亿之后，以可持续增长的美妆生态保持经营主动权  中国日报网",
+   "body": "珀莱雅：百亿之后，以可持续增长的美妆生态保持经营主动权  中国日报网",
+   "tags": [
+    "客户"
+   ]
+  },
+  {
+   "id": "n78e0608dab",
+   "category": "消费者",
+   "company": "",
+   "title": "小红书科技护肤趋势洞察发布：看清人群，让专业成为选择 - 中妆网",
+   "source": "中妆网",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBPZUJkNi10cHQ3cHdudXg0TGdRYnZUVlJDRmtLRXJDeTE0dFByRDgxd2ZqX1ZtLWRiS2VEdk1KREU3ajA3U242SVRR?oc=5",
+   "date": "2026-12-17",
+   "summary": "小红书科技护肤趋势洞察发布：看清人群，让专业成为选择  中妆网",
+   "body": "小红书科技护肤趋势洞察发布：看清人群，让专业成为选择  中妆网",
+   "tags": [
+    "消费者"
+   ]
+  },
+  {
+   "id": "n7ed6f7cec9",
+   "category": "消费者",
+   "company": "",
+   "title": "特色内容驱动“体验式旅行” - 人民日报",
+   "source": "人民日报",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNUxDTkpKYUVudDVOUGw0MGVqQnF2ckJwNDdDYzE0dFNNckVhWi1nTFZDRmFsX0RWWHpKeFcwMGlJUjcxY2ZGQk4zX01LOGhSNlZyUnlvQm1PSVF0R0pxOXozeVlJeGo1R2g2YWs4TDBpVWstWmsxNGlWRmdmMW02bDVBVQ?oc=5",
+   "date": "2026-06-19",
+   "summary": "特色内容驱动“体验式旅行”  人民日报",
+   "body": "特色内容驱动“体验式旅行”  人民日报",
+   "tags": [
+    "消费者"
+   ]
+  },
+  {
+   "id": "na3979e90f9",
+   "category": "消费者",
+   "company": "",
+   "title": "品星双11大促营销指南发布｜让好内容入心，让品牌生意出彩 - 中国日报网",
+   "source": "中国日报网",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5sbUpzVFFtNFIzb1VERkd4cl9sOHpVT2hIV0diR3hsZHhTT0plWXN3UDVRN0tPWDJhT1FhbjdSTm9hcm5xTGE5dXR2dEQ2RHdxSS1MNnVsWFQ5bXRjY0ZwZ2MtdEt6RlUyQ0g2VUV2c0pxUHZ4MTl4eXZnUXY?oc=5",
+   "date": "2026-10-21",
+   "summary": "品星双11大促营销指南发布｜让好内容入心，让品牌生意出彩  中国日报网",
+   "body": "品星双11大促营销指南发布｜让好内容入心，让品牌生意出彩  中国日报网",
+   "tags": [
+    "消费者"
+   ]
+  },
   {
    "id": "n880b8dfc23",
    "category": "竞品",
@@ -5596,138 +5723,6 @@
    "body": "42起，美妆资本市场爆了  36氪",
    "tags": [
     "竞品"
-   ]
-  },
-  {
-   "id": "n862718d6ea",
-   "category": "竞品",
-   "company": "",
-   "title": "不到一年ARR破亿元，GEO厂商智推时代获数千万元天使轮融资 | 甲子光年 - ThePaper.cn",
-   "source": "ThePaper.cn",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0ybmI2eEFZSmhUakxlLUJ4R0dVazlkdV9QSDg0RU8zMXMtdjhVY1c1RTdEX1dfQy1MQU9Rb0hNMkt5WEpMbHBWMVpvNHQyT2Vaa2Y3M1RMMGRDNm41WHc?oc=5",
-   "date": "2026-07-10",
-   "summary": "不到一年ARR破亿元，GEO厂商智推时代获数千万元天使轮融资 | 甲子光年  ThePaper.cn",
-   "body": "不到一年ARR破亿元，GEO厂商智推时代获数千万元天使轮融资 | 甲子光年  ThePaper.cn",
-   "tags": [
-    "竞品",
-    "融资",
-    "GEO"
-   ]
-  },
-  {
-   "id": "n46e0840dba",
-   "category": "竞品",
-   "company": "",
-   "title": "Profound获1.8亿美元D轮融资，转向AI营销代执行 - quasa.io",
-   "source": "quasa.io",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNF9COVBOU0F4bHZBQl9pTDJfaFdNTUFPR3hTbjZTeVgwWVVXczNGUndTdWV6U0FFMzZZT2RRY3lGUEVtMGR3YlcxQjBFbkVQMEliRG9JX2tTcEtKaDBaWW9odi1MQUk1Y05XZnBiMjlfTGpnd2piUFlDX3ZQcmNSeDZ6V2ZCYjhxQTNPaDZGZWpYQnNMbHgtaDVzMTdzTVRhY2NlUDBGYzVQY2ppMkE?oc=5",
-   "date": "2026-09-20",
-   "summary": "Profound获1.8亿美元D轮融资，转向AI营销代执行  quasa.io",
-   "body": "Profound获1.8亿美元D轮融资，转向AI营销代执行  quasa.io",
-   "tags": [
-    "竞品",
-    "融资"
-   ]
-  },
-  {
-   "id": "n574eee9249",
-   "category": "行业",
-   "company": "",
-   "title": "500亿美元只是起点：出海营销的钱到底花在哪了？——《中国出海营销行业洞察》解读一 - 36Kr",
-   "source": "36Kr",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zTVpnNms2LW1GLVNfdUxOVnRWZVJkVVo3MmVXNHo5ajNTV3Jia3pBaFo1cTdZMk1lTU5iSmdtWGpUNWkweGxRaHJ1SlhZZw?oc=5",
-   "date": "2026-08-27",
-   "summary": "500亿美元只是起点：出海营销的钱到底花在哪了？——《中国出海营销行业洞察》解读一  36Kr",
-   "body": "500亿美元只是起点：出海营销的钱到底花在哪了？——《中国出海营销行业洞察》解读一  36Kr",
-   "tags": [
-    "行业",
-    "出海"
-   ]
-  },
-  {
-   "id": "nafb1c4a4e4",
-   "category": "行业",
-   "company": "",
-   "title": "2025中国营销报告：互联网广告7930.8亿，AI与体验消费成趋势 - ThePaper.cn",
-   "source": "ThePaper.cn",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OeWNsUFNjYUlqLWxyUTg0Q0tjYkFmblZQSzlrdXN6VkhJeXRMaFI3X3hJQm5KbnN3bzU1M3ZKaTItTWQ5Um5pemQwaG03UV9CTWJpbjU0ODF5ODluX0J0dw?oc=5",
-   "date": "2026-03-24",
-   "summary": "2025中国营销报告：互联网广告7930.8亿，AI与体验消费成趋势  ThePaper.cn",
-   "body": "2025中国营销报告：互联网广告7930.8亿，AI与体验消费成趋势  ThePaper.cn",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "n05f171507f",
-   "category": "行业",
-   "company": "",
-   "title": "2026年品牌营销转型：AI重塑分工、情绪营销深化与线下活动回流 - 虎嗅",
-   "source": "虎嗅",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nei0tNGJoNDZDSTRsOUc4c3NWNndCTlRtYmlvc0J1S2s3SUFjMGRucFFRWlZfbW9yZ0d0MldaMndRSFM1NUE1enJmUkJIbC1Ra0p6Zw?oc=5",
-   "date": "2026-02-28",
-   "summary": "2026年品牌营销转型：AI重塑分工、情绪营销深化与线下活动回流  虎嗅",
-   "body": "2026年品牌营销转型：AI重塑分工、情绪营销深化与线下活动回流  虎嗅",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "n6381313c54",
-   "category": "行业",
-   "company": "",
-   "title": "给你的答案可能是广告！315晚会曝光AI大模型被投毒，专家：AI大模型投毒是新型不正当竞争【附生成式AI行业市场分析】 - 前瞻网",
-   "source": "前瞻网",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zSW1LZk9CZVNiTHZIN3RGLVo2VWo3TkxFWVZlczhTSzNteHNLbVhMeGhsT2dYZ2MyZmJiNXdIcDZuUk5sUGx3d2x5R05vTjd0OFB1SjZKM1liSHV6WS1WZmt6eVRHNW54T1E?oc=5",
-   "date": "2026-03-17",
-   "summary": "给你的答案可能是广告！315晚会曝光AI大模型被投毒，专家：AI大模型投毒是新型不正当竞争【附生成式AI行业市场分析】  前瞻网",
-   "body": "给你的答案可能是广告！315晚会曝光AI大模型被投毒，专家：AI大模型投毒是新型不正当竞争【附生成式AI行业市场分析】  前瞻网",
-   "tags": [
-    "行业",
-    "大模型"
-   ]
-  },
-  {
-   "id": "na9818751c5",
-   "category": "政策",
-   "company": "",
-   "title": "TikTok Shop东南亚跨境电商现行入驻扶持政策与适用商家分层说明 - 手机新浪网",
-   "source": "手机新浪网",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Ua0RHY2FoVUphX2xNX1JJWFo1OGQzU0UzODEwMkhFT1BvNzlfaW82X2k2Vk04ajhYTF9zZG5Rc0UyOGdIcDFyWHpjb0NyaVBhM2I5ZERseUtvMEtwaUlGdVdSVkRyWC1nd200R3JGYmU?oc=5",
-   "date": "2026-11-19",
-   "summary": "TikTok Shop东南亚跨境电商现行入驻扶持政策与适用商家分层说明  手机新浪网",
-   "body": "TikTok Shop东南亚跨境电商现行入驻扶持政策与适用商家分层说明  手机新浪网",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "n3d7843fc86",
-   "category": "政策",
-   "company": "",
-   "title": "Google Ads关联账号连坐升级，同一法人名下所有广告账户或被一锅端 - 白鲸出海",
-   "source": "白鲸出海",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBqd0lEVlJab1p2ZzRLejU2QU1COUZIdVFLdDJlaDVOQm91Y3lUOU14Qi1PNEhKWl93SU1neVVVQ2c5SjlDY0NnTlhDX0E?oc=5",
-   "date": "2025-04-27",
-   "summary": "Google Ads关联账号连坐升级，同一法人名下所有广告账户或被一锅端  白鲸出海",
-   "body": "Google Ads关联账号连坐升级，同一法人名下所有广告账户或被一锅端  白鲸出海",
-   "tags": [
-    "政策",
-    "出海"
-   ]
-  },
-  {
-   "id": "ne37e570e94",
-   "category": "政策",
-   "company": "",
-   "title": "不仅颠覆搜索！谷歌计划将生成式AI引入广告业务 - 华尔街见闻",
-   "source": "华尔街见闻",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBwVFNqYk15anEwYjZaenFhY1NyaWE1SkNqbFBsY2wzcmdfREQ1U0V3QllUY2d5Z0wxdExZX1dNMjktR1A1ei1Ld05iNlU2WEtCNjhv?oc=5",
-   "date": "2023-04-20",
-   "summary": "不仅颠覆搜索！谷歌计划将生成式AI引入广告业务  华尔街见闻",
-   "body": "不仅颠覆搜索！谷歌计划将生成式AI引入广告业务  华尔街见闻",
-   "tags": [
-    "政策"
    ]
   }
  ]
