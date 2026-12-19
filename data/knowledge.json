@@ -1,10 +1,111 @@
 {
  "meta": {
-  "generated": "2026-12-18",
+  "generated": "2026-12-19",
   "origin": "ingest.py · Google News RSS",
-  "note": "新增 9 条，合计 400 条"
+  "note": "新增 7 条，合计 400 条"
  },
  "items": [
+  {
+   "id": "ndf02056a40",
+   "category": "竞品",
+   "company": "",
+   "title": "不到一年ARR破亿元，GEO厂商智推时代获数千万元天使轮融资 | 甲子光年 - ThePaper.cn",
+   "source": "ThePaper.cn",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PVm1rcnpZXzFVSGota1JyTWhtbXFuNDJRNHdKSUJ0YzJqTWhIdEdMcmJIR1V5YkduZ2pJY2s3QkU1aGRFOVk3OG5EQTBGN3pGVzBDX0pvT3NiTzNHTlVZRA?oc=5",
+   "date": "2026-07-10",
+   "summary": "不到一年ARR破亿元，GEO厂商智推时代获数千万元天使轮融资 | 甲子光年  ThePaper.cn",
+   "body": "不到一年ARR破亿元，GEO厂商智推时代获数千万元天使轮融资 | 甲子光年  ThePaper.cn",
+   "tags": [
+    "竞品",
+    "融资",
+    "GEO"
+   ]
+  },
+  {
+   "id": "n574eee9249",
+   "category": "行业",
+   "company": "",
+   "title": "500亿美元只是起点：出海营销的钱到底花在哪了？——《中国出海营销行业洞察》解读一 - 36氪",
+   "source": "36氪",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4zTVpnNms2LW1GLVNfdUxOVnRWZVJkVVo3MmVXNHo5ajNTV3Jia3pBaFo1cTdZMk1lTU5iSmdtWGpUNWkweGxRaHJ1SlhZZw?oc=5",
+   "date": "2026-08-27",
+   "summary": "500亿美元只是起点：出海营销的钱到底花在哪了？——《中国出海营销行业洞察》解读一  36氪",
+   "body": "500亿美元只是起点：出海营销的钱到底花在哪了？——《中国出海营销行业洞察》解读一  36氪",
+   "tags": [
+    "行业",
+    "出海"
+   ]
+  },
+  {
+   "id": "nafb1c4a4e4",
+   "category": "行业",
+   "company": "",
+   "title": "2025中国营销报告：互联网广告7930.8亿，AI与体验消费成趋势 - ThePaper.cn",
+   "source": "ThePaper.cn",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OeWNsUFNjYUlqLWxyUTg0Q0tjYkFmblZQSzlrdXN6VkhJeXRMaFI3X3hJQm5KbnN3bzU1M3ZKaTItTWQ5Um5pemQwaG03UV9CTWJpbjU0ODF5ODluX0J0dw?oc=5",
+   "date": "2026-03-24",
+   "summary": "2025中国营销报告：互联网广告7930.8亿，AI与体验消费成趋势  ThePaper.cn",
+   "body": "2025中国营销报告：互联网广告7930.8亿，AI与体验消费成趋势  ThePaper.cn",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "n05f171507f",
+   "category": "行业",
+   "company": "",
+   "title": "2026年品牌营销转型：AI重塑分工、情绪营销深化与线下活动回流 - 虎嗅网",
+   "source": "虎嗅网",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nei0tNGJoNDZDSTRsOUc4c3NWNndCTlRtYmlvc0J1S2s3SUFjMGRucFFRWlZfbW9yZ0d0MldaMndRSFM1NUE1enJmUkJIbC1Ra0p6Zw?oc=5",
+   "date": "2026-02-28",
+   "summary": "2026年品牌营销转型：AI重塑分工、情绪营销深化与线下活动回流  虎嗅网",
+   "body": "2026年品牌营销转型：AI重塑分工、情绪营销深化与线下活动回流  虎嗅网",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "nb93ff9fb08",
+   "category": "政策",
+   "company": "",
+   "title": "Meta muse首支电视广告：AI产品大众传播与破圈策略解析 - CSDN",
+   "source": "CSDN",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPU0NfYkNBT2J2d3JRdk1iRmE5UVIxX0RqR3RJb2tieFhMaEtJQ19iVXhSX1JDdGJKT1cyYUZLT1pGLThrVUZNSkp0ZmVmTlp6UW5mU1c5Y2hLMVcwUDFJ?oc=5",
+   "date": "2026-11-03",
+   "summary": "Meta muse首支电视广告：AI产品大众传播与破圈策略解析  CSDN",
+   "body": "Meta muse首支电视广告：AI产品大众传播与破圈策略解析  CSDN",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n3048aba76e",
+   "category": "政策",
+   "company": "",
+   "title": "谷歌推出Gemini Helium AI模型 能降低编码成本 - 大河财立方",
+   "source": "大河财立方",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE13dVBTRXdEaklnMVduRFZadFpOcXRhRjg2Z0M0VnR5TkNZeW9kWDJ1MU1SSkV3MjRpOTFfN1RmOGM4VHltbkltWDVYUERfN1BkZjgw?oc=5",
+   "date": "2026-12-18",
+   "summary": "谷歌推出Gemini Helium AI模型 能降低编码成本  大河财立方",
+   "body": "谷歌推出Gemini Helium AI模型 能降低编码成本  大河财立方",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "ndcba36122d",
+   "category": "消费者",
+   "company": "",
+   "title": "小红书双11报告解读：消费趋势变化中，商家有哪些新机会？ - 腾讯新闻",
+   "source": "腾讯新闻",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zYkstVFN6aE5hLWFkb1dJWFRtYXRKSDdudVdFMFJoaHA0WG5HWEJqWFJiazFaYmlDaUc2NVpCdGhKOGZfNGNBcVI2cmhqamN1Zk5hdDRR?oc=5",
+   "date": "2026-11-27",
+   "summary": "小红书双11报告解读：消费趋势变化中，商家有哪些新机会？  腾讯新闻",
+   "body": "小红书双11报告解读：消费趋势变化中，商家有哪些新机会？  腾讯新闻",
+   "tags": [
+    "消费者"
+   ]
+  },
   {
    "id": "nbd3debaef9",
    "category": "竞品",
@@ -5624,105 +5725,6 @@
    "body": "【活动】《2026 小红书年度居住趋势》发布：居住方式进入「适我时代」  SocialBeta",
    "tags": [
     "消费者"
-   ]
-  },
-  {
-   "id": "n234b957d36",
-   "category": "消费者",
-   "company": "",
-   "title": "双节前《2026小红书兴趣游趋势报告》发布，县域游搜索环比增长达旅游品类2.8倍 - 凤凰网",
-   "source": "凤凰网",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9xNmsta0V3QVNUNm8zcF9xN2FHYWZ4blIyRldVbnFwdWVCWmIzVUR3eW9MSlNfNUhXN3gtczhiSUhuWWdsZ3g1OHBXb0k?oc=5",
-   "date": "2026-09-24",
-   "summary": "双节前《2026小红书兴趣游趋势报告》发布，县域游搜索环比增长达旅游品类2.8倍  凤凰网",
-   "body": "双节前《2026小红书兴趣游趋势报告》发布，县域游搜索环比增长达旅游品类2.8倍  凤凰网",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "nb6870b166f",
-   "category": "消费者",
-   "company": "",
-   "title": "2023消费品牌流量营销进阶趋势报告（纸质材料+视频课+认知图谱） - CBNData-第一财经商业数据中心",
-   "source": "CBNData-第一财经商业数据中心",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBPOU9RV3JEOTllbVR5MWloTVFWT0c5ODdjWm5KQmRXeWlvMUlBU3dCTHZhSVRzUWtIaGRhbmJTWThjcEJEdktZbGpLMElFX2t5VVFESDBB?oc=5",
-   "date": "2023-02-08",
-   "summary": "2023消费品牌流量营销进阶趋势报告（纸质材料+视频课+认知图谱）  CBNData-第一财经商业数据中心",
-   "body": "2023消费品牌流量营销进阶趋势报告（纸质材料+视频课+认知图谱）  CBNData-第一财经商业数据中心",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "n204b4eb2fe",
-   "category": "消费者",
-   "company": "",
-   "title": "2025「家场景」美学趋势发布，引领家居「微迭代」风向 - 中国日报网",
-   "source": "中国日报网",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9NdWUyMlZqaEdWbFJ5R0tDbmNDNXlOdTBwME5ZVlZjQVdhZGZQb3MtOW5USjdCYmM4SVFrZTRKVkpUUXN6MzRNYVJKZGRTbk5BU0lKZmgzRHJWWTUyejdqeGFDbl9OODVTR0pGRWc2TWhjVExCX0NmLW9wN0k?oc=5",
-   "date": "2025-10-31",
-   "summary": "2025「家场景」美学趋势发布，引领家居「微迭代」风向  中国日报网",
-   "body": "2025「家场景」美学趋势发布，引领家居「微迭代」风向  中国日报网",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "n23a3a80963",
-   "category": "竞品",
-   "company": "",
-   "title": "特赞科技 Tezign 发布内容人工智能 Content + AI 新产品 - SocialBeta",
-   "source": "SocialBeta",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBvSDBfVzZrakhlZkplTC00b1MxZGxNNDBjVDNKNVV6TWN6bjhVVTFHVXNkbmwzX1VLQnROYU5XN1JqT0lVcjBldngwWWYyQQ?oc=5",
-   "date": "2024-09-27",
-   "summary": "特赞科技 Tezign 发布内容人工智能 Content + AI 新产品  SocialBeta",
-   "body": "特赞科技 Tezign 发布内容人工智能 Content + AI 新产品  SocialBeta",
-   "tags": [
-    "竞品"
-   ]
-  },
-  {
-   "id": "ne276153d0d",
-   "category": "竞品",
-   "company": "",
-   "title": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济 - 中华网",
-   "source": "中华网",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGYUc5cUpva0JFVHcxamFhb19iSlpyVUJ2dUxEcUF5RFE0Z19EeF95elpoeTNmdHg2MkR3ZWdtcE9KRjNVNlVCR29wX0EtekRWeEFKWVJVSEtVck5haEQ0QzdLdy12TG0zR0VUdEhn?oc=5",
-   "date": "2026-07-17",
-   "summary": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济  中华网",
-   "body": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济  中华网",
-   "tags": [
-    "竞品",
-    "直播"
-   ]
-  },
-  {
-   "id": "n3907c7a19b",
-   "category": "竞品",
-   "company": "",
-   "title": "上影昊浦完成昊帧影视创制平台部署，软硬协同升级AI影视创制生态 - 上观新闻",
-   "source": "上观新闻",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SdjZRZDVycHlXa2N1RGRHWS1xbk5OUWxobDZ0RDFaWmR2V3NtSTBPd3ViVWZ1NzlOT2hSa0JQYVMzMVNGSGd1cEtBZzBJNG15Sm15MzlMTnFuUQ?oc=5",
-   "date": "2026-08-24",
-   "summary": "上影昊浦完成昊帧影视创制平台部署，软硬协同升级AI影视创制生态  上观新闻",
-   "body": "上影昊浦完成昊帧影视创制平台部署，软硬协同升级AI影视创制生态  上观新闻",
-   "tags": [
-    "竞品"
-   ]
-  },
-  {
-   "id": "nd19b9cd16f",
-   "category": "竞品",
-   "company": "",
-   "title": "42起，美妆资本市场爆了 - 36氪",
-   "source": "36氪",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1vTVpQUERFUW9aZWN4YlRBYTdfOFJjXzk5VklyMy1WUF9UdV9xWGhCYXpDbGJPbl9DNlcyU2NiS1BJQW41clNnUHI3eEx1UQ?oc=5",
-   "date": "2024-05-20",
-   "summary": "42起，美妆资本市场爆了  36氪",
-   "body": "42起，美妆资本市场爆了  36氪",
-   "tags": [
-    "竞品"
    ]
   }
  ]
