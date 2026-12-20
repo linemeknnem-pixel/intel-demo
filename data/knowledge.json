@@ -1,10 +1,137 @@
 {
  "meta": {
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "origin": "ingest.py · Google News RSS",
-  "note": "新增 7 条，合计 400 条"
+  "note": "新增 9 条，合计 400 条"
  },
  "items": [
+  {
+   "id": "n23a3a80963",
+   "category": "竞品",
+   "company": "",
+   "title": "特赞科技 Tezign 发布内容人工智能 Content + AI 新产品 - SocialBeta",
+   "source": "SocialBeta",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBvSDBfVzZrakhlZkplTC00b1MxZGxNNDBjVDNKNVV6TWN6bjhVVTFHVXNkbmwzX1VLQnROYU5XN1JqT0lVcjBldngwWWYyQQ?oc=5",
+   "date": "2024-09-27",
+   "summary": "特赞科技 Tezign 发布内容人工智能 Content + AI 新产品  SocialBeta",
+   "body": "特赞科技 Tezign 发布内容人工智能 Content + AI 新产品  SocialBeta",
+   "tags": [
+    "竞品"
+   ]
+  },
+  {
+   "id": "ne276153d0d",
+   "category": "竞品",
+   "company": "",
+   "title": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济 - 中华网",
+   "source": "中华网",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGYUc5cUpva0JFVHcxamFhb19iSlpyVUJ2dUxEcUF5RFE0Z19EeF95elpoeTNmdHg2MkR3ZWdtcE9KRjNVNlVCR29wX0EtekRWeEFKWVJVSEtVck5haEQ0QzdLdy12TG0zR0VUdEhn?oc=5",
+   "date": "2026-07-17",
+   "summary": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济  中华网",
+   "body": "同济教授、特赞创始人范凌做客WAIC央视直播间，谈人工智能赋能实体经济  中华网",
+   "tags": [
+    "竞品",
+    "直播"
+   ]
+  },
+  {
+   "id": "n3907c7a19b",
+   "category": "竞品",
+   "company": "",
+   "title": "上影昊浦完成昊帧影视创制平台部署，软硬协同升级AI影视创制生态 - 上观新闻",
+   "source": "上观新闻",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9SdjZRZDVycHlXa2N1RGRHWS1xbk5OUWxobDZ0RDFaWmR2V3NtSTBPd3ViVWZ1NzlOT2hSa0JQYVMzMVNGSGd1cEtBZzBJNG15Sm15MzlMTnFuUQ?oc=5",
+   "date": "2026-08-24",
+   "summary": "上影昊浦完成昊帧影视创制平台部署，软硬协同升级AI影视创制生态  上观新闻",
+   "body": "上影昊浦完成昊帧影视创制平台部署，软硬协同升级AI影视创制生态  上观新闻",
+   "tags": [
+    "竞品"
+   ]
+  },
+  {
+   "id": "n9605488c65",
+   "category": "行业",
+   "company": "",
+   "title": "LinkedIn报告解读：80%老板开始做IP，AI驱动下的B2B营销三大趋势 - 36氪",
+   "source": "36氪",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9pX250NzNmbHZwUlhQOVZEVmR0WjNrUndqN2dNdGRfMXgzbXMyaEhTX2tMMWl0aTVTQVZaTVd5MGE3Undib21XaE9mcVBRdw?oc=5",
+   "date": "2026-11-27",
+   "summary": "LinkedIn报告解读：80%老板开始做IP，AI驱动下的B2B营销三大趋势  36氪",
+   "body": "LinkedIn报告解读：80%老板开始做IP，AI驱动下的B2B营销三大趋势  36氪",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "n049cfde824",
+   "category": "政策",
+   "company": "",
+   "title": "2027年TikTok广告开户指南：开户途径、材料、费用、流程与代理商选型避坑 - 挖贝网",
+   "source": "挖贝网",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ORnZiSWdRWW50VC1FQTNiWk04ci1sR2JrbUNIazJYWTRteTRCa0txcnp1M25rRUpFSUhxcE1JOHBlOGFXX2pZRg?oc=5",
+   "date": "2026-12-11",
+   "summary": "2027年TikTok广告开户指南：开户途径、材料、费用、流程与代理商选型避坑  挖贝网",
+   "body": "2027年TikTok广告开户指南：开户途径、材料、费用、流程与代理商选型避坑  挖贝网",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n6ee2c8e92a",
+   "category": "政策",
+   "company": "",
+   "title": "Meta AI新功能将用户兴趣转为广告商机 - 传媒头条",
+   "source": "传媒头条",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yNHhLZklhbXZoendhV2s4QVhtTVFYOEp1N25ha1VLQjN2Z2x3enJyMlIybC1OQTdVN3NiOTFVRV9sbDVvb1RzYjUtU1Fld1RDeUdB?oc=5",
+   "date": "2026-12-19",
+   "summary": "Meta AI新功能将用户兴趣转为广告商机  传媒头条",
+   "body": "Meta AI新功能将用户兴趣转为广告商机  传媒头条",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n2e495f52f3",
+   "category": "政策",
+   "company": "",
+   "title": "Meta拟用Muse对话摘要辅助广告定向 敏感信息过滤 - www.itsdw.cn",
+   "source": "www.itsdw.cn",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1uM3VVUUw4MUczZVIwRVlILXVMTUxLSFJ3UjI5OXdOOVk1Tl9vOG5hSWctc0N1RVJQSU1LVWdiNU96Vi1lZlBSUDN0WWM?oc=5",
+   "date": "2026-12-19",
+   "summary": "Meta拟用Muse对话摘要辅助广告定向 敏感信息过滤  www.itsdw.cn",
+   "body": "Meta拟用Muse对话摘要辅助广告定向 敏感信息过滤  www.itsdw.cn",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n2edc1d8134",
+   "category": "客户",
+   "company": "",
+   "title": "百万年薪抢人？美妆打响AI人才争夺战 - 36氪",
+   "source": "36氪",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1FNjFuWUNybmZIdHBWa2ZIMEoyQlUxZF82WVduSUF0UW9nZW9ncEJ4cFVQS3lDaXl3MlR1clkwaGZqV0ZCQWZ6b1AwazNtUQ?oc=5",
+   "date": "2026-09-29",
+   "summary": "百万年薪抢人？美妆打响AI人才争夺战  36氪",
+   "body": "百万年薪抢人？美妆打响AI人才争夺战  36氪",
+   "tags": [
+    "客户"
+   ]
+  },
+  {
+   "id": "n234b957d36",
+   "category": "消费者",
+   "company": "",
+   "title": "双节前《2026小红书兴趣游趋势报告》发布，县域游搜索环比增长达旅游品类2.8倍 - 凤凰网",
+   "source": "凤凰网",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9xNmsta0V3QVNUNm8zcF9xN2FHYWZ4blIyRldVbnFwdWVCWmIzVUR3eW9MSlNfNUhXN3gtczhiSUhuWWdsZ3g1OHBXb0k?oc=5",
+   "date": "2026-09-24",
+   "summary": "双节前《2026小红书兴趣游趋势报告》发布，县域游搜索环比增长达旅游品类2.8倍  凤凰网",
+   "body": "双节前《2026小红书兴趣游趋势报告》发布，县域游搜索环比增长达旅游品类2.8倍  凤凰网",
+   "tags": [
+    "消费者"
+   ]
+  },
   {
    "id": "ndf02056a40",
    "category": "竞品",
@@ -5598,133 +5725,6 @@
    "tags": [
     "竞品",
     "出海"
-   ]
-  },
-  {
-   "id": "nb95ea46f69",
-   "category": "竞品",
-   "company": "",
-   "title": "美图凯辉联合领投，奥创光年完成1500万美元A+轮融资 - 凤凰网财经",
-   "source": "凤凰网财经",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE91T2EzVW1nNFhBYm5DWHlQN2drdXdaV3BTbVdwVEgzOFNScFRWLS0yMzk2OUJuQm9LWlQtY3JTQUlXbm9zaERWaGpWbjlYc3Na?oc=5",
-   "date": "2024-01-29",
-   "summary": "美图凯辉联合领投，奥创光年完成1500万美元A+轮融资  凤凰网财经",
-   "body": "美图凯辉联合领投，奥创光年完成1500万美元A+轮融资  凤凰网财经",
-   "tags": [
-    "竞品",
-    "融资"
-   ]
-  },
-  {
-   "id": "n6b31dc55f2",
-   "category": "行业",
-   "company": "",
-   "title": "当品牌遇到 AIGC，营销 Campaign 都玩出了哪些新花样？ - 极客公园",
-   "source": "极客公园",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5GMW9wRG1XbW1LM21YNEZheTdCTmduYkozTlhVS1dYS1d2ODN6LVlWMjBqRzFUWnBrN1dycUZDQkItMEpKY0xVdkN2Z0s?oc=5",
-   "date": "2024-04-03",
-   "summary": "当品牌遇到 AIGC，营销 Campaign 都玩出了哪些新花样？  极客公园",
-   "body": "当品牌遇到 AIGC，营销 Campaign 都玩出了哪些新花样？  极客公园",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "n1f8a584360",
-   "category": "政策",
-   "company": "",
-   "title": "TikTok开放短剧合作:首发或独家最高20倍激励！ - 流媒体网",
-   "source": "流媒体网",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5PNGZGdjZRa1lObXVnMDFYOWVYc28yRDBoMzVrYVZoTHVSc21WWVNRb3IwV01TdDhCLU9weGhPYm11UDU2b3I1RUJDZW5XdlRDVTkyMHFDbXVabmM?oc=5",
-   "date": "2026-01-05",
-   "summary": "TikTok开放短剧合作:首发或独家最高20倍激励！  流媒体网",
-   "body": "TikTok开放短剧合作:首发或独家最高20倍激励！  流媒体网",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "nc7ae41c4e6",
-   "category": "政策",
-   "company": "",
-   "title": "Meta节日广告“Window Shopping”用手工橱窗推广AI眼镜 引导观众到店体验 - Sohu",
-   "source": "Sohu",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWC1ZTjdHcXNTZkcwTDFEM1dHSEhPcEQyVUJ4ejEtN1pDSjZZOHdMaUYwVGZfYWp2RlBCT2g2cHNMUm42dUxXUTVZZV9IM2VsMlh1WFIzNUMzd21ocGVrQkxhbWVER09wN3pIYWtVVHcwSEJJUl83ZzRJUUZFOGg3RmpCVDJUMHE4?oc=5",
-   "date": "2026-11-18",
-   "summary": "Meta节日广告“Window Shopping”用手工橱窗推广AI眼镜 引导观众到店体验  Sohu",
-   "body": "Meta节日广告“Window Shopping”用手工橱窗推广AI眼镜 引导观众到店体验  Sohu",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "n84c1ec616d",
-   "category": "政策",
-   "company": "",
-   "title": "谷歌发现自我运行的人工智能黑客工具，其文件中包含俄语注释 - CoinDesk",
-   "source": "CoinDesk",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZlhFWXh0ZDhuZk5iTDM4S0dBTE4wZ09pZmpWVjV3dllkWVcwQXhEejVPcWxmOFk2b2wyQXJTU1h3YWtNR0lZcVNnOFZYODZ0SzNnWTEtQVNXcEU4bzdXUWFwU2U3RlREeGs3LXNXWTV4OEIzT2RIUlptN21CSV96aVBpbERDZ1pKRmlQUWxvVm9yUUNwYjl0ZnUyQjdEVWFPcExZTXdQcnNoM19WOVdBMjlKd2Z2QUdKNXprTA?oc=5",
-   "date": "2026-11-18",
-   "summary": "谷歌发现自我运行的人工智能黑客工具，其文件中包含俄语注释  CoinDesk",
-   "body": "谷歌发现自我运行的人工智能黑客工具，其文件中包含俄语注释  CoinDesk",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "n8429808899",
-   "category": "政策",
-   "company": "",
-   "title": "Google Evolve：Ask Advisor 将营销 AI 纳入决策闭环 - remio",
-   "source": "remio",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRjVFUkdTbGRYb3dZOWVCMkxraDYtT3RsbjR0ampmR2UtVl9OSlJEaE9FeW5QR2FjSWY4bzZXekZiRUhSaTZEVnFjOVRwMU5YR2ZNNzhDaF9uMUhOWkc5RjBoMmYwRXVBMmxzY2lrV1ZOcXJhZHZ6WWpkS3hMOXZyeWtrMHUwWE8welFZS1pBMTNINUtlTFF6STQ5cVZsZllC?oc=5",
-   "date": "2026-08-11",
-   "summary": "Google Evolve：Ask Advisor 将营销 AI 纳入决策闭环  remio",
-   "body": "Google Evolve：Ask Advisor 将营销 AI 纳入决策闭环  remio",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "n5d869a340e",
-   "category": "政策",
-   "company": "",
-   "title": "Google 的隐私政策现已允许利用关联的 Gmail 数据定制广告 - Notebookcheck CN",
-   "source": "Notebookcheck CN",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OSVhyd2pmRGg4Q3dsMVJNWjBsenpXQTQwNHY4dzBfREpfTXQzLUNRZjRnd3NKVHZiTkoyc2tsVm1FZElvNXUzLWhLWmxRUklCZUI4cWt1ei1Ed0xZR0RJc0R1Vld3ZExvakZsdg?oc=5",
-   "date": "2026-10-24",
-   "summary": "Google 的隐私政策现已允许利用关联的 Gmail 数据定制广告  Notebookcheck CN",
-   "body": "Google 的隐私政策现已允许利用关联的 Gmail 数据定制广告  Notebookcheck CN",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "nc71b9923d6",
-   "category": "客户",
-   "company": "",
-   "title": "AI品牌营销落地七步法：从诊断到推荐的实战路径 - CSDN",
-   "source": "CSDN",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wSVBwbnZnajhsZHRIQ0RVQ1hlUFE4RmVQMEduT05hTzZwMmt4UzNEa2JtUDZIOGU0WTBkTnc1TV9IRHpic3dyS0RORXB5SmFPRmlkNjJJRkxuTXA1dURB?oc=5",
-   "date": "2026-11-09",
-   "summary": "AI品牌营销落地七步法：从诊断到推荐的实战路径  CSDN",
-   "body": "AI品牌营销落地七步法：从诊断到推荐的实战路径  CSDN",
-   "tags": [
-    "客户"
-   ]
-  },
-  {
-   "id": "ne9c42999ad",
-   "category": "消费者",
-   "company": "",
-   "title": "【活动】《2026 小红书年度居住趋势》发布：居住方式进入「适我时代」 - SocialBeta",
-   "source": "SocialBeta",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE55WUgyS3o0NEJSQjlOYkh5Yl9RRndYMVl0TTZBdi1NYnc5LVBiamN4Y1BMQTFUZDZpXzFPRmZ6WTFfX1VBTVp3TkF5MFlnQQ?oc=5",
-   "date": "2026-04-22",
-   "summary": "【活动】《2026 小红书年度居住趋势》发布：居住方式进入「适我时代」  SocialBeta",
-   "body": "【活动】《2026 小红书年度居住趋势》发布：居住方式进入「适我时代」  SocialBeta",
-   "tags": [
-    "消费者"
    ]
   }
  ]
