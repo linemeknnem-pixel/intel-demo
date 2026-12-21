@@ -1,10 +1,53 @@
 {
  "meta": {
-  "generated": "2026-12-20",
+  "generated": "2026-12-21",
   "origin": "ingest.py · Google News RSS",
-  "note": "新增 9 条，合计 400 条"
+  "note": "新增 3 条，合计 400 条"
  },
  "items": [
+  {
+   "id": "n865a6648c3",
+   "category": "竞品",
+   "company": "",
+   "title": "近期融资项目一览 - 新浪网",
+   "source": "新浪网",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYMjJPNUNnamVHMThnRTF0TDlfcHhFZ3RWdVZYdVhBM204VFdQenpBVHVMQ0ltbGZ3NUtTSlg3QWw1QkpTZV9xUW0walBYVWlRMFkwOE16WFZZOGVoZGFCYkRQbEtXNkUwQVRfMk1EVWFBdi1tZXRsUWV4S3FNXzg?oc=5",
+   "date": "2026-12-20",
+   "summary": "近期融资项目一览  新浪网",
+   "body": "近期融资项目一览  新浪网",
+   "tags": [
+    "竞品",
+    "融资"
+   ]
+  },
+  {
+   "id": "ncd800e71d7",
+   "category": "行业",
+   "company": "",
+   "title": "“深伪”政治广告扰乱美国中期选举 - 中国新闻网",
+   "source": "中国新闻网",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiNXVDNmhRaVF4c2xsOXlSWEZNRnc1X3ZtcGxQRnZrcllyWEpGWnRHeXliSmtsZkxHdHpzdzc3R3NSQWVKUDZMcFU1bUVOSGJkTjRHaWFyek5BYjAzRnR6ZTJIeXRUSF9IOVE?oc=5",
+   "date": "2026-12-10",
+   "summary": "“深伪”政治广告扰乱美国中期选举  中国新闻网",
+   "body": "“深伪”政治广告扰乱美国中期选举  中国新闻网",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "n2d70a9f4dd",
+   "category": "政策",
+   "company": "",
+   "title": "WisprFood，在 TikTok 走红的菜单与超市购物规划应用 - Pasquale Pillitteri",
+   "source": "Pasquale Pillitteri",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeldsTU11Nm9NWkN3NUJlOXhWOWJXRHdMenJ0MktzSDRfeVVrODNiX0lyMjg4dWJuTTZxcXF2aHJCZ04zanQtSHlBUmlTbGlkZWtVYkVnVC1BLWtOTEJDYnV2Y2h5ZUhlbmxFLUtIZk9nanY0TjhwdmU3SGhqNk5tQ05wbVdKRm5rQ3RZbFpn?oc=5",
+   "date": "2026-12-20",
+   "summary": "WisprFood，在 TikTok 走红的菜单与超市购物规划应用  Pasquale Pillitteri",
+   "body": "WisprFood，在 TikTok 走红的菜单与超市购物规划应用  Pasquale Pillitteri",
+   "tags": [
+    "政策"
+   ]
+  },
   {
    "id": "n23a3a80963",
    "category": "竞品",
@@ -5679,52 +5722,6 @@
    "body": "新加坡旅游局×小红书报告揭示赴新旅游新趋势  TTG China",
    "tags": [
     "消费者"
-   ]
-  },
-  {
-   "id": "n624824a69a",
-   "category": "竞品",
-   "company": "",
-   "title": "特赞完成D1轮融资，成为超10亿美元估值的内容科技独角兽 - 电子工程专辑EE Times China",
-   "source": "电子工程专辑EE Times China",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rcW5UYkpHcm01NXZRbWp2akRSVFNiaExZdFRuVGQ3R0wwN2ZJTzE3REFMOFV3OGNJXzhXcFQ3bEp3ZmtLVmNURTdITlp2OGxjalE?oc=5",
-   "date": "2021-11-03",
-   "summary": "特赞完成D1轮融资，成为超10亿美元估值的内容科技独角兽  电子工程专辑EE Times China",
-   "body": "特赞完成D1轮融资，成为超10亿美元估值的内容科技独角兽  电子工程专辑EE Times China",
-   "tags": [
-    "竞品",
-    "融资",
-    "独角兽"
-   ]
-  },
-  {
-   "id": "nf6afb5affd",
-   "category": "竞品",
-   "company": "",
-   "title": "首发| 钛动科技完成新一轮融资：全球豪门投一位阿里前员工 - 投资界",
-   "source": "投资界",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1reVBDWWZwaVVVNzNLcE5KY3dkcU9KbUNrNUFhQ2VzNWZmYXdZTURXQUZBTXRfZ2Q2Ql96M29NVDhJSDFEYVRmMGRhSEltNGM4Z3Jueldn?oc=5",
-   "date": "2026-08-20",
-   "summary": "首发| 钛动科技完成新一轮融资：全球豪门投一位阿里前员工  投资界",
-   "body": "首发| 钛动科技完成新一轮融资：全球豪门投一位阿里前员工  投资界",
-   "tags": [
-    "竞品",
-    "融资"
-   ]
-  },
-  {
-   "id": "naa22f26bc3",
-   "category": "竞品",
-   "company": "",
-   "title": "钛动科技转道港交所，出海AI营销龙头迎资本大考 - 21财经",
-   "source": "21财经",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWkRKTHhVTDMzalFZYW9JWHdVSGlQN3U0UExPc3pRdzlCOGI5aEZvb0V1WnFmcUV4a3FpSlVBRWYxbXVKVUlwU1NKeTcwRXo0RXVvYmFVcHltelktMUlVXzMxWTRqSXBkV2N0WVRxSmhZeUlKT21OQmQ0ZEprd3hCSk9hRUJnUnNwYzFnYmtrZw?oc=5",
-   "date": "2026-03-18",
-   "summary": "钛动科技转道港交所，出海AI营销龙头迎资本大考  21财经",
-   "body": "钛动科技转道港交所，出海AI营销龙头迎资本大考  21财经",
-   "tags": [
-    "竞品",
-    "出海"
    ]
   }
  ]
