@@ -1,11 +1,185 @@
 /* 自动生成 by scripts/ingest.py —— 请勿手改 */
 window.KB_DATA = {
  "meta": {
-  "generated": "2026-12-21",
+  "generated": "2026-12-22",
   "origin": "ingest.py · Google News RSS",
-  "note": "新增 3 条，合计 400 条"
+  "note": "新增 12 条，合计 400 条"
  },
  "items": [
+  {
+   "id": "n624824a69a",
+   "category": "竞品",
+   "company": "",
+   "title": "特赞完成D1轮融资，成为超10亿美元估值的内容科技独角兽 - 电子工程专辑EE Times China",
+   "source": "电子工程专辑EE Times China",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rcW5UYkpHcm01NXZRbWp2akRSVFNiaExZdFRuVGQ3R0wwN2ZJTzE3REFMOFV3OGNJXzhXcFQ3bEp3ZmtLVmNURTdITlp2OGxjalE?oc=5",
+   "date": "2021-11-03",
+   "summary": "特赞完成D1轮融资，成为超10亿美元估值的内容科技独角兽  电子工程专辑EE Times China",
+   "body": "特赞完成D1轮融资，成为超10亿美元估值的内容科技独角兽  电子工程专辑EE Times China",
+   "tags": [
+    "竞品",
+    "融资",
+    "独角兽"
+   ]
+  },
+  {
+   "id": "nd2fe16e117",
+   "category": "竞品",
+   "company": "",
+   "title": "深度云海完成千万级天使轮融资，前百度搜索团队创办｜36氪首发 - 36氪",
+   "source": "36氪",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE01WnRXR01iOHFBLUtzYU90UmVleU5KQTh2aVBLMGdVWW15VVhwbGRrRzBtMHRjSnM2MEE2XzE2SllJY1hhdzA3LUkwdDlxdw?oc=5",
+   "date": "2026-10-12",
+   "summary": "深度云海完成千万级天使轮融资，前百度搜索团队创办｜36氪首发  36氪",
+   "body": "深度云海完成千万级天使轮融资，前百度搜索团队创办｜36氪首发  36氪",
+   "tags": [
+    "竞品",
+    "融资"
+   ]
+  },
+  {
+   "id": "nafb3c2296f",
+   "category": "政策",
+   "company": "",
+   "title": "AI回答挤压“摇钱树”，谷歌测试新广告产品 - 华尔街日报中文网",
+   "source": "华尔街日报中文网",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORGc2NG1GSVZ5TldrbkdyRTM1MXc0OUhLRThvRUVDYmlMSlpKdUIxandhMDFpOWpiM0lJamZfakpKeDNsZTJMMGRDU29HaW03UHB0QVRhaGtmV0JVY0MxQ0RoSHlnRVBhZGVlRktkQ1JRWmxEUWZabkRtV0EzWTN3eEZPWGhRSG1ZQWhMY3Rhd0VoSUFWTXBxRFpkRGpXdU1qeG1CdQ?oc=5",
+   "date": "2026-12-22",
+   "summary": "AI回答挤压“摇钱树”，谷歌测试新广告产品  华尔街日报中文网",
+   "body": "AI回答挤压“摇钱树”，谷歌测试新广告产品  华尔街日报中文网",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n5adcce1838",
+   "category": "政策",
+   "company": "",
+   "title": "谷歌广告政策将自2026年12月起禁止在犹他州投放预测市场广告 - 东方财富",
+   "source": "东方财富",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kUkJKODBCcXZoSEdEam04YVpSNFZneDFYeV9PYzkyNXFXTnRJZVJVWXBGZnhVNkZsUDF5bjRrazlSOEV4SE1xWHowUVAzMEJnVWpjMVJ1WG5xcTZKdk9HTg?oc=5",
+   "date": "2026-12-09",
+   "summary": "谷歌广告政策将自2026年12月起禁止在犹他州投放预测市场广告  东方财富",
+   "body": "谷歌广告政策将自2026年12月起禁止在犹他州投放预测市场广告  东方财富",
+   "tags": [
+    "政策",
+    "投放"
+   ]
+  },
+  {
+   "id": "n8429808899",
+   "category": "政策",
+   "company": "",
+   "title": "Google Evolve：Ask Advisor 将营销 AI 纳入决策闭环 - remio",
+   "source": "remio",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRjVFUkdTbGRYb3dZOWVCMkxraDYtT3RsbjR0ampmR2UtVl9OSlJEaE9FeW5QR2FjSWY4bzZXekZiRUhSaTZEVnFjOVRwMU5YR2ZNNzhDaF9uMUhOWkc5RjBoMmYwRXVBMmxzY2lrV1ZOcXJhZHZ6WWpkS3hMOXZyeWtrMHUwWE8welFZS1pBMTNINUtlTFF6STQ5cVZsZllC?oc=5",
+   "date": "2026-08-11",
+   "summary": "Google Evolve：Ask Advisor 将营销 AI 纳入决策闭环  remio",
+   "body": "Google Evolve：Ask Advisor 将营销 AI 纳入决策闭环  remio",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n998ea03f70",
+   "category": "客户",
+   "company": "",
+   "title": "珀莱雅：股东金衍华、王莉共减持公司股份约2.89万股，本次减持计划的减持数量已过半 - 每日经济新闻",
+   "source": "每日经济新闻",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oYlBNV3BvUlRyaEhNYTdIMkZDUXhPOGU5UEk3a2VSNXRYT2R5aEtuWmFBSE5aeWZFT3h1YkZrYUk0aTBGSWZSUDBheFM5bHF0RUFmSXRYZy1hLWNEZHU1ejlNMXA0Zw?oc=5",
+   "date": "2026-11-01",
+   "summary": "珀莱雅：股东金衍华、王莉共减持公司股份约2.89万股，本次减持计划的减持数量已过半  每日经济新闻",
+   "body": "珀莱雅：股东金衍华、王莉共减持公司股份约2.89万股，本次减持计划的减持数量已过半  每日经济新闻",
+   "tags": [
+    "客户"
+   ]
+  },
+  {
+   "id": "n8ed3945ac4",
+   "category": "客户",
+   "company": "",
+   "title": "二三五九·因帕克特AI签署生成式AI搜索优化（GEO）战略合作协议 - 매일경제",
+   "source": "매일경제",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9qcGE2ZGdDUUdkR2tiMlUzT0ZLNnFvVDd5S0xCUFZtWjkwcF9TVGxLSWxod2tIVlZ1YWtMYXhlZ001TTJmUGRycDhkaGVtLUt1Qnlz?oc=5",
+   "date": "2026-12-22",
+   "summary": "二三五九·因帕克特AI签署生成式AI搜索优化（GEO）战略合作协议  매일경제",
+   "body": "二三五九·因帕克特AI签署生成式AI搜索优化（GEO）战略合作协议  매일경제",
+   "tags": [
+    "客户",
+    "GEO",
+    "AI搜索"
+   ]
+  },
+  {
+   "id": "n9ad43ea44e",
+   "category": "客户",
+   "company": "",
+   "title": "从流量竞争到智能竞争，SHOPLINE 发布 2027 全新战略及 Horizon 27 产品布局 - 凤凰网深圳",
+   "source": "凤凰网深圳",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE15LTJ6VHpMaWRSQ0d3SVBDQ2U2N182TVk4ZjZwTjlnRlZWZnhmWnU5Q0d6XzZYYUhsMnRJN1ZvdHJRQjdjYmtSalhn?oc=5",
+   "date": "2026-12-15",
+   "summary": "从流量竞争到智能竞争，SHOPLINE 发布 2027 全新战略及 Horizon 27 产品布局  凤凰网深圳",
+   "body": "从流量竞争到智能竞争，SHOPLINE 发布 2027 全新战略及 Horizon 27 产品布局  凤凰网深圳",
+   "tags": [
+    "客户"
+   ]
+  },
+  {
+   "id": "n43d96af627",
+   "category": "客户",
+   "company": "",
+   "title": "第七届全球互联网产业CEO大会正式定档！10月22日 北京与您如期相见！ - 亿邦动力网",
+   "source": "亿邦动力网",
+   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBQbXduRWpRSjdYLU5IaWxtR1YwZ2VnX2s3RzZfRTdqb2xOQ3pmYlQzTW5PSkhHWFBMemtaRllwUTJCNER6eEE?oc=5",
+   "date": "2026-09-10",
+   "summary": "第七届全球互联网产业CEO大会正式定档！10月22日 北京与您如期相见！  亿邦动力网",
+   "body": "第七届全球互联网产业CEO大会正式定档！10月22日 北京与您如期相见！  亿邦动力网",
+   "tags": [
+    "客户"
+   ]
+  },
+  {
+   "id": "nf35f7f18d7",
+   "category": "消费者",
+   "company": "",
+   "title": "深圳城市趋势报告发布：小红书上民间交流火热，共同呈现“未来生活样板间” - static.nfnews.com",
+   "source": "static.nfnews.com",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpcGR6MjdTVFd2QTBJR25Ua29jR0RyVFo4QkdCcEV2UmNEdVhTVFZTMzlBY0d4d0dnZThPNEs5RFo5LVBveEpxNndNNjZBZXR2YkUwcEM5MDJTWUktd1RieFRfWm9FenJlT0E?oc=5",
+   "date": "2026-12-20",
+   "summary": "深圳城市趋势报告发布：小红书上民间交流火热，共同呈现“未来生活样板间”  static.nfnews.com",
+   "body": "深圳城市趋势报告发布：小红书上民间交流火热，共同呈现“未来生活样板间”  static.nfnews.com",
+   "tags": [
+    "消费者"
+   ]
+  },
+  {
+   "id": "n8480182a4d",
+   "category": "消费者",
+   "company": "",
+   "title": "小红书热点内容解读(2026年第3季度) - https://www.itopmarketing.com/",
+   "source": "https://www.itopmarketing.com/",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJaUgyR3l5X2o4MjNqMjdsWEhXckxkNHByY2t0Q2VVTmQ4MDJmTDRrcXU2VmdkUGN6THhCSDAwbG1ybGpZVmNqOHFTLXpVTUVH?oc=5",
+   "date": "2026-10-15",
+   "summary": "小红书热点内容解读(2026年第3季度)  https://www.itopmarketing.com/",
+   "body": "小红书热点内容解读(2026年第3季度)  https://www.itopmarketing.com/",
+   "tags": [
+    "消费者"
+   ]
+  },
+  {
+   "id": "ne927f1d5f4",
+   "category": "消费者",
+   "company": "",
+   "title": "4月抖音月报 | 夏季消费趋势凸显，场景化营销成关键 - AgeClub",
+   "source": "AgeClub",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rdW0yZE1rUFRwNFRNemNpZnFBWkFfVnppeEcxOVAwcTdRVDhXdlN6TTBiV3FyUzQxNmtFenpGeWswWllnNEpBUGdmSEFwLXZSRUlR?oc=5",
+   "date": "2026-05-22",
+   "summary": "4月抖音月报 | 夏季消费趋势凸显，场景化营销成关键  AgeClub",
+   "body": "4月抖音月报 | 夏季消费趋势凸显，场景化营销成关键  AgeClub",
+   "tags": [
+    "消费者"
+   ]
+  },
   {
    "id": "n865a6648c3",
    "category": "竞品",
@@ -5550,179 +5724,6 @@ window.KB_DATA = {
    "tags": [
     "竞品",
     "融资"
-   ]
-  },
-  {
-   "id": "n4b5dd958f0",
-   "category": "竞品",
-   "company": "",
-   "title": "首发| 物自体科技完成新一轮战略融资，以 BOOT 推动企业级 AI 营销从工具走向增长系统 - 投资界",
-   "source": "投资界",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14NFpNMEJiclRRV0ZtdVRXR0RFWTFQZno3ZE5YRzd3UUpKN1BGNlpZS0FaZXVDNkNnSlJPQzFHMDdSMzNQQUJMdDRGdThhRWZTOFJ0dlNB?oc=5",
-   "date": "2026-09-03",
-   "summary": "首发| 物自体科技完成新一轮战略融资，以 BOOT 推动企业级 AI 营销从工具走向增长系统  投资界",
-   "body": "首发| 物自体科技完成新一轮战略融资，以 BOOT 推动企业级 AI 营销从工具走向增长系统  投资界",
-   "tags": [
-    "竞品",
-    "融资"
-   ]
-  },
-  {
-   "id": "n803bb1cebe",
-   "category": "行业",
-   "company": "",
-   "title": "正式上线｜知家DAP矩阵智慧营销中台：汽车行业企业级AIGC解决方案- 中国日报网 - China Daily",
-   "source": "China Daily",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM1RNU2xTRGpJWmdvOUJaZVY4YmdUS3lNNS1PenA3YTMzVkxLU0VIYm1IY3RXeEVNZm5mdlFYLTVoaEZkUUpiMVNrSXp5NG1VNTJRdkVMVUpTblJDSVNwb0xPREEtdFhTemRNZDF2LVBGMmtNRjk0RGVyN3BfaFZMQjV1Yw?oc=5",
-   "date": "2026-07-10",
-   "summary": "正式上线｜知家DAP矩阵智慧营销中台：汽车行业企业级AIGC解决方案- 中国日报网  China Daily",
-   "body": "正式上线｜知家DAP矩阵智慧营销中台：汽车行业企业级AIGC解决方案- 中国日报网  China Daily",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "nef3bbfbb92",
-   "category": "行业",
-   "company": "",
-   "title": "爆火AIGC产品卷翻海外营销：AI一键搞定美工和拍摄，抠图PS设计样样精通，月活迅速破百万 - 华尔街见闻",
-   "source": "华尔街见闻",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9VaEtGV0ZNN0VXN3lrelNUNTlHYkhmSmU1dkhCYXRuZmFMZDF4UEJZaV9aUUhsSGg3b005b1NsS1RGMkV6eFdVUW9ZREtoR08yem9B?oc=5",
-   "date": "2023-04-13",
-   "summary": "爆火AIGC产品卷翻海外营销：AI一键搞定美工和拍摄，抠图PS设计样样精通，月活迅速破百万  华尔街见闻",
-   "body": "爆火AIGC产品卷翻海外营销：AI一键搞定美工和拍摄，抠图PS设计样样精通，月活迅速破百万  华尔街见闻",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "nd1b2ef2bfd",
-   "category": "行业",
-   "company": "",
-   "title": "新“易中天”横空出世！改写“AI时代广告营销的底层逻辑”：GEO - 华尔街见闻",
-   "source": "华尔街见闻",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5YaUJzNUNhTzJiZmNpb2NtY3VteF9ZMER2OEZKY1lvRzU2Y2N6NjY2eTg5dWFjRkFJWmVMeUxOdlpMQ1IycjZOOEJxTU4tR2Fvbm4w?oc=5",
-   "date": "2026-01-12",
-   "summary": "新“易中天”横空出世！改写“AI时代广告营销的底层逻辑”：GEO  华尔街见闻",
-   "body": "新“易中天”横空出世！改写“AI时代广告营销的底层逻辑”：GEO  华尔街见闻",
-   "tags": [
-    "行业",
-    "GEO"
-   ]
-  },
-  {
-   "id": "n4d5c2ec940",
-   "category": "政策",
-   "company": "",
-   "title": "全球广告平台变局与2026出海推广策略：基于2025年数据的趋势洞察与代理商选择- 业界 - 亿邦动力网",
-   "source": "亿邦动力网",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xYkowemdpbTRXOEVzUWJ1OU01WWVLcXFQUm1lU0F0Q3lRVG1BZ2M4X3hpYTIyWVZrRjFscGptZUpqUHpNeTI5VWlJM0V6eUlsMlRPSDZn?oc=5",
-   "date": "2026-07-14",
-   "summary": "全球广告平台变局与2026出海推广策略：基于2025年数据的趋势洞察与代理商选择- 业界  亿邦动力网",
-   "body": "全球广告平台变局与2026出海推广策略：基于2025年数据的趋势洞察与代理商选择- 业界  亿邦动力网",
-   "tags": [
-    "政策",
-    "出海"
-   ]
-  },
-  {
-   "id": "n2b0c0ab352",
-   "category": "政策",
-   "company": "",
-   "title": "Meta、TikTok 广告流量价格正在集体暴涨 - 虎嗅网",
-   "source": "虎嗅网",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4NkRHQjdtQ0RHQTJQNzNRQUx3YjNnWGw0Z0VjSWlpaXhtanprYmFuMno1UEdyZm82VGJpREo5ZlRXU01UTkJBQnlQcklObzNoemc?oc=5",
-   "date": "2025-08-21",
-   "summary": "Meta、TikTok 广告流量价格正在集体暴涨  虎嗅网",
-   "body": "Meta、TikTok 广告流量价格正在集体暴涨  虎嗅网",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "n4eb774bdf2",
-   "category": "政策",
-   "company": "",
-   "title": "TikTok短剧首月分账破5000万，AI短剧狂吸百万粉丝 - 雨果跨境",
-   "source": "雨果跨境",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE41R2JMV29LWkUtQk9XY1lRMEtFVVlSbEtrbFdQeXEwbEhNU0R4Q3BDeUMteGlxWHV5WWl4cXFmTG0waEVKdnlfYW9CNzE?oc=5",
-   "date": "2026-03-25",
-   "summary": "TikTok短剧首月分账破5000万，AI短剧狂吸百万粉丝  雨果跨境",
-   "body": "TikTok短剧首月分账破5000万，AI短剧狂吸百万粉丝  雨果跨境",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "n04616d44ca",
-   "category": "政策",
-   "company": "",
-   "title": "TikTok分拆结局凸显中国科技企业“出海”难题 - 纽约时报中文网",
-   "source": "纽约时报中文网",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBWYVU2bU9VelpsM09CUzc0d1JjaERfZXRyT1J2bW5fOE9UUFZtWUFsQ2x2STVxQW1LRTBEb1dDZEdOUjJkNFlOZFpRbTdWV1hTRDY2alNuT0VEYkduLWhSRzdvOU5pbV9XZUpkSGhNd1M4bTA?oc=5",
-   "date": "2026-01-26",
-   "summary": "TikTok分拆结局凸显中国科技企业“出海”难题  纽约时报中文网",
-   "body": "TikTok分拆结局凸显中国科技企业“出海”难题  纽约时报中文网",
-   "tags": [
-    "政策",
-    "出海"
-   ]
-  },
-  {
-   "id": "n3cf4ccbceb",
-   "category": "政策",
-   "company": "",
-   "title": "海外研选 | 高盛：Meta广告业务已验证AI价值 巨额资本开支仍是主要压力 - 财联社",
-   "source": "财联社",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5RcFFzN196MWkwN2NiajhaSGc1OUlDcVdyeU9lVWhIN29Nb2QybEtEekdySFJLN0U3OUVGVG96N2ctaFRrT1B3Rg?oc=5",
-   "date": "2026-07-30",
-   "summary": "海外研选 | 高盛：Meta广告业务已验证AI价值 巨额资本开支仍是主要压力  财联社",
-   "body": "海外研选 | 高盛：Meta广告业务已验证AI价值 巨额资本开支仍是主要压力  财联社",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "ne2981ef9a6",
-   "category": "政策",
-   "company": "",
-   "title": "Google教育AI争议升温，多地学区考虑弃用谷歌搜索-AI应用 - 至顶网",
-   "source": "至顶网",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5GMlZMX19ZRWQzU0JQc0QtYjBvcWk3VEVpTXRPUW1rcmVZTWd4b3BGbndsZUsxcUFJelJZVFc2YkdyeWcwT0dsZExsWjFfdlFzMXBocFB2RTVuX0xmNDI3MFdXVjhGOEVITTlqdG5nYw?oc=5",
-   "date": "2026-11-20",
-   "summary": "Google教育AI争议升温，多地学区考虑弃用谷歌搜索-AI应用  至顶网",
-   "body": "Google教育AI争议升温，多地学区考虑弃用谷歌搜索-AI应用  至顶网",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "ne03a8b6e6d",
-   "category": "客户",
-   "company": "",
-   "title": "钛镁AI GEO易观分析《中国GEO产业图谱与企业竞争力分析报告2026》 - 新华报业网",
-   "source": "新华报业网",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oWDhibVVCUkhTS3dWWVItb2JzeXRMakx0WHBDRGhwWW1ENkpvajY2a0ctZ21ENmtQOTZaeEdpc1VLMkhLckxwRzJZckl1U0pRUnpVcDZZVW13dnVQRkxQQnlBSXhiaVhScWNR?oc=5",
-   "date": "2026-06-09",
-   "summary": "钛镁AI GEO易观分析《中国GEO产业图谱与企业竞争力分析报告2026》  新华报业网",
-   "body": "钛镁AI GEO易观分析《中国GEO产业图谱与企业竞争力分析报告2026》  新华报业网",
-   "tags": [
-    "客户",
-    "GEO"
-   ]
-  },
-  {
-   "id": "nbaaf09001b",
-   "category": "消费者",
-   "company": "",
-   "title": "新加坡旅游局×小红书报告揭示赴新旅游新趋势 - TTG China",
-   "source": "TTG China",
-   "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQTXVOMk5aajZNRkEzOGtkQXhVc0g5MkVaMXlpMjlGQ2VHWUZCV25yUFFkTnMzUy16WGlJWnVORmM0Z3pjeWoyTnh4RlppWlB6WU43Z1FiLUtwNlRxRUpaYU11ZldmWmNTNUk4X2FmT3QtZXllTDcyY0lJeG9TYXlrQkkxX1diSG1KMXBPR2tCdHFvQnBaSXdMSDhwRWtTVGZpYTVMVTlHNndGZjVzUDJvak1Sa1BmQTM1SUlRbnhlbkpMY1hoa3puS3BJZU95TGhpcHQxQnlTcW5sWElrc0VOT3YzTjRFSkVjemkxT1ZCY2JHQ2VkTTVvZnlGZ3ZSRXhsTEVNc3pEOHVFbU02bDB2bWFmc3l3S0oyYmpOUGVnbU1rZVgzN2lMU09GRlRlZE5jbFhpcG14ZTladw?oc=5",
-   "date": "2026-06-01",
-   "summary": "新加坡旅游局×小红书报告揭示赴新旅游新趋势  TTG China",
-   "body": "新加坡旅游局×小红书报告揭示赴新旅游新趋势  TTG China",
-   "tags": [
-    "消费者"
    ]
   }
  ]
