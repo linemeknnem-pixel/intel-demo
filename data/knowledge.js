@@ -1,11 +1,168 @@
 /* 自动生成 by scripts/ingest.py —— 请勿手改 */
 window.KB_DATA = {
  "meta": {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "origin": "ingest.py · Google News RSS",
-  "note": "新增 12 条，合计 400 条"
+  "note": "新增 11 条，合计 400 条"
  },
  "items": [
+  {
+   "id": "n4b5dd958f0",
+   "category": "竞品",
+   "company": "",
+   "title": "首发| 物自体科技完成新一轮战略融资，以 BOOT 推动企业级 AI 营销从工具走向增长系统 - 投资界",
+   "source": "投资界",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE14NFpNMEJiclRRV0ZtdVRXR0RFWTFQZno3ZE5YRzd3UUpKN1BGNlpZS0FaZXVDNkNnSlJPQzFHMDdSMzNQQUJMdDRGdThhRWZTOFJ0dlNB?oc=5",
+   "date": "2026-09-03",
+   "summary": "首发| 物自体科技完成新一轮战略融资，以 BOOT 推动企业级 AI 营销从工具走向增长系统  投资界",
+   "body": "首发| 物自体科技完成新一轮战略融资，以 BOOT 推动企业级 AI 营销从工具走向增长系统  投资界",
+   "tags": [
+    "竞品",
+    "融资"
+   ]
+  },
+  {
+   "id": "n77aac2bd25",
+   "category": "竞品",
+   "company": "",
+   "title": "韩国AB180获得214亿韩元C轮融资，加速AI营销升级 - 维度网",
+   "source": "维度网",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE14MVgtT0RTS2loVjdtQ1JEVzhDYVN4OVp5UnJwVXg3dmRZNi10Y2NJU3B5YjVGUzNBNGhDQTI0eG5GdnJXRC1EYmhEOFpTRkR0Tmc0SXhNcWc?oc=5",
+   "date": "2026-07-01",
+   "summary": "韩国AB180获得214亿韩元C轮融资，加速AI营销升级  维度网",
+   "body": "韩国AB180获得214亿韩元C轮融资，加速AI营销升级  维度网",
+   "tags": [
+    "竞品",
+    "融资"
+   ]
+  },
+  {
+   "id": "n5aba49f5e0",
+   "category": "行业",
+   "company": "",
+   "title": "从技术“可用”到规模化“用好”，华为云共探AIGC营销新范式 - 飞象网",
+   "source": "飞象网",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oVEFzU2JCeFBTQVFmWjVLaG9OY2FiV1pNNVo3RGhWZHp4aEFUMzZaa0NJWlhUdS1xMDJIaWNiSGpiLWhHUFFnTFpOWVM?oc=5",
+   "date": "2026-12-22",
+   "summary": "从技术“可用”到规模化“用好”，华为云共探AIGC营销新范式  飞象网",
+   "body": "从技术“可用”到规模化“用好”，华为云共探AIGC营销新范式  飞象网",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "n4db7c0ea19",
+   "category": "行业",
+   "company": "",
+   "title": "网易有道 AIGC 游戏营销大赛收官 挖掘数字文娱青年人才 - 新浪财经",
+   "source": "新浪财经",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tV0gtc0FzR2JOMXBzUFVxVWp5VURmZ2tPZ3gxdVpQN2hqRkpkRWRNbWstRTE3bDZFYUxQdXI2bEpUSF9Nd3pwWWloY0FfY1E4MUV6WnYxeHFxSW1DRTRoVU5oVEdFTjl6dUpNektJcw?oc=5",
+   "date": "2026-12-18",
+   "summary": "网易有道 AIGC 游戏营销大赛收官 挖掘数字文娱青年人才  新浪财经",
+   "body": "网易有道 AIGC 游戏营销大赛收官 挖掘数字文娱青年人才  新浪财经",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "nf34611f86b",
+   "category": "行业",
+   "company": "",
+   "title": "65%广告主布局GEO之后：GEO发稿平台如何承接AI信源需求 - 凤凰网",
+   "source": "凤凰网",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mUXh4RnNKMTVGSEtSelA5Q0Z5ZFlmS1hJUVotQWdpOG5hSE91ZGUwTk5FZGwxcU5rN01GWEhYbXFjbngyOF9PMDBvcEhYb29L?oc=5",
+   "date": "2026-12-22",
+   "summary": "65%广告主布局GEO之后：GEO发稿平台如何承接AI信源需求  凤凰网",
+   "body": "65%广告主布局GEO之后：GEO发稿平台如何承接AI信源需求  凤凰网",
+   "tags": [
+    "行业",
+    "GEO"
+   ]
+  },
+  {
+   "id": "ncbfb837966",
+   "category": "行业",
+   "company": "",
+   "title": "AI广告片“退烧”：全AI制作退居幕后，实拍与混合模式回归 - Jiemian.com",
+   "source": "Jiemian.com",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tY3pjUnpXVkY3NUNDTHU2c1JqX2NySDRYMzNRWFpDdXdna08tSnl1VU53bnMxTEhEZEdnX0tOazBRSWlkME1RV256d01VSHQtUFM2emVmTi0?oc=5",
+   "date": "2026-12-04",
+   "summary": "AI广告片“退烧”：全AI制作退居幕后，实拍与混合模式回归  Jiemian.com",
+   "body": "AI广告片“退烧”：全AI制作退居幕后，实拍与混合模式回归  Jiemian.com",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "n5846db2c06",
+   "category": "政策",
+   "company": "",
+   "title": "谷歌广告升级共享受众政策 2027年起强制导向合作域名 - 全球定制网",
+   "source": "全球定制网",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1fSUhNazNVd1FnR1F1TjhxbkVQeE5rTkxxS3lkTVpYdXJBZnhFWVVXa3JxQkxodEQzSFFITUg2V2Nwc3oyNEJoWG9jOEhHR1U?oc=5",
+   "date": "2026-12-22",
+   "summary": "谷歌广告升级共享受众政策 2027年起强制导向合作域名  全球定制网",
+   "body": "谷歌广告升级共享受众政策 2027年起强制导向合作域名  全球定制网",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "nba39a120ce",
+   "category": "政策",
+   "company": "",
+   "title": "谷歌、Meta和亚马逊，谁能靠AI拿到下一笔广告预算？ - 财富号",
+   "source": "财富号",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE92WVgzUndqWU5pZDBEdDQ1MWc4QWh5Vi15RkEta3pOOWlaUDZaY201TGJZNTdMeXMtRkp3WHlMVW9CYVVSNG16MzlsX3MzRWZfamhwdXVHenhtWXNGcU9LcnhTbHg5VU1oMTVr?oc=5",
+   "date": "2026-12-22",
+   "summary": "谷歌、Meta和亚马逊，谁能靠AI拿到下一笔广告预算？  财富号",
+   "body": "谷歌、Meta和亚马逊，谁能靠AI拿到下一笔广告预算？  财富号",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n3cf4ccbceb",
+   "category": "政策",
+   "company": "",
+   "title": "海外研选 | 高盛：Meta广告业务已验证AI价值 巨额资本开支仍是主要压力 - 财联社",
+   "source": "财联社",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5RcFFzN196MWkwN2NiajhaSGc1OUlDcVdyeU9lVWhIN29Nb2QybEtEekdySFJLN0U3OUVGVG96N2ctaFRrT1B3Rg?oc=5",
+   "date": "2026-07-30",
+   "summary": "海外研选 | 高盛：Meta广告业务已验证AI价值 巨额资本开支仍是主要压力  财联社",
+   "body": "海外研选 | 高盛：Meta广告业务已验证AI价值 巨额资本开支仍是主要压力  财联社",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n1789da691c",
+   "category": "政策",
+   "company": "",
+   "title": "Meta Muse Interests，聊天记录用于广告定向 - Meteora Web",
+   "source": "Meteora Web",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPN0ZGY0pmeGdEZE5vZEJuMlRhWXFCNXdiSVotbWI5R1VMUlJON3FQR2VPWmo2Z1RudmpuRTZaakdnd1d6MzdHdFZDY1l4dDk0bEZBeWFnOWh4X2gxcWxocDlNbENnLXJIZDNKMGJTY3F3dTNyaEp6bFJKeW4yLWxEWkFn?oc=5",
+   "date": "2026-12-21",
+   "summary": "Meta Muse Interests，聊天记录用于广告定向  Meteora Web",
+   "body": "Meta Muse Interests，聊天记录用于广告定向  Meteora Web",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "na8bbf716ed",
+   "category": "政策",
+   "company": "",
+   "title": "谷歌调整K-12教育AI政策：Gemini、搜索等服务默认关闭 - 凤凰网科技",
+   "source": "凤凰网科技",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5RYkhzTlFZTjNoXzEzYk1nYXE5NUpsRm1EVUhTdDdxRUxPYjNkSDdHc1N4eDN2SUpHWVJJdkRFSlhMY0NsVFJ2TEVrV0M?oc=5",
+   "date": "2026-11-04",
+   "summary": "谷歌调整K-12教育AI政策：Gemini、搜索等服务默认关闭  凤凰网科技",
+   "body": "谷歌调整K-12教育AI政策：Gemini、搜索等服务默认关闭  凤凰网科技",
+   "tags": [
+    "政策"
+   ]
+  },
   {
    "id": "n624824a69a",
    "category": "竞品",
@@ -5563,167 +5720,6 @@ window.KB_DATA = {
    "body": "奥创光年联合创始人兼COO 杨海：AI不能只拘泥于一项工具，它能最大化营销效果｜WISE2023未来消费大会  36氪",
    "tags": [
     "竞品"
-   ]
-  },
-  {
-   "id": "n6358a85596",
-   "category": "竞品",
-   "company": "",
-   "title": "广州这家ChatGPT技术供应商，拿下新融资！ - 智东西",
-   "source": "智东西",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1Gd0FXRk05R0NYN0VGZVZkYnByT1lsU3BKc2xTcUJUZS04REdyV3JGZ3BYaWpBbWM1NVg0UEZKUGNOQUdTT1lVeg?oc=5",
-   "date": "2026-08-20",
-   "summary": "广州这家ChatGPT技术供应商，拿下新融资！  智东西",
-   "body": "广州这家ChatGPT技术供应商，拿下新融资！  智东西",
-   "tags": [
-    "竞品",
-    "融资"
-   ]
-  },
-  {
-   "id": "n20c25e6db9",
-   "category": "行业",
-   "company": "",
-   "title": "引领AIGC新时代，畅享商业新未来，百度营销擎舵彰显“平台”独特价值 - 品玩",
-   "source": "品玩",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5yNW1GQkNIVEtIRXJpMFlJdHR2bVk3QkJ4NnNHQl9hNTRqcXhMZXcxV29CX0ZBVExIUXlXNlFIV2RSU01ac3pXUw?oc=5",
-   "date": "2024-11-01",
-   "summary": "引领AIGC新时代，畅享商业新未来，百度营销擎舵彰显“平台”独特价值  品玩",
-   "body": "引领AIGC新时代，畅享商业新未来，百度营销擎舵彰显“平台”独特价值  品玩",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "ne947fd076c",
-   "category": "行业",
-   "company": "",
-   "title": "小鹏汽车 王承炀：AIGC重塑车企营销设计 第五届中国汽车人机交互与体验设计创新大会 - 盖世汽车",
-   "source": "盖世汽车",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBHUUNJazh6RjFvaUw4bUM0Wk4yVzJ2NklVMkVCZUpTLXR4WFFUMHV5U1dObW9TOFY1LWZ4ZXJrR1JTWElPUEJqQkY1RXhhVzdic0hV?oc=5",
-   "date": "2025-03-26",
-   "summary": "小鹏汽车 王承炀：AIGC重塑车企营销设计 第五届中国汽车人机交互与体验设计创新大会  盖世汽车",
-   "body": "小鹏汽车 王承炀：AIGC重塑车企营销设计 第五届中国汽车人机交互与体验设计创新大会  盖世汽车",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "n35517b02f9",
-   "category": "行业",
-   "company": "",
-   "title": "G-STAR 2026 B2B馆迎来技术厂商集中亮相，AI、广告与支付成焦点 - 디지털투데이",
-   "source": "디지털투데이",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOXU5MzF3TkJ5VWZTNW9neGdINHdxalVjaGFHUVBtQlhIaTh1cGEwMFpfVmR4b01fUHJvWVdHcjlWOGhiUnFFUERJV1pZaFpFUHZtN2RmaFJzbUJPQkJidmYxYW5QdTZfZ21ITXhrV0phU0JNcTJQbEhDaHJwLWdUWWtObXFsUHdGam02TnR6OTlHSHAwX1Q2RWtWQ3NrX2ExeE1QYVBfMkxLNkkzbkE?oc=5",
-   "date": "2026-11-20",
-   "summary": "G-STAR 2026 B2B馆迎来技术厂商集中亮相，AI、广告与支付成焦点  디지털투데이",
-   "body": "G-STAR 2026 B2B馆迎来技术厂商集中亮相，AI、广告与支付成焦点  디지털투데이",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "n6420439cf2",
-   "category": "政策",
-   "company": "",
-   "title": "怎么用AI数字人直播出海，要注意的事又有哪些？ - 36Kr",
-   "source": "36Kr",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zUTlURVdrVDl2TDYxSWpPN05raGhnMkRVc1NDcXpfT1h2anctZFMzU1NSM0dXbFg1MXJZamlXTmdfYXVGWkItMVp0anEtQQ?oc=5",
-   "date": "2026-08-19",
-   "summary": "怎么用AI数字人直播出海，要注意的事又有哪些？  36Kr",
-   "body": "怎么用AI数字人直播出海，要注意的事又有哪些？  36Kr",
-   "tags": [
-    "政策",
-    "出海",
-    "数字人",
-    "直播"
-   ]
-  },
-  {
-   "id": "n69f65819c2",
-   "category": "政策",
-   "company": "",
-   "title": "19点聊电商：AI开始懂经营，京东正在重做商家的生意系统- 栏目 - 亿邦动力",
-   "source": "亿邦动力",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5VSUhySGFBSnhaTm40ZGpVZG9RaVNwVFExWlZ3akNSQzRIUWY4OWhWcjdMU0h5RGQzS0pXYlVkTXNhcFpXczdqampwSXVBbWpNdjRiMTF3?oc=5",
-   "date": "2026-09-23",
-   "summary": "19点聊电商：AI开始懂经营，京东正在重做商家的生意系统- 栏目  亿邦动力",
-   "body": "19点聊电商：AI开始懂经营，京东正在重做商家的生意系统- 栏目  亿邦动力",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "n393dac6014",
-   "category": "政策",
-   "company": "",
-   "title": "“Elon Musk” 纪录片广告遭 TikTok 封禁，理由是违反平台政策，现已解除封禁 - TNN Thailand",
-   "source": "TNN Thailand",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE41aWVBS2pGdXFBQU9RSWc5REhkcW44ZTdOaGs5Z0RDMEduUTEzLUdxVUVmeWdhNk5nS0djeU9IMTlJb29GaXAxdEhqQlYyTFk3c0UxeFlR?oc=5",
-   "date": "2026-11-08",
-   "summary": "“Elon Musk” 纪录片广告遭 TikTok 封禁，理由是违反平台政策，现已解除封禁  TNN Thailand",
-   "body": "“Elon Musk” 纪录片广告遭 TikTok 封禁，理由是违反平台政策，现已解除封禁  TNN Thailand",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "n52bfda540e",
-   "category": "政策",
-   "company": "",
-   "title": "个体工商户无经验可入驻：TikTok Shop东南亚跨境开启旺季大促新商通道 - 36氪出海",
-   "source": "36氪出海",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE40OWY3cHJNenM5UlF0YU1qbDIyY1RaWS1mWjZMdUFaVXBYM1JxbVVoZFpXSUJSVzdLNHU5U1dkZkFBUTJVeEE?oc=5",
-   "date": "2026-09-02",
-   "summary": "个体工商户无经验可入驻：TikTok Shop东南亚跨境开启旺季大促新商通道  36氪出海",
-   "body": "个体工商户无经验可入驻：TikTok Shop东南亚跨境开启旺季大促新商通道  36氪出海",
-   "tags": [
-    "政策",
-    "出海"
-   ]
-  },
-  {
-   "id": "n18e581ee55",
-   "category": "政策",
-   "company": "",
-   "title": "亚马逊又在收紧AI和库存管理，卖家现在要提前准备了 - 雨果跨境",
-   "source": "雨果跨境",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE83bUw0UDRnTUk4ZDBZcTI4NEd3TmNQcE5NTVRYWWJWM2Z1YnExRG5DTHlVeFRxb0VGVmVKQlhHNmhQZVVHQ1JNZ3F2c3c?oc=5",
-   "date": "2026-09-23",
-   "summary": "亚马逊又在收紧AI和库存管理，卖家现在要提前准备了  雨果跨境",
-   "body": "亚马逊又在收紧AI和库存管理，卖家现在要提前准备了  雨果跨境",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "nb0199a61cb",
-   "category": "客户",
-   "company": "",
-   "title": "从「借船出海」到「造船出海」，DTC品牌如何拿回全球增长的主权？｜超级会氪厅 - Sohu",
-   "source": "Sohu",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4zbUNoWGg5NFhzajdhTGlfRl9WbzFCRDlrTF9CSi05SWN1bXRnMlhMdDB3ZTNIWE8ybU9JZnpzalJwTXc4cjZGRWh0Y2dwS3F6d0E?oc=5",
-   "date": "2026-11-19",
-   "summary": "从「借船出海」到「造船出海」，DTC品牌如何拿回全球增长的主权？｜超级会氪厅  Sohu",
-   "body": "从「借船出海」到「造船出海」，DTC品牌如何拿回全球增长的主权？｜超级会氪厅  Sohu",
-   "tags": [
-    "客户",
-    "出海"
-   ]
-  },
-  {
-   "id": "ne2c3d842de",
-   "category": "竞品",
-   "company": "",
-   "title": "奥创光年完成千万美元A轮融资，用AI提升全域营销效率 - Sohu",
-   "source": "Sohu",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0wS2pLNkpsbDJJRF9pOXJWVlo3RDhxLTZXbkF3cjBJM0s4RC03WVBMNmZzZE1NY0xILTJLOS1JcWo1dG1zWkxZV2k3dE1YMHhqUzgwbA?oc=5",
-   "date": "2023-08-10",
-   "summary": "奥创光年完成千万美元A轮融资，用AI提升全域营销效率  Sohu",
-   "body": "奥创光年完成千万美元A轮融资，用AI提升全域营销效率  Sohu",
-   "tags": [
-    "竞品",
-    "融资"
    ]
   }
  ]
