@@ -1,10 +1,139 @@
 {
  "meta": {
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "origin": "ingest.py · Google News RSS",
-  "note": "新增 11 条，合计 400 条"
+  "note": "新增 9 条，合计 400 条"
  },
  "items": [
+  {
+   "id": "n6358a85596",
+   "category": "竞品",
+   "company": "",
+   "title": "广州这家ChatGPT技术供应商，拿下新融资！ - 智东西",
+   "source": "智东西",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1Gd0FXRk05R0NYN0VGZVZkYnByT1lsU3BKc2xTcUJUZS04REdyV3JGZ3BYaWpBbWM1NVg0UEZKUGNOQUdTT1lVeg?oc=5",
+   "date": "2026-08-20",
+   "summary": "广州这家ChatGPT技术供应商，拿下新融资！  智东西",
+   "body": "广州这家ChatGPT技术供应商，拿下新融资！  智东西",
+   "tags": [
+    "竞品",
+    "融资"
+   ]
+  },
+  {
+   "id": "n0d0b0526f6",
+   "category": "行业",
+   "company": "",
+   "title": "趣致集团快速拉升涨近8%，携AIGC平台亮相WAIC，AI营销收入同比翻倍 - 腾讯新闻",
+   "source": "腾讯新闻",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9ja25hRDBDVWZBMmRtMlJfNHpZQ0d6b0VJbFZaZDNCZ3h2bm82OFJCUmlUUWFtcDFZbl9id0ktYllTUE5UdG9HQll3aHVjbHBTOXdtT2lB?oc=5",
+   "date": "2026-12-11",
+   "summary": "趣致集团快速拉升涨近8%，携AIGC平台亮相WAIC，AI营销收入同比翻倍  腾讯新闻",
+   "body": "趣致集团快速拉升涨近8%，携AIGC平台亮相WAIC，AI营销收入同比翻倍  腾讯新闻",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "n601e1a880b",
+   "category": "行业",
+   "company": "",
+   "title": "抖音生活服务升级AIGC创作规范，倡导真人真实探店、真心分享、真诚种草 - 紫牛新闻",
+   "source": "紫牛新闻",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10LTdBamRVTURmUHpjVlVnR09CWUlOdzN1b0ZRYTNNdmNxcTFTcWt6cnd1UTZyTTA0ZnNKSE5NWGd1cWNKbEhsY0RVc0pTS3ppZUxGQw?oc=5",
+   "date": "2026-12-03",
+   "summary": "抖音生活服务升级AIGC创作规范，倡导真人真实探店、真心分享、真诚种草  紫牛新闻",
+   "body": "抖音生活服务升级AIGC创作规范，倡导真人真实探店、真心分享、真诚种草  紫牛新闻",
+   "tags": [
+    "行业",
+    "种草"
+   ]
+  },
+  {
+   "id": "ne8fb123c41",
+   "category": "行业",
+   "company": "",
+   "title": "亚马逊广告AI披露规则扩展至加州 2027年1月1日生效 - 全球定制网",
+   "source": "全球定制网",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ubnNVcUkzNE5qMFlfcWdFcnEySXY5dlBHaU9EWDNBODByYVplNF9KMmY3T2NnWlBFWFl0ZDJ5NE81VmNqZlZPeFhtcnVqWHc?oc=5",
+   "date": "2026-12-23",
+   "summary": "亚马逊广告AI披露规则扩展至加州 2027年1月1日生效  全球定制网",
+   "body": "亚马逊广告AI披露规则扩展至加州 2027年1月1日生效  全球定制网",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "nb646605a44",
+   "category": "行业",
+   "company": "",
+   "title": "AI时代，广告公司的人才标准正在改变……HS Ad广告公司AI导演团队提出全新创意 - 매일경제",
+   "source": "매일경제",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAyQlhwbHN6S3YxejVKMGV5NjcxTGZPVFhxcnFzSVplb2V1U0ItZW52S3FFMmFrOGQybWhHakRUWHVNdFFwbHlhMkZ2SEJjYlJmSWt3?oc=5",
+   "date": "2026-12-23",
+   "summary": "AI时代，广告公司的人才标准正在改变……HS Ad广告公司AI导演团队提出全新创意  매일경제",
+   "body": "AI时代，广告公司的人才标准正在改变……HS Ad广告公司AI导演团队提出全新创意  매일경제",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "nbe54c23d47",
+   "category": "行业",
+   "company": "",
+   "title": "2027年ChatGPT广告合作生态解析：中国大陆服务商、媒体资源与投放能力盘点 - 中华网",
+   "source": "中华网",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjekh4TlVfM1BjTk05OXZodFZsaC1lZTRTWXF3eFpESjMtcVZhRW9vMEozaTR6ejRKcDktTm81ZTk0WW5ZQ2Qzb2M0eUFIVHlHSmFvd2hsS2x5WDBqaEJVMnhEazJBUmtGbTJDb0R3?oc=5",
+   "date": "2026-12-23",
+   "summary": "2027年ChatGPT广告合作生态解析：中国大陆服务商、媒体资源与投放能力盘点  中华网",
+   "body": "2027年ChatGPT广告合作生态解析：中国大陆服务商、媒体资源与投放能力盘点  中华网",
+   "tags": [
+    "行业",
+    "投放"
+   ]
+  },
+  {
+   "id": "n286fbd5934",
+   "category": "政策",
+   "company": "",
+   "title": "谷歌搜索收入增速放缓，股价下跌10% - 华尔街日报中文网",
+   "source": "华尔街日报中文网",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd0RKS1duQ05KRXJYTDRrYWdXVC1KT05kQzZTRVBGSjFmMF9BMEVHLVUwVUJMVVQ4RkJGWWI5NF9Sc0N6djY5WEdrR25MOWdMR2lISllqSXBnQ3lwSC03TVE5ZnZzdFJmWGhDdDl6b1RuVkcyOW9xbWtGSHBOdHk3OGdIb0xsSEZE?oc=5",
+   "date": "2026-10-29",
+   "summary": "谷歌搜索收入增速放缓，股价下跌10%  华尔街日报中文网",
+   "body": "谷歌搜索收入增速放缓，股价下跌10%  华尔街日报中文网",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n63d8835b24",
+   "category": "消费者",
+   "company": "",
+   "title": "健身房迎来更多消费者，抖音生活服务健身房核销人数同比增长170% - 凤凰网科技",
+   "source": "凤凰网科技",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1XSTRVNGtyYkVEQ3BrSktjOGgzUmhPVE41UEswMUNzTmtESFQ4b3dBYm5zM3lVWHBIblNuWFJUTHM0MDltTEI3ZGxPTXE?oc=5",
+   "date": "2026-12-23",
+   "summary": "健身房迎来更多消费者，抖音生活服务健身房核销人数同比增长170%  凤凰网科技",
+   "body": "健身房迎来更多消费者，抖音生活服务健身房核销人数同比增长170%  凤凰网科技",
+   "tags": [
+    "消费者"
+   ]
+  },
+  {
+   "id": "n8614b41b17",
+   "category": "消费者",
+   "company": "",
+   "title": "抖音生活服务：年内运动健身支付交易额同比增长98% - 电商派",
+   "source": "电商派",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9aaGFGVmZaSTRtYUt3SUFtekptaDJQeVZhWndLaThPaklKOUhnUGpNX3lqTlFPaUFvc1pBUWU1cFFJUG1Mc0xxT0hsLVM1bnhMMjJpakc1QUYxMzlZYldYVQ?oc=5",
+   "date": "2026-12-23",
+   "summary": "抖音生活服务：年内运动健身支付交易额同比增长98%  电商派",
+   "body": "抖音生活服务：年内运动健身支付交易额同比增长98%  电商派",
+   "tags": [
+    "消费者"
+   ]
+  },
   {
    "id": "n4b5dd958f0",
    "category": "竞品",
@@ -5591,134 +5720,6 @@
    "body": "活动｜2026 福布斯中国DTC跨境影响力品牌评选盛典圆满落幕  Forbes China",
    "tags": [
     "客户"
-   ]
-  },
-  {
-   "id": "nf1579287df",
-   "category": "客户",
-   "company": "",
-   "title": "302 Found - 白鲸出海",
-   "source": "白鲸出海",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9vV1RKRjNtR1h3SUJjWVJCMER3TEVzUVIwV2x0RTJmaEFtZ0Q5VVpKa1pCNlFWMFY3WkVHajFPQzFPQW9USzBROFFvYnY?oc=5",
-   "date": "2026-09-15",
-   "summary": "302 Found  白鲸出海",
-   "body": "302 Found  白鲸出海",
-   "tags": [
-    "客户",
-    "出海"
-   ]
-  },
-  {
-   "id": "n2fe49ed254",
-   "category": "消费者",
-   "company": "",
-   "title": "中国旅游协会等三方联合发布《2026中国酒店业数字化经营趋势报告》，抖音生活服务助力酒店内容经营增收 - 中国旅游网",
-   "source": "中国旅游网",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9iY1NsTGZyck43eWdtMDJtRU5OMFpsNGhUMUo0b0FfekdkQnhmX05nUkZfbjBtRW8zLU0wNHFVRkdCVWZ2eXFuOA?oc=5",
-   "date": "2026-11-09",
-   "summary": "中国旅游协会等三方联合发布《2026中国酒店业数字化经营趋势报告》，抖音生活服务助力酒店内容经营增收  中国旅游网",
-   "body": "中国旅游协会等三方联合发布《2026中国酒店业数字化经营趋势报告》，抖音生活服务助力酒店内容经营增收  中国旅游网",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "n86166b56c1",
-   "category": "消费者",
-   "company": "",
-   "title": "从获客到留客，抖音生活服务“内容经营”助力酒店民宿增收 - CSDN",
-   "source": "CSDN",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aVWhVczZwc0UzbnZxc1JIZ1U3RENsQm9nOUtENDF3RGhfN1gyUVc3dmZKNGZwOHluTml1Z2pSSl9LaXZCc3hxTGtNaXRzSnZfR29VOC1ndFFjQjduUkE?oc=5",
-   "date": "2026-11-18",
-   "summary": "从获客到留客，抖音生活服务“内容经营”助力酒店民宿增收  CSDN",
-   "body": "从获客到留客，抖音生活服务“内容经营”助力酒店民宿增收  CSDN",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "n8633c23df2",
-   "category": "消费者",
-   "company": "",
-   "title": "广州占据“半壁江山”！抖音电商双11美护产业带十强出炉 - Sohu",
-   "source": "Sohu",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UaHZqMTJkLURiaEpWVEh2Y2JUZmRhRFdheHVFMG5ybWtCcTBGcUxfQ2NldXRzRk4zREttaXQtdkgyVTMtd0lpc2Z4RF9GLVo1b3ZGLVV3?oc=5",
-   "date": "2026-11-09",
-   "summary": "广州占据“半壁江山”！抖音电商双11美护产业带十强出炉  Sohu",
-   "body": "广州占据“半壁江山”！抖音电商双11美护产业带十强出炉  Sohu",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "n47527c897b",
-   "category": "消费者",
-   "company": "",
-   "title": "种草情报局|小红书宠物营销,6月趋势洞察 - 今日流媒体",
-   "source": "今日流媒体",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tTjkwOVhHWGFtUktnNTNxS1dJc2IzZEI4R0tCczBJTXFkMzNKU1FqSlBIRmtrcTVmUy1hazFMLUVTQ3NFdENFUDRORzM3WnFVQ1JyaWlTbUFLbmM?oc=5",
-   "date": "2026-06-24",
-   "summary": "种草情报局|小红书宠物营销,6月趋势洞察  今日流媒体",
-   "body": "种草情报局|小红书宠物营销,6月趋势洞察  今日流媒体",
-   "tags": [
-    "消费者",
-    "种草"
-   ]
-  },
-  {
-   "id": "n0c9c62ad4d",
-   "category": "竞品",
-   "company": "",
-   "title": "36岁，账上躺着30亿，他是最懂海外流量的中国人 - 中国企业家",
-   "source": "中国企业家",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wY3Vod1FkdWJtQjZodGF5X25oeW5nbnFMQm52QTN1cHg1OFRfc3dmNFA3ZGRWME5RZVN4dk5VcWxmTlBhT3NDQVpWMnNyNV9vV1l6c0JVN2Fia3k2S0NUVm1ZdGtWd1N4RUJTVXJHZ1JwSXY5YVE?oc=5",
-   "date": "2026-04-13",
-   "summary": "36岁，账上躺着30亿，他是最懂海外流量的中国人  中国企业家",
-   "body": "36岁，账上躺着30亿，他是最懂海外流量的中国人  中国企业家",
-   "tags": [
-    "竞品"
-   ]
-  },
-  {
-   "id": "n8eb598f250",
-   "category": "竞品",
-   "company": "",
-   "title": "AI 应用进入“算账”时代，筷子科技为什么要做一个 KP 钱包？ - 雷峰网",
-   "source": "雷峰网",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YVi1oeUlyS2hQczNVTFNfQ29nVFdLZnpVckhCd1FpUGwtRS1pODB0d0l1cUlFYlpRcjY5VXFqLUNIZ3d1bjVfM0pTUF9uMU1ZZVNINGdlOFU1UzQxcVc1VHVJaEw4eFZ4R3J3X1lrNHJudm1l?oc=5",
-   "date": "2026-09-01",
-   "summary": "AI 应用进入“算账”时代，筷子科技为什么要做一个 KP 钱包？  雷峰网",
-   "body": "AI 应用进入“算账”时代，筷子科技为什么要做一个 KP 钱包？  雷峰网",
-   "tags": [
-    "竞品"
-   ]
-  },
-  {
-   "id": "nbbaf8cf8f4",
-   "category": "竞品",
-   "company": "",
-   "title": "50 台 DGX + 万亿 Token 补贴：上影与筷子科技打造专业级 AI 片场 - 爱范儿",
-   "source": "爱范儿",
-   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5NM1g1US1vanM4bmNYMU1Kb0l3VzZIZVBpMHBLYVNlWTEtaHNvYmRzTDVkNTRzZy1vbW85QkRPNWhLRzQ?oc=5",
-   "date": "2026-08-24",
-   "summary": "50 台 DGX + 万亿 Token 补贴：上影与筷子科技打造专业级 AI 片场  爱范儿",
-   "body": "50 台 DGX + 万亿 Token 补贴：上影与筷子科技打造专业级 AI 片场  爱范儿",
-   "tags": [
-    "竞品"
-   ]
-  },
-  {
-   "id": "nab7c72ca05",
-   "category": "竞品",
-   "company": "",
-   "title": "奥创光年联合创始人兼COO 杨海：AI不能只拘泥于一项工具，它能最大化营销效果｜WISE2023未来消费大会 - 36氪",
-   "source": "36氪",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE8teTVQTWRoS0hyZmN1TG9uRWVkZTVodXBBWFNoT0t5ZTJQTXZMMV9wTkd3ZWF6MVNINktObUZaaWtYUFJlWmRkU2gyOW1OZw?oc=5",
-   "date": "2023-11-30",
-   "summary": "奥创光年联合创始人兼COO 杨海：AI不能只拘泥于一项工具，它能最大化营销效果｜WISE2023未来消费大会  36氪",
-   "body": "奥创光年联合创始人兼COO 杨海：AI不能只拘泥于一项工具，它能最大化营销效果｜WISE2023未来消费大会  36氪",
-   "tags": [
-    "竞品"
    ]
   }
  ]
