@@ -1,10 +1,152 @@
 {
  "meta": {
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "origin": "ingest.py · Google News RSS",
-  "note": "新增 9 条，合计 400 条"
+  "note": "新增 10 条，合计 400 条"
  },
  "items": [
+  {
+   "id": "n8eb598f250",
+   "category": "竞品",
+   "company": "",
+   "title": "AI 应用进入“算账”时代，筷子科技为什么要做一个 KP 钱包？ - 雷峰网",
+   "source": "雷峰网",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YVi1oeUlyS2hQczNVTFNfQ29nVFdLZnpVckhCd1FpUGwtRS1pODB0d0l1cUlFYlpRcjY5VXFqLUNIZ3d1bjVfM0pTUF9uMU1ZZVNINGdlOFU1UzQxcVc1VHVJaEw4eFZ4R3J3X1lrNHJudm1l?oc=5",
+   "date": "2026-09-01",
+   "summary": "AI 应用进入“算账”时代，筷子科技为什么要做一个 KP 钱包？  雷峰网",
+   "body": "AI 应用进入“算账”时代，筷子科技为什么要做一个 KP 钱包？  雷峰网",
+   "tags": [
+    "竞品"
+   ]
+  },
+  {
+   "id": "nd19b9cd16f",
+   "category": "竞品",
+   "company": "",
+   "title": "42起，美妆资本市场爆了 - 36Kr",
+   "source": "36Kr",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1vTVpQUERFUW9aZWN4YlRBYTdfOFJjXzk5VklyMy1WUF9UdV9xWGhCYXpDbGJPbl9DNlcyU2NiS1BJQW41clNnUHI3eEx1UQ?oc=5",
+   "date": "2024-05-20",
+   "summary": "42起，美妆资本市场爆了  36Kr",
+   "body": "42起，美妆资本市场爆了  36Kr",
+   "tags": [
+    "竞品"
+   ]
+  },
+  {
+   "id": "n57e23f5c4c",
+   "category": "行业",
+   "company": "",
+   "title": "从技术“可用”到规模化“用好”，华为云共探AIGC营销新范式 - 凤凰网",
+   "source": "凤凰网",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBYTjJPWFFuaGFfT1NkbmNZM2RKNjROek5ZcTBiWGpYSjgzbGl4ZlRBV1luN2dHSjdJSDFQbWR3MlZlQ3ZpWlRLcA?oc=5",
+   "date": "2026-12-22",
+   "summary": "从技术“可用”到规模化“用好”，华为云共探AIGC营销新范式  凤凰网",
+   "body": "从技术“可用”到规模化“用好”，华为云共探AIGC营销新范式  凤凰网",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "na6959ddd81",
+   "category": "行业",
+   "company": "",
+   "title": "在 GitHub Projects 上落地 AI-DLC：AI 生成、人工把关的研发协作实践 - Amazon Web Services",
+   "source": "Amazon Web Services",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQN2daSmR1cDZkbGVfb3kxdHU5N3JDcEN2YmlNb0NQaGNJQ09VenlXN2ZyNnVRekZfS1pTMGZDRklZb2FqYllNcU5xdm44WEQxOTJsSEJUUnVrVEtIbGVVdjJqSUNudVk1S1owR1dhUy1UYUJlOVZwcVVlNTBsN21hYTFR?oc=5",
+   "date": "2026-12-22",
+   "summary": "在 GitHub Projects 上落地 AI-DLC：AI 生成、人工把关的研发协作实践  Amazon Web Services",
+   "body": "在 GitHub Projects 上落地 AI-DLC：AI 生成、人工把关的研发协作实践  Amazon Web Services",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "nc157ced803",
+   "category": "行业",
+   "company": "",
+   "title": "AppLovin收购Criteo：AI广告的下一场战争，开始争夺广告主和交易入口 - 搜狐网",
+   "source": "搜狐网",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR0NZaEFTX3hCYUkyTFF6RzJoQjBhMjdmNjk0M21TN2NhdHdYWTdYWTZGTURjUGtvNjBteDhyU2l0TTFtQW1ZLVJ5Ui1OX1N1RnBUZjRBeVpaRlN5U1IzV0lWNWRpdW9JcVZ5Tmx5Yk5WVVZOVzRSS1VEbHVraHp0MFZpUjFyeExGcUNSZQ?oc=5",
+   "date": "2026-12-24",
+   "summary": "AppLovin收购Criteo：AI广告的下一场战争，开始争夺广告主和交易入口  搜狐网",
+   "body": "AppLovin收购Criteo：AI广告的下一场战争，开始争夺广告主和交易入口  搜狐网",
+   "tags": [
+    "行业",
+    "收购"
+   ]
+  },
+  {
+   "id": "n31085d6d0a",
+   "category": "政策",
+   "company": "",
+   "title": "AI公司广告为何集体转向“暖色调”：用温和设计缓解技术焦虑 - 디지털투데이",
+   "source": "디지털투데이",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQLXhPSktlRzhiU2s4S3NhU3dKWlowVzVKeDQwZGItUUdOZlRRMERkV3R0QjQ4S2RERFdnZzdMR2RCYnlqVVNwTWVlZ1FNM3RHVGZDdl83WmtSbUt5bWZNeFJHVU0wTHQ0VlFzbms0bmpTWGd6VnJvdTUteEJKbV9aU3picU9sSjhxSmZtOE9LSTRIMElkYlpQSXJuYWJtOGFfSVFTblpMRjJOQlk?oc=5",
+   "date": "2026-12-24",
+   "summary": "AI公司广告为何集体转向“暖色调”：用温和设计缓解技术焦虑  디지털투데이",
+   "body": "AI公司广告为何集体转向“暖色调”：用温和设计缓解技术焦虑  디지털투데이",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n8bd9c2447a",
+   "category": "客户",
+   "company": "",
+   "title": "从流量竞争到智能竞争：SHOPLINE发布2027全新战略及Horizon 27产品布局|TikTok|深圳市|Agent|广东省|商家 - 新浪财经_金融信息服务商",
+   "source": "新浪财经_金融信息服务商",
+   "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOSkJmdF9XUklnM3J5V25nYl9vSWFDYnFGbWZPZTlnMktGZWNHdlp6WTJwUm5RZkJ5cENvYzNoQVRhRmNqdDZnSlhJVGNzUmZWMzA5dXYyYTQ2a3oyanZWMkNNQ2JIbTE5c2h1VEVrRzhDMTlWdzlwa3cxdHZXS2ZoeW1HVTVLenlNV1BsYi1XYjR4bkRoQmFIdVlGUVpiLTdMNjRKOVF0Rjh4dlRqQ3RHck1zTktOc3NDSm9XVjUzSkwzWW9TaHZ2bVVwTFowNmw1Q0cyMnExMkNISDctR1NGakxkSno3eTdFSzhhTmtIWVNyVkktWV9fY25yX0RXc2RaRWZNX0pIRDZoVHk1OF9ZZDQ4OE5TbVd5ZjF2a3hxWmlBdkxZVlMtaGRRUDJTOUdMTmg0VkJaOHZGdw?oc=5",
+   "date": "2026-12-12",
+   "summary": "从流量竞争到智能竞争：SHOPLINE发布2027全新战略及Horizon 27产品布局|TikTok|深圳市|Agent|广东省|商家  新浪财经_金融信息服务商",
+   "body": "从流量竞争到智能竞争：SHOPLINE发布2027全新战略及Horizon 27产品布局|TikTok|深圳市|Agent|广东省|商家  新浪财经_金融信息服务商",
+   "tags": [
+    "客户",
+    "Agent"
+   ]
+  },
+  {
+   "id": "n829ff19cf3",
+   "category": "消费者",
+   "company": "",
+   "title": "小红书预计明年1月上线众筹功能 - 亿欧",
+   "source": "亿欧",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LbGhLVC1zRF9JVWVkMUh2U1BLSjVtZGZwQmhYN2RGbnhZQy1IcUlpcGJGZDJDYjV4b05jTjBtQzZHeTUyLUJfWklOWldHZjNnendCNlFXc3RzZw?oc=5",
+   "date": "2026-12-22",
+   "summary": "小红书预计明年1月上线众筹功能  亿欧",
+   "body": "小红书预计明年1月上线众筹功能  亿欧",
+   "tags": [
+    "消费者"
+   ]
+  },
+  {
+   "id": "ncdb889fd2b",
+   "category": "消费者",
+   "company": "",
+   "title": "抖音电商：年终狂欢季期间方便菜订单量同比增长53% - 电商派",
+   "source": "电商派",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zYVA0Q1NxMS1qdXhkVEljRXJVcTNYdjRFemlDbllHaW1jMnZNOG9tNkxFczBJS21YZnlPdWJ1OTJQX3pTbERMeEZYN2xIdlJ5X3dnTVhvbHplTUpVZFQ0WQ?oc=5",
+   "date": "2026-12-25",
+   "summary": "抖音电商：年终狂欢季期间方便菜订单量同比增长53%  电商派",
+   "body": "抖音电商：年终狂欢季期间方便菜订单量同比增长53%  电商派",
+   "tags": [
+    "消费者"
+   ]
+  },
+  {
+   "id": "n522c912f38",
+   "category": "消费者",
+   "company": "",
+   "title": "中国旅游协会等三方联合发布《2026中国酒店业数字化经营趋势报告》，抖音生活服务助力酒店内容经营增收 - 中国旅游网",
+   "source": "中国旅游网",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBoak9MTy03eTFPQ3c4OGZVUWxrVDVMSGt2c05MdEwxMl9qMk1yM1J2Vk82MlhINkl1VXBCTXVaaExQRnRwN1YwNEx3?oc=5",
+   "date": "2026-11-09",
+   "summary": "中国旅游协会等三方联合发布《2026中国酒店业数字化经营趋势报告》，抖音生活服务助力酒店内容经营增收  中国旅游网",
+   "body": "中国旅游协会等三方联合发布《2026中国酒店业数字化经营趋势报告》，抖音生活服务助力酒店内容经营增收  中国旅游网",
+   "tags": [
+    "消费者"
+   ]
+  },
   {
    "id": "n6358a85596",
    "category": "竞品",
@@ -5578,148 +5720,6 @@
    "tags": [
     "政策",
     "AI搜索"
-   ]
-  },
-  {
-   "id": "n7de77b6ea3",
-   "category": "政策",
-   "company": "",
-   "title": "前谷歌高管创业做AI教育 - 多知网",
-   "source": "多知网",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE14bnBVUnpFSjV3OUhBNzBDbGJrSXh6dGlHLWV2b29xUXItSng3SUpDbTRxZmluMHZWNkstUUxGSC10WDQtZjZDaURjWkFGTV94aC1UQUIwa2hreDVXODhBdmllWl96Wl9NYmc?oc=5",
-   "date": "2026-11-23",
-   "summary": "前谷歌高管创业做AI教育  多知网",
-   "body": "前谷歌高管创业做AI教育  多知网",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "nbb9934ff2f",
-   "category": "政策",
-   "company": "",
-   "title": "Google 将 AI 模式广告扩展至 10 个国家，并在美国推出多轮广告 - Unite.AI",
-   "source": "Unite.AI",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWHpLbWFIN0h6b19PRkx4N3VUZy04ckpsV0xpMURUejJGRWtWakdEVHlIbEV1empfSDdGZy1Cd2dJUGY1WGdra2YtMzZoWnJwckJQSW5remJTX3hTY2p5Nk1XYUZRVEZyVWNTZ1BxOTZhaHNQN3ZwS1J1RGJUUkhZU2NfMkRrend6SzRzMFlaSGJxSTIxUm9Hdw?oc=5",
-   "date": "2026-10-28",
-   "summary": "Google 将 AI 模式广告扩展至 10 个国家，并在美国推出多轮广告  Unite.AI",
-   "body": "Google 将 AI 模式广告扩展至 10 个国家，并在美国推出多轮广告  Unite.AI",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "nf30d4883b4",
-   "category": "政策",
-   "company": "",
-   "title": "美国Google推出AI生成广告标注功能 - 维度网",
-   "source": "维度网",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5iVjNtMWl1aDJmczI3Q3NqdTY0djFweUtTMUk0bTZrcV82UGg1RFhRa1JYR2tObXBUYW1VQjdnREdDUG5zZV9NN3dGZzFWRFdFUndwRmtYRlM?oc=5",
-   "date": "2026-07-10",
-   "summary": "美国Google推出AI生成广告标注功能  维度网",
-   "body": "美国Google推出AI生成广告标注功能  维度网",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "n009e0f531a",
-   "category": "客户",
-   "company": "",
-   "title": "珀莱雅第三季度归母净利降61.18%，业绩说明会回应盈利承压原因及彩妆布局 - 金融界",
-   "source": "金融界",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1MNlc2MnRzeGRIWW5yajJLaVl3SUZOUUVnMFpCYXVldDNXVVNRNGdidEoyWmExb1lXWTdCcE1WM1dscG52VGU2eFRVbmk3aVA4UHpoWHR3YnljWVZVU09uRzVyVjNsOXpiYUhwZEpaQ3k1RGha?oc=5",
-   "date": "2026-11-18",
-   "summary": "珀莱雅第三季度归母净利降61.18%，业绩说明会回应盈利承压原因及彩妆布局  金融界",
-   "body": "珀莱雅第三季度归母净利降61.18%，业绩说明会回应盈利承压原因及彩妆布局  金融界",
-   "tags": [
-    "客户"
-   ]
-  },
-  {
-   "id": "n0c6e04b96f",
-   "category": "客户",
-   "company": "",
-   "title": "珀莱雅：董事方玉友减持计划完成，减持股份约665万股 - 每日经济新闻",
-   "source": "每日经济新闻",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9SR29JbjhQRjhHeld0cDhIay1iY2NlTDRJcGhDNDI5TlhyR0dDYkhpOXF4YTViSFMzeGtVYjUyajEzc3JaSzdQZFZFd1o1ZGVvVFhTLUhaRjZsY0NOTVFyZ1hDRWVaUQ?oc=5",
-   "date": "2026-06-07",
-   "summary": "珀莱雅：董事方玉友减持计划完成，减持股份约665万股  每日经济新闻",
-   "body": "珀莱雅：董事方玉友减持计划完成，减持股份约665万股  每日经济新闻",
-   "tags": [
-    "客户"
-   ]
-  },
-  {
-   "id": "nc6d58db24c",
-   "category": "客户",
-   "company": "",
-   "title": "定制妆容、改造场景、打造配方……头部美妆集团如何玩转AI - 新浪财经_金融信息服务商",
-   "source": "新浪财经_金融信息服务商",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQal9jS000M1lUb1A1ZnBBcDY0eGg2TFBpaDBibW1uNFAtNVQ5NjJWbkxhUVZuVEkxUFdGb1JxQ1JtZTBpRjBiZm9NT0ZJMUhiWll1Y1MtRUNuLThsYzBtcDFENXNobmo5LURYX3J1YzMwTnU5NWRBQk1YWUtUT014SDNIQWJQQWs?oc=5",
-   "date": "2026-07-24",
-   "summary": "定制妆容、改造场景、打造配方……头部美妆集团如何玩转AI  新浪财经_金融信息服务商",
-   "body": "定制妆容、改造场景、打造配方……头部美妆集团如何玩转AI  新浪财经_金融信息服务商",
-   "tags": [
-    "客户"
-   ]
-  },
-  {
-   "id": "nf85747bc45",
-   "category": "客户",
-   "company": "",
-   "title": "国泰海通证券：双十一大促美妆行业平稳增长，美妆高端好于大众 - 金融界",
-   "source": "金融界",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1TNDZvWWhyMFYyUWZIbnA3YzhsbkJpWERqMlBzNkJrYnZ6S2dTN3JDVVg1cDRZYWdmc3pXNUZHUzRGNnc5UVFSdEZoVXRqR2R2RlZjQl96QWJ1SGpLSlJLZjU1ZVZ2QU9zRGVETF9iTE84UFBB?oc=5",
-   "date": "2026-11-20",
-   "summary": "国泰海通证券：双十一大促美妆行业平稳增长，美妆高端好于大众  金融界",
-   "body": "国泰海通证券：双十一大促美妆行业平稳增长，美妆高端好于大众  金融界",
-   "tags": [
-    "客户"
-   ]
-  },
-  {
-   "id": "nd70cac8ee5",
-   "category": "客户",
-   "company": "",
-   "title": "美妆AI营销亟待拧紧合规阀 - 新浪财经_金融信息服务商",
-   "source": "新浪财经_金融信息服务商",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1DUVFDM3IxYzdINi1JUkJuZTJNSFBHQU55X21uVmF3emU0a3BTbXRkZzQybFl2cmRNYjN6Q2lwVFUwanFfUmdpWE5VTXN4OUpSVXVDQXo4VjF5TjFObzF4Z3NvQW9uVl8ydHJwanktMA?oc=5",
-   "date": "2026-11-06",
-   "summary": "美妆AI营销亟待拧紧合规阀  新浪财经_金融信息服务商",
-   "body": "美妆AI营销亟待拧紧合规阀  新浪财经_金融信息服务商",
-   "tags": [
-    "客户",
-    "合规"
-   ]
-  },
-  {
-   "id": "ndc62a3af90",
-   "category": "客户",
-   "company": "",
-   "title": "GTC2026 全球流量大会（上海）火热招商中：11月，把出海生意聊透 - 霞光社",
-   "source": "霞光社",
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE42WldCeVFPTVZmZWgwY0lXMlRaVmhGMGpTYXFjRHFIS1ZUWUxLWXc4RERsZmZyNThfQzBtVTY1cjVIYnY0?oc=5",
-   "date": "2026-10-14",
-   "summary": "GTC2026 全球流量大会（上海）火热招商中：11月，把出海生意聊透  霞光社",
-   "body": "GTC2026 全球流量大会（上海）火热招商中：11月，把出海生意聊透  霞光社",
-   "tags": [
-    "客户",
-    "出海"
-   ]
-  },
-  {
-   "id": "n17acc578ac",
-   "category": "客户",
-   "company": "",
-   "title": "活动｜2026 福布斯中国DTC跨境影响力品牌评选盛典圆满落幕 - Forbes China",
-   "source": "Forbes China",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fTGtoS1VDYV91bnNDeHh4eGpFSDNBdHAzVkYtVlFyMy1laUlESGJVc210SnVJdHJkZThoZ3lWempsQjVaSjZsNEpCODNIMS1HRy0xU3pYS0VwbUtp?oc=5",
-   "date": "2026-05-27",
-   "summary": "活动｜2026 福布斯中国DTC跨境影响力品牌评选盛典圆满落幕  Forbes China",
-   "body": "活动｜2026 福布斯中国DTC跨境影响力品牌评选盛典圆满落幕  Forbes China",
-   "tags": [
-    "客户"
    ]
   }
  ]
