@@ -1,11 +1,97 @@
 /* 自动生成 by scripts/ingest.py —— 请勿手改 */
 window.KB_DATA = {
  "meta": {
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "origin": "ingest.py · Google News RSS",
-  "note": "新增 10 条，合计 400 条"
+  "note": "新增 6 条，合计 400 条"
  },
  "items": [
+  {
+   "id": "n5fc75d02d7",
+   "category": "政策",
+   "company": "",
+   "title": "扎克伯格不想只卖广告了：Meta准备把AI Agent卖给全世界的企业 - 雪球",
+   "source": "雪球",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBiNDhiOFJjeUtNR1VwZ01JM2lJRVdhWXd2blpjQmNFSjBMR0dxRWxlbVNCSnVLX19ZX0tDc2lNZ3FzdmQxT3NSamFxRUhubm9PT0JWdWRB?oc=5",
+   "date": "2026-12-24",
+   "summary": "扎克伯格不想只卖广告了：Meta准备把AI Agent卖给全世界的企业  雪球",
+   "body": "扎克伯格不想只卖广告了：Meta准备把AI Agent卖给全世界的企业  雪球",
+   "tags": [
+    "政策",
+    "Agent"
+   ]
+  },
+  {
+   "id": "ncbedec0a41",
+   "category": "客户",
+   "company": "",
+   "title": "珀莱雅股份获2026拉姆·查兰管理实践奖双奖 探索国货美妆管理新标杆 - 人民政协网",
+   "source": "人民政协网",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yRHhZRlRiYktIVmk2VjhodExDR002Y3JhZ3NKT0M1S0ZXcDZsU1RaWExCdk9tTTQ0QjhBbUZValh2SnR6R09lQkxYSzhKRllLN1h2dGV0UTd5NURoT0tF?oc=5",
+   "date": "2026-10-16",
+   "summary": "珀莱雅股份获2026拉姆·查兰管理实践奖双奖 探索国货美妆管理新标杆  人民政协网",
+   "body": "珀莱雅股份获2026拉姆·查兰管理实践奖双奖 探索国货美妆管理新标杆  人民政协网",
+   "tags": [
+    "客户"
+   ]
+  },
+  {
+   "id": "nc6d58db24c",
+   "category": "客户",
+   "company": "",
+   "title": "定制妆容、改造场景、打造配方……头部美妆集团如何玩转AI - 新浪财经_金融信息服务商",
+   "source": "新浪财经_金融信息服务商",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQal9jS000M1lUb1A1ZnBBcDY0eGg2TFBpaDBibW1uNFAtNVQ5NjJWbkxhUVZuVEkxUFdGb1JxQ1JtZTBpRjBiZm9NT0ZJMUhiWll1Y1MtRUNuLThsYzBtcDFENXNobmo5LURYX3J1YzMwTnU5NWRBQk1YWUtUT014SDNIQWJQQWs?oc=5",
+   "date": "2026-07-24",
+   "summary": "定制妆容、改造场景、打造配方……头部美妆集团如何玩转AI  新浪财经_金融信息服务商",
+   "body": "定制妆容、改造场景、打造配方……头部美妆集团如何玩转AI  新浪财经_金融信息服务商",
+   "tags": [
+    "客户"
+   ]
+  },
+  {
+   "id": "n5fa852ca8f",
+   "category": "客户",
+   "company": "",
+   "title": "GTC2026 全球流量大会（上海）火热招商中：11月，把出海生意聊透 - 创业邦",
+   "source": "创业邦",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1saXEtZXE5T1pPMC1iTS1fZzU4SERWWTBDTy16aV9wWGIteUJja0JJeTJDbUd6M0M4ZFhjMURsbTVlTXYwV0xVY2l3dUFkS0RLeHM0?oc=5",
+   "date": "2026-12-05",
+   "summary": "GTC2026 全球流量大会（上海）火热招商中：11月，把出海生意聊透  创业邦",
+   "body": "GTC2026 全球流量大会（上海）火热招商中：11月，把出海生意聊透  创业邦",
+   "tags": [
+    "客户",
+    "出海"
+   ]
+  },
+  {
+   "id": "n5448ab2dcb",
+   "category": "客户",
+   "company": "",
+   "title": "活动｜2026 福布斯中国DTC跨境影响力品牌评选盛典圆满落幕 - Forbes China",
+   "source": "Forbes China",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IT0tLY3NOV1dETGd1UE5Ieldud29UOE9wVTlmdm1zaEstd3hRMUVXelk1N204TklQMnJsemNFcmhLbTJMdFJNTjlPbzJQUWc?oc=5",
+   "date": "2026-05-27",
+   "summary": "活动｜2026 福布斯中国DTC跨境影响力品牌评选盛典圆满落幕  Forbes China",
+   "body": "活动｜2026 福布斯中国DTC跨境影响力品牌评选盛典圆满落幕  Forbes China",
+   "tags": [
+    "客户"
+   ]
+  },
+  {
+   "id": "ndeef85e003",
+   "category": "消费者",
+   "company": "",
+   "title": "抖音电商方便菜订单量同比增长 53%，酸菜鱼成交额居首 - 红餐",
+   "source": "红餐",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5OMEpjNDBrNXZQV3NrbEJzb3VfT191N3ljYWp1QkJROG5tT2tWb1kycll3OFhidUVXTWROc3Zyd0xmcElYOG8tWnV0bk94ZHFjWTByN1d3LTNNdHFmSmREeUJNMTY1cldTcDdDSldINV9BX0tKRWQ0TUJ3?oc=5",
+   "date": "2026-12-25",
+   "summary": "抖音电商方便菜订单量同比增长 53%，酸菜鱼成交额居首  红餐",
+   "body": "抖音电商方便菜订单量同比增长 53%，酸菜鱼成交额居首  红餐",
+   "tags": [
+    "消费者"
+   ]
+  },
   {
    "id": "n8eb598f250",
    "category": "竞品",
@@ -5636,91 +5722,6 @@ window.KB_DATA = {
    "body": "全球首批 | 钛动科技成为 ChatGPT Ads 官方认证合作伙伴  美通社",
    "tags": [
     "竞品"
-   ]
-  },
-  {
-   "id": "n6b7781c348",
-   "category": "竞品",
-   "company": "",
-   "title": "凯辉创新基金启动「AI助力计划」 - Cathay Capital",
-   "source": "Cathay Capital",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNTVo0cXFrV05JZFRTS2pYMG5zY0ROMng4TDBKME45a0RndG44MzdoaGd0VlBfMDBfeTZ5b2h6elVZOVAtcVAxRTVaa1g0QnpIV2lVSDczZ1dRaDA4RGFjeUJweXdTTlc2b0hZUmk4bGNkMGR2eV85UklkemdDd0xRaXQwS0t5WEhuelp6NnBCWmJUbTh0RkhSZGhOMGdTbXZjN1FrTWlxMW5xWk5DV3lZUnJYRVJsZ0g3VmY0cUpjZDN5emE5cEp5NkFydFFqOFFNcjFmMUlLNFN5NVJvNGhuSGxjclYyYzNZT3pZSUlQTWhnR19a?oc=5",
-   "date": "2024-03-15",
-   "summary": "凯辉创新基金启动「AI助力计划」  Cathay Capital",
-   "body": "凯辉创新基金启动「AI助力计划」  Cathay Capital",
-   "tags": [
-    "竞品"
-   ]
-  },
-  {
-   "id": "n54999ff28e",
-   "category": "行业",
-   "company": "",
-   "title": "重磅发布｜NEXGROW汽车AIGC平台上线，一键生成专业汽车营销视频- 中国日报网 - China Daily",
-   "source": "China Daily",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPb1RGU0ZjT0lZaVUzbXhoUk45WF9fSE9xM2JIV2tnQ1hqeFBrTmdfcnQ5aWFOSFd4TDV2Ni1VSE4ydlgxcDl6cDRfTjQwQUsyUmFibV9kZ2ZpZHVnX3NxcFlJWUpGMnFQcVhYc3RaeVRGdmNoV0RuQU1uNmZzVGpZcU1rdw?oc=5",
-   "date": "2026-04-21",
-   "summary": "重磅发布｜NEXGROW汽车AIGC平台上线，一键生成专业汽车营销视频- 中国日报网  China Daily",
-   "body": "重磅发布｜NEXGROW汽车AIGC平台上线，一键生成专业汽车营销视频- 中国日报网  China Daily",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "n7003161e81",
-   "category": "行业",
-   "company": "",
-   "title": "2026中国媒介趋势白皮书：AI驱动下的品牌营销增长逻辑 - 53AI",
-   "source": "53AI",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5YblhYN2hicDB3eGtFbXBOcVJoNnJndUhCTEtHNUd5ZDhobTJWR0dkb3RpbDJlamVrbjVWUEtsS0U3RW8zN2kyUlpyV3ZnUC1YYVFYdWtRd05yTnR0YVh4cVNR?oc=5",
-   "date": "2026-10-28",
-   "summary": "2026中国媒介趋势白皮书：AI驱动下的品牌营销增长逻辑  53AI",
-   "body": "2026中国媒介趋势白皮书：AI驱动下的品牌营销增长逻辑  53AI",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "n7445131a1b",
-   "category": "行业",
-   "company": "",
-   "title": "可口可乐不再炫AI，亚马逊不急着卖货：2026年圣诞广告，为什么又开始讲“人”？_国内经济 - 证券之星",
-   "source": "证券之星",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1lYXVKYU1YYlAzUEdBQTZmRXVBUUhJb1FxSlRVUDQ4R0UxVzV2S1g2NjZRSHVJMnR0UVJZTm1YS0VaV0NURWU1WHo4b1I2WHFHd2pVanZOck5NeVlMU0tTcWdleWk?oc=5",
-   "date": "2026-11-23",
-   "summary": "可口可乐不再炫AI，亚马逊不急着卖货：2026年圣诞广告，为什么又开始讲“人”？_国内经济  证券之星",
-   "body": "可口可乐不再炫AI，亚马逊不急着卖货：2026年圣诞广告，为什么又开始讲“人”？_国内经济  证券之星",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "n0c6831b1aa",
-   "category": "政策",
-   "company": "",
-   "title": "新手村玩法介绍丨TikTok Shop美国跨境新商冷启指南① - 雨果跨境",
-   "source": "雨果跨境",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9pYmlZX3B0ZTVKb2lWRHJyR3c4MVVVMVhtTzVBVU5SSW1wVEduTmFCeHZqbzFqdjY4MnBMYnNtMklIa2FFVUNPVDAzdFQ?oc=5",
-   "date": "2026-06-30",
-   "summary": "新手村玩法介绍丨TikTok Shop美国跨境新商冷启指南①  雨果跨境",
-   "body": "新手村玩法介绍丨TikTok Shop美国跨境新商冷启指南①  雨果跨境",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "n2316c7a1e0",
-   "category": "政策",
-   "company": "",
-   "title": "谷歌AI搜索广告增长失速 广告主预算转投Meta - 亿邦动力",
-   "source": "亿邦动力",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBmb1lXOEo2X29JMmNqQllQX0VRekUyOE0tZXd0R01iN3lTWkZTbW9BU1UwbnBocklPTEFaQzFNTWNWcktxWG8zbVlxel9sdktqd2ZRdDVB?oc=5",
-   "date": "2026-11-12",
-   "summary": "谷歌AI搜索广告增长失速 广告主预算转投Meta  亿邦动力",
-   "body": "谷歌AI搜索广告增长失速 广告主预算转投Meta  亿邦动力",
-   "tags": [
-    "政策",
-    "AI搜索"
    ]
   }
  ]
