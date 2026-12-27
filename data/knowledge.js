@@ -1,11 +1,156 @@
 /* 自动生成 by scripts/ingest.py —— 请勿手改 */
 window.KB_DATA = {
  "meta": {
-  "generated": "2026-12-26",
+  "generated": "2026-12-27",
   "origin": "ingest.py · Google News RSS",
-  "note": "新增 6 条，合计 400 条"
+  "note": "新增 10 条，合计 400 条"
  },
  "items": [
+  {
+   "id": "n2c41a20f1f",
+   "category": "竞品",
+   "company": "",
+   "title": "钛动科技创始人兼CEO李述昊发表主旨演讲 - 中国日报网",
+   "source": "中国日报网",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA5am9FcjlRZVhhMEZKaWEyODJKSFJkNm5MYjJBTlZuVGxqUHdaX1A5cXVpb3BtT0w3NTRRdEVJclZFTk9SVFRudWVjTVBFOEEzRS1uSS1hSlVJSG5aZXgweS1GenQxMlhvREd2akg1N25fTnZwblpBM0YwUUQ?oc=5",
+   "date": "2026-11-04",
+   "summary": "钛动科技创始人兼CEO李述昊发表主旨演讲  中国日报网",
+   "body": "钛动科技创始人兼CEO李述昊发表主旨演讲  中国日报网",
+   "tags": [
+    "竞品"
+   ]
+  },
+  {
+   "id": "n6b7781c348",
+   "category": "竞品",
+   "company": "",
+   "title": "凯辉创新基金启动「AI助力计划」 - Cathay Capital",
+   "source": "Cathay Capital",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNTVo0cXFrV05JZFRTS2pYMG5zY0ROMng4TDBKME45a0RndG44MzdoaGd0VlBfMDBfeTZ5b2h6elVZOVAtcVAxRTVaa1g0QnpIV2lVSDczZ1dRaDA4RGFjeUJweXdTTlc2b0hZUmk4bGNkMGR2eV85UklkemdDd0xRaXQwS0t5WEhuelp6NnBCWmJUbTh0RkhSZGhOMGdTbXZjN1FrTWlxMW5xWk5DV3lZUnJYRVJsZ0g3VmY0cUpjZDN5emE5cEp5NkFydFFqOFFNcjFmMUlLNFN5NVJvNGhuSGxjclYyYzNZT3pZSUlQTWhnR19a?oc=5",
+   "date": "2024-03-15",
+   "summary": "凯辉创新基金启动「AI助力计划」  Cathay Capital",
+   "body": "凯辉创新基金启动「AI助力计划」  Cathay Capital",
+   "tags": [
+    "竞品"
+   ]
+  },
+  {
+   "id": "nce3117c600",
+   "category": "竞品",
+   "company": "",
+   "title": "红熊AI完成数亿元A+轮融资，基于AI“记忆科学”从To B服务延伸至To C应用｜36氪首发 - QQ News",
+   "source": "QQ News",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHdG56aUZUS1NHT1RUSk9CdHo0MXczZy1jbWFoUDVOR0JlYV9YQlBibFlVLTNaN3M2dUdJVkZDSjAtcmV6djd6MFl6ck05SUpBaDZaM2tB?oc=5",
+   "date": "2026-07-20",
+   "summary": "红熊AI完成数亿元A+轮融资，基于AI“记忆科学”从To B服务延伸至To C应用｜36氪首发  QQ News",
+   "body": "红熊AI完成数亿元A+轮融资，基于AI“记忆科学”从To B服务延伸至To C应用｜36氪首发  QQ News",
+   "tags": [
+    "竞品",
+    "融资"
+   ]
+  },
+  {
+   "id": "nfb6e146cce",
+   "category": "行业",
+   "company": "",
+   "title": "AppLovin 收购 Criteo：AI 广告的下一场战争，开始争夺广告主和交易入口｜长桥证券 - Longbridge",
+   "source": "Longbridge",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE16dHVQZW9ld3RDNXdxYUI3RnNkVHBvY193QmlQRVdHVWptejFWX2hmaE9MbVpfbDhrdUFDV3N2YWx0X2Fqb2d4TnlfcFVCRWVRbHNucHN6SQ?oc=5",
+   "date": "2026-12-24",
+   "summary": "AppLovin 收购 Criteo：AI 广告的下一场战争，开始争夺广告主和交易入口｜长桥证券  Longbridge",
+   "body": "AppLovin 收购 Criteo：AI 广告的下一场战争，开始争夺广告主和交易入口｜长桥证券  Longbridge",
+   "tags": [
+    "行业",
+    "收购"
+   ]
+  },
+  {
+   "id": "nd115dc1514",
+   "category": "行业",
+   "company": "",
+   "title": "中国商务广告协会《生成式引擎优化（GEO）》团体标准发布会在上海成功举办 - 36Kr",
+   "source": "36Kr",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9LQ0dQVERaS3QwWW5sV2hRT2FWTDk0Mk1VTGFmMnVhUHJOdmFzTzljZlduXzFLX1VvUTJ5QnZCTkRlMmdOVTVkN2JGOGk2Zw?oc=5",
+   "date": "2026-10-22",
+   "summary": "中国商务广告协会《生成式引擎优化（GEO）》团体标准发布会在上海成功举办  36Kr",
+   "body": "中国商务广告协会《生成式引擎优化（GEO）》团体标准发布会在上海成功举办  36Kr",
+   "tags": [
+    "行业",
+    "GEO",
+    "发布会"
+   ]
+  },
+  {
+   "id": "n8f61d9674c",
+   "category": "政策",
+   "company": "",
+   "title": "因赛集团与TikTok达成战略合作，携手助力中国品牌全球化_股市直击 - 证券之星",
+   "source": "证券之星",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1nZFpJMWs4TW95ZVVvMnlkYzlQVUJ0U19maHFvVXBIQjdFS25uYTF6UjMyN0NjVkVFeVhJRUltdU5VTHNoQ3dUcEcxRG9qUjZaUXZIckxQd1FDY1p4djl4YzFn?oc=5",
+   "date": "2026-12-25",
+   "summary": "因赛集团与TikTok达成战略合作，携手助力中国品牌全球化_股市直击  证券之星",
+   "body": "因赛集团与TikTok达成战略合作，携手助力中国品牌全球化_股市直击  证券之星",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n7e7fc5d9db",
+   "category": "政策",
+   "company": "",
+   "title": "TikTok因“为你推荐”信息流内容收到欧盟警告 - 华尔街日报中文网",
+   "source": "华尔街日报中文网",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONkdrRkRWZXFYb1VYUllzN0d5YUF2QW9naHdVRWs1eWZFeFRVb2xnUjBDQzJrU0lnS0kxQmNBSW5kbmNCRVc1ay1Od0xjR1h4UDF5aVpSNjh1NjA0RTBod0F4M2JzMlZJbk9HYzgyM0tCY1BPTkZPNnRabXYtdXcyV3JpLV9JMXRVZktiVkhn?oc=5",
+   "date": "2026-11-07",
+   "summary": "TikTok因“为你推荐”信息流内容收到欧盟警告  华尔街日报中文网",
+   "body": "TikTok因“为你推荐”信息流内容收到欧盟警告  华尔街日报中文网",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n84c1ec616d",
+   "category": "政策",
+   "company": "",
+   "title": "谷歌发现自运行的 AI 黑客工具，文件中含有俄语评论 - CoinDesk",
+   "source": "CoinDesk",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZlhFWXh0ZDhuZk5iTDM4S0dBTE4wZ09pZmpWVjV3dllkWVcwQXhEejVPcWxmOFk2b2wyQXJTU1h3YWtNR0lZcVNnOFZYODZ0SzNnWTEtQVNXcEU4bzdXUWFwU2U3RlREeGs3LXNXWTV4OEIzT2RIUlptN21CSV96aVBpbERDZ1pKRmlQUWxvVm9yUUNwYjl0ZnUyQjdEVWFPcExZTXdQcnNoM19WOVdBMjlKd2Z2QUdKNXprTA?oc=5",
+   "date": "2026-11-18",
+   "summary": "谷歌发现自运行的 AI 黑客工具，文件中含有俄语评论  CoinDesk",
+   "body": "谷歌发现自运行的 AI 黑客工具，文件中含有俄语评论  CoinDesk",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "ned25b3c39a",
+   "category": "客户",
+   "company": "",
+   "title": "美妆AI短剧，怎么不“烧心”？ - ThePaper.cn",
+   "source": "ThePaper.cn",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91ekNQNEZIMjYwRjdTTHlzX2pWVkRaMFgwQjk4a1E1QW10RGdSVHNqOEJsNGZOeUdTRklHN3BkWG45TE05ZnJiTTJzR3NVQ01ZbUxIbU5GNkp2S1hkUGJHUQ?oc=5",
+   "date": "2026-12-08",
+   "summary": "美妆AI短剧，怎么不“烧心”？  ThePaper.cn",
+   "body": "美妆AI短剧，怎么不“烧心”？  ThePaper.cn",
+   "tags": [
+    "客户"
+   ]
+  },
+  {
+   "id": "nb1f2132c30",
+   "category": "消费者",
+   "company": "",
+   "title": "抖音电商“2026春上新”收官：趋势内容与直播带动春季新品消费增长- 中国日报网 - China Daily",
+   "source": "China Daily",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM1hCMmo5WENQUlpIOFNGdmxlRlMwUG00dHBZUlJHN1ZxTTNNenk0MHZTUGFTS1hLSy15VG4tdzJGd19JbndRQVB5QTYyejNvNVpzMTdwS3lIcmhRRktxeUwxeEhnTUlSRGM3bk1yVWtmbDZPUUtxNU9QQTRDLWNaS2d6dw?oc=5",
+   "date": "2026-04-10",
+   "summary": "抖音电商“2026春上新”收官：趋势内容与直播带动春季新品消费增长- 中国日报网  China Daily",
+   "body": "抖音电商“2026春上新”收官：趋势内容与直播带动春季新品消费增长- 中国日报网  China Daily",
+   "tags": [
+    "消费者",
+    "直播"
+   ]
+  },
   {
    "id": "n5fc75d02d7",
    "category": "政策",
@@ -5580,148 +5725,6 @@ window.KB_DATA = {
    "body": "AIGC广告乱象如何破题？“以AI治AI”或成行业解法  京报网",
    "tags": [
     "行业"
-   ]
-  },
-  {
-   "id": "n1912f4b01d",
-   "category": "行业",
-   "company": "",
-   "title": "广告流量造假手段“进化”，AI工具加入反欺诈“攻防战” - 第一财经",
-   "source": "第一财经",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE05akhhYWFKcXJrenUyc1pGRHpiSEtUZW5BWkxPUjhvZnJMa3RiUjcwcW4yTjM0eHNPV2p1X1VqZlkwRUtiWWhfcFJ5QTVNV0U0bUVR?oc=5",
-   "date": "2026-11-13",
-   "summary": "广告流量造假手段“进化”，AI工具加入反欺诈“攻防战”  第一财经",
-   "body": "广告流量造假手段“进化”，AI工具加入反欺诈“攻防战”  第一财经",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "n19dd7b3e64",
-   "category": "政策",
-   "company": "",
-   "title": "TikTok 爆火的 AI 痘痘检测应用 Adermio, 代码证实首次访问即加载追踪像素 - Pasquale Pillitteri",
-   "source": "Pasquale Pillitteri",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSEpVYzFxTk5oeDZvbG4yTmIxRWMyZktDNmoydzhTUk8ydHF1REJMWWYwd21zb1ZnSEp3c0Jwcml4NVJ5QTZDTkVBamZ3bV9lYkxWbXlMV2Z5WmdXS3VfTWhpaXlYeXczQVBBZXpvb2ozbXB1S295WTFvcjVIU3V4UQ?oc=5",
-   "date": "2026-10-11",
-   "summary": "TikTok 爆火的 AI 痘痘检测应用 Adermio, 代码证实首次访问即加载追踪像素  Pasquale Pillitteri",
-   "body": "TikTok 爆火的 AI 痘痘检测应用 Adermio, 代码证实首次访问即加载追踪像素  Pasquale Pillitteri",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "n1fc7b8550b",
-   "category": "政策",
-   "company": "",
-   "title": "AI引擎・驱动增长 Xpand Boom亮相TikTok Shop东南亚电商广告流量增长大会 - 潮新闻客户端",
-   "source": "潮新闻客户端",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9RNXRwNFpZMkw4SWk5S3lLaXpIWkg0ZDY2Z0hmYTVRem1ibmEyXzVUUld2bENhMjljamRYb3lqYVBVV2ppam5BNDViUHRKZE5Ga0w4OGhHeXBmU2hSczdtUVV1cXcxU3hLTnZrSFl6TEFBX0E?oc=5",
-   "date": "2026-04-01",
-   "summary": "AI引擎・驱动增长 Xpand Boom亮相TikTok Shop东南亚电商广告流量增长大会  潮新闻客户端",
-   "body": "AI引擎・驱动增长 Xpand Boom亮相TikTok Shop东南亚电商广告流量增长大会  潮新闻客户端",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "n0dd1679780",
-   "category": "政策",
-   "company": "",
-   "title": "TikTok发布一系列全新AI广告解决方案覆盖全营销链路- 跨境电商 - 亿邦动力",
-   "source": "亿邦动力",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBHRDctdm50RVhmMlBiMXE4NVpEWTRweVk0TzhsYzFCaG1YTFFTUHd6QklMdmpJTHctaTNEUVlFVlpoR0ZWaGc?oc=5",
-   "date": "2026-05-14",
-   "summary": "TikTok发布一系列全新AI广告解决方案覆盖全营销链路- 跨境电商  亿邦动力",
-   "body": "TikTok发布一系列全新AI广告解决方案覆盖全营销链路- 跨境电商  亿邦动力",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "n6371b7415e",
-   "category": "客户",
-   "company": "",
-   "title": "再创百亿营收，珀莱雅的“价值压舱”与“周期谋势” - 36Kr",
-   "source": "36Kr",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBLenlDbElTM25aT3JkeHBETWdhRk5PTXRqVHNwbXVxYnZ3Y1F0SkNmZy1qNlZ6bnhjR09jZXQtTnpwVUU0ZTk2ekNJeEZlQQ?oc=5",
-   "date": "2026-04-21",
-   "summary": "再创百亿营收，珀莱雅的“价值压舱”与“周期谋势”  36Kr",
-   "body": "再创百亿营收，珀莱雅的“价值压舱”与“周期谋势”  36Kr",
-   "tags": [
-    "客户"
-   ]
-  },
-  {
-   "id": "na0a4ca2953",
-   "category": "客户",
-   "company": "",
-   "title": "美妆品牌AI广告频频“翻车”，创意先过合规关 - 新浪财经",
-   "source": "新浪财经",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lWTRkY3VfeXBBRXkwVjVqUXI2WE5xa0FKa0VmM0RUTXdkUmtkeDlpT0daRzJUX2hCcHZQc01mdnI3S2NjR1Y4RnpwdS1JbUJHRG9YMjE5RUxUcXh1WlBGajB6RDl2V0oxdms2dThNMA?oc=5",
-   "date": "2026-11-15",
-   "summary": "美妆品牌AI广告频频“翻车”，创意先过合规关  新浪财经",
-   "body": "美妆品牌AI广告频频“翻车”，创意先过合规关  新浪财经",
-   "tags": [
-    "客户",
-    "合规"
-   ]
-  },
-  {
-   "id": "nc7a6484740",
-   "category": "客户",
-   "company": "",
-   "title": "赏金女王体育全站入口安装发布AI视频营销引擎，上线首周斩获Product Hunt日榜冠军 - iheima",
-   "source": "iheima",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrZ0szUVl6cFB0cDVERDFmcWo1ZVRfcjFHYVBUTVZGblM3dkpxdGU1V2pxR1RhRkVhcU1oLUJJd3RqSmEwa1BYZzlSVHllZGZBc3JSSWxnNmJaWEpGYUNzbw?oc=5",
-   "date": "2026-11-21",
-   "summary": "赏金女王体育全站入口安装发布AI视频营销引擎，上线首周斩获Product Hunt日榜冠军  iheima",
-   "body": "赏金女王体育全站入口安装发布AI视频营销引擎，上线首周斩获Product Hunt日榜冠军  iheima",
-   "tags": [
-    "客户"
-   ]
-  },
-  {
-   "id": "n7101ddb0f5",
-   "category": "客户",
-   "company": "",
-   "title": "数宗科技丁天：AI营销被低估的机会在新品研发阶段，品牌应让AI更早参与产品定义 - 虎嗅",
-   "source": "虎嗅",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40NmZSMTdwcE41eFZkZ2ZaOHZLa0ZLSGpfc055UzA3blVCSS1zRUZRQzFLdC1uWVdQRWJpWWo0YmtRZHpGeDh2dHhHN3J2M0ZiTG9BRA?oc=5",
-   "date": "2026-10-12",
-   "summary": "数宗科技丁天：AI营销被低估的机会在新品研发阶段，品牌应让AI更早参与产品定义  虎嗅",
-   "body": "数宗科技丁天：AI营销被低估的机会在新品研发阶段，品牌应让AI更早参与产品定义  虎嗅",
-   "tags": [
-    "客户"
-   ]
-  },
-  {
-   "id": "n38a0cbccd9",
-   "category": "消费者",
-   "company": "",
-   "title": "《2026小红书文旅兴趣出游种草指南》发布：在「兴趣」里看见文旅生意的新入口 - 中国网海丝频道",
-   "source": "中国网海丝频道",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95by1KMXh0OU9RUXh2UDdwM2JiN1pjSnhETDBHQXVBRUJrNGl5RWs0cXA1UjJLc2NWd3E1bjIwUGphMHFPaU5OUzlzWVAwanhTTjU0bktyR0p1eEFhTEhtbUZKWTBmQQ?oc=5",
-   "date": "2026-01-27",
-   "summary": "《2026小红书文旅兴趣出游种草指南》发布：在「兴趣」里看见文旅生意的新入口  中国网海丝频道",
-   "body": "《2026小红书文旅兴趣出游种草指南》发布：在「兴趣」里看见文旅生意的新入口  中国网海丝频道",
-   "tags": [
-    "消费者",
-    "种草"
-   ]
-  },
-  {
-   "id": "n73365d2c08",
-   "category": "竞品",
-   "company": "",
-   "title": "全球首批 | 钛动科技成为 ChatGPT Ads 官方认证合作伙伴 - 美通社",
-   "source": "美通社",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1LN2VaQjFlZjY5SWFHeDF6MGR6WFJSRjl3MEtsSTZNVEl4YktkVTlQT2R5dXV6X09YdDhpNDRRaVpHOGY1NjFwNFk0dFhVLVpHbjlOSVBrOA?oc=5",
-   "date": "2026-07-14",
-   "summary": "全球首批 | 钛动科技成为 ChatGPT Ads 官方认证合作伙伴  美通社",
-   "body": "全球首批 | 钛动科技成为 ChatGPT Ads 官方认证合作伙伴  美通社",
-   "tags": [
-    "竞品"
    ]
   }
  ]
