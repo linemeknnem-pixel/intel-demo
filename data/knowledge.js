@@ -1,11 +1,215 @@
 /* 自动生成 by scripts/ingest.py —— 请勿手改 */
 window.KB_DATA = {
  "meta": {
-  "generated": "2026-12-27",
+  "generated": "2026-12-28",
   "origin": "ingest.py · Google News RSS",
-  "note": "新增 10 条，合计 400 条"
+  "note": "新增 14 条，合计 400 条"
  },
  "items": [
+  {
+   "id": "n87855af2e4",
+   "category": "竞品",
+   "company": "",
+   "title": "被投企业 | 特赞完成1亿美元C轮融资，首次发布内容体验数字平台 - 阿里云创新中心",
+   "source": "阿里云创新中心",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA5R0dkWGtpV1dlZHNUZG51YlRnVnNEa3BleFBRMkRLN1MtVFZRam5ZWEFBT0NDR294cG5WVm5GVFR5bWlmZWxlUkhDTnU1aTR6YVczRWNwYw?oc=5",
+   "date": "2021-03-19",
+   "summary": "被投企业 | 特赞完成1亿美元C轮融资，首次发布内容体验数字平台  阿里云创新中心",
+   "body": "被投企业 | 特赞完成1亿美元C轮融资，首次发布内容体验数字平台  阿里云创新中心",
+   "tags": [
+    "竞品",
+    "融资"
+   ]
+  },
+  {
+   "id": "naf38522fc9",
+   "category": "竞品",
+   "company": "",
+   "title": "钛动科技(临时代码)财报日期，财务报告和业绩会 - Moomoo",
+   "source": "Moomoo",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE04TW1TczZ4VzNIYm0tbVZEZkkyaFNXTzJldVhYU0gzMUxGZFQxSXZqV05LMjk0UXgzZldGb0hzNlBsdVI1LUVjMlVrYUFIYUJmejMwTlE0RWZZOW05SEk3akR3?oc=5",
+   "date": "2026-12-24",
+   "summary": "钛动科技(临时代码)财报日期，财务报告和业绩会  Moomoo",
+   "body": "钛动科技(临时代码)财报日期，财务报告和业绩会  Moomoo",
+   "tags": [
+    "竞品",
+    "财报"
+   ]
+  },
+  {
+   "id": "n1d8c04c3a0",
+   "category": "竞品",
+   "company": "",
+   "title": "钛动科技Navos 2.0正式发布，AI全链路赋能企业出海 - 富途牛牛",
+   "source": "富途牛牛",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAxb3QyM1YzaVhfV1RUeXlCdDc5WVVxQ2hOWWFaeGthNjVZNDBWMExyNHZhYi01a0hJNVJfQ2t2aWJqSXo5NGlIWTN3aERlQXFfcXg4bHRR?oc=5",
+   "date": "2026-12-27",
+   "summary": "钛动科技Navos 2.0正式发布，AI全链路赋能企业出海  富途牛牛",
+   "body": "钛动科技Navos 2.0正式发布，AI全链路赋能企业出海  富途牛牛",
+   "tags": [
+    "竞品",
+    "出海"
+   ]
+  },
+  {
+   "id": "n73365d2c08",
+   "category": "竞品",
+   "company": "",
+   "title": "全球首批 | 钛动科技成为 ChatGPT Ads 官方认证合作伙伴 - 美通社",
+   "source": "美通社",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1LN2VaQjFlZjY5SWFHeDF6MGR6WFJSRjl3MEtsSTZNVEl4YktkVTlQT2R5dXV6X09YdDhpNDRRaVpHOGY1NjFwNFk0dFhVLVpHbjlOSVBrOA?oc=5",
+   "date": "2026-07-14",
+   "summary": "全球首批 | 钛动科技成为 ChatGPT Ads 官方认证合作伙伴  美通社",
+   "body": "全球首批 | 钛动科技成为 ChatGPT Ads 官方认证合作伙伴  美通社",
+   "tags": [
+    "竞品"
+   ]
+  },
+  {
+   "id": "n99efeec151",
+   "category": "竞品",
+   "company": "",
+   "title": "PureblueAI清蓝完成数千万元天使轮融资，发布首款AI口碑营销数字员工 - 新浪新闻_手机新浪网",
+   "source": "新浪新闻_手机新浪网",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE55b0F3ekhjV1JhZ3NOZlkyVjNjRGllSDJVaEN6NDNvNkpITmIwcXQzNlhKamI0OWRvS0xNRWY4UjJMMUZlc0ZmcGtxc2libWx0LTBfNWtLdl9mX3h1b2dCRndUSHNqcWJvLXk0QjRZaWFCR1RfYXpkNg?oc=5",
+   "date": "2026-04-25",
+   "summary": "PureblueAI清蓝完成数千万元天使轮融资，发布首款AI口碑营销数字员工  新浪新闻_手机新浪网",
+   "body": "PureblueAI清蓝完成数千万元天使轮融资，发布首款AI口碑营销数字员工  新浪新闻_手机新浪网",
+   "tags": [
+    "竞品",
+    "融资"
+   ]
+  },
+  {
+   "id": "nd4b93290ad",
+   "category": "行业",
+   "company": "",
+   "title": "为什么企业都需要一个AI内容中台？ - www.icloudnews.net",
+   "source": "www.icloudnews.net",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBzc0FtUUtOY0RyOXBBX1p5VEQ2VkRud2hWNnZ3ampFRldKc3hvblFLOUdtb05mRmtKRlZlZnF2ZWwydkFPYmtYakUyVXRSY2JZRWc?oc=5",
+   "date": "2026-12-26",
+   "summary": "为什么企业都需要一个AI内容中台？  www.icloudnews.net",
+   "body": "为什么企业都需要一个AI内容中台？  www.icloudnews.net",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "n0026a66a78",
+   "category": "行业",
+   "company": "",
+   "title": "AppLovin收购Criteo：AI广告的下一场战争，开始争夺广告主和交易入口 - 腾讯新闻",
+   "source": "腾讯新闻",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Zbjd0VFNtTmt5Tk9OeGtBQktkekpzaktoRVdxY3M4Sm95S19iRnlwa3BSODBSd0dfZEtBYndvOXlmdG5IM0dvRkN2ZGFHRURxZEV3UF9R?oc=5",
+   "date": "2026-12-24",
+   "summary": "AppLovin收购Criteo：AI广告的下一场战争，开始争夺广告主和交易入口  腾讯新闻",
+   "body": "AppLovin收购Criteo：AI广告的下一场战争，开始争夺广告主和交易入口  腾讯新闻",
+   "tags": [
+    "行业",
+    "收购"
+   ]
+  },
+  {
+   "id": "n9210967751",
+   "category": "政策",
+   "company": "",
+   "title": "谷歌统治市场的广告业务免遭拆分 - 华尔街日报中文网",
+   "source": "华尔街日报中文网",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNc2xEUWktcC1TZTFFR0JBYzFpbzROSzNJd05ERmlnLXNoUEFrNnZWZFNnbGJld05fRlBUekxlU292TGFjdTV2Vk5iUnA0cHBkVEdlLWhHbmdMa1lnanZncmpfVE00ZnkwT1BEY00yRF9fRW1xd0x6SkxDbnhPcmJoWWRTUHQ3NHowMkR4UEItMWxNRlI4dnplN0ZiWmJHaTlNNlBhNGdfQmN1eXFQdlZUeUNhZ1J2NHhWZzNrdG1pVlA2VzZLS3AwYWJqVkNPT1RFdVF4bXNFOGZQcDF2SFR0WTBwbDJKeDBna3RvSzQxY3RrclMxY1FmeVdhZl9pdC05dEE?oc=5",
+   "date": "2026-09-03",
+   "summary": "谷歌统治市场的广告业务免遭拆分  华尔街日报中文网",
+   "body": "谷歌统治市场的广告业务免遭拆分  华尔街日报中文网",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n768ecf654d",
+   "category": "客户",
+   "company": "",
+   "title": "双11战报：珀莱雅在抖音商城国货护肤榜排名第一- 电商数据 - 亿邦动力网",
+   "source": "亿邦动力网",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lMzBKX2Q2ZW10eHdYdnYyenJSczZQRmNLeTJjWmhCWXgtaDZfQkV4c2Ztd0swbWotTWMyRklWc2ZFYTJiTW8tY1FRd1RheS0wdVNDa3JuNi0?oc=5",
+   "date": "2026-11-12",
+   "summary": "双11战报：珀莱雅在抖音商城国货护肤榜排名第一- 电商数据  亿邦动力网",
+   "body": "双11战报：珀莱雅在抖音商城国货护肤榜排名第一- 电商数据  亿邦动力网",
+   "tags": [
+    "客户"
+   ]
+  },
+  {
+   "id": "n7101ddb0f5",
+   "category": "客户",
+   "company": "",
+   "title": "数宗科技丁天：AI营销被低估的机会在新品研发阶段，品牌应让AI更早参与产品定义 - 虎嗅网",
+   "source": "虎嗅网",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40NmZSMTdwcE41eFZkZ2ZaOHZLa0ZLSGpfc055UzA3blVCSS1zRUZRQzFLdC1uWVdQRWJpWWo0YmtRZHpGeDh2dHhHN3J2M0ZiTG9BRA?oc=5",
+   "date": "2026-10-12",
+   "summary": "数宗科技丁天：AI营销被低估的机会在新品研发阶段，品牌应让AI更早参与产品定义  虎嗅网",
+   "body": "数宗科技丁天：AI营销被低估的机会在新品研发阶段，品牌应让AI更早参与产品定义  虎嗅网",
+   "tags": [
+    "客户"
+   ]
+  },
+  {
+   "id": "n8f8007e1dd",
+   "category": "客户",
+   "company": "",
+   "title": "“这就是纵欲过度的女人！”美妆品牌大量炮制低俗AI广告 - QQ News",
+   "source": "QQ News",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zVGdzbDdJQnpGRkNpdGxNaURjcWRrYWJuemg3SlRZYUh2UTNOTGhhclpKanVnN2ZvUWVkWmNkRWhVb0xZSXBOM2R2STBoZ1psNjc5S3BR?oc=5",
+   "date": "2026-08-14",
+   "summary": "“这就是纵欲过度的女人！”美妆品牌大量炮制低俗AI广告  QQ News",
+   "body": "“这就是纵欲过度的女人！”美妆品牌大量炮制低俗AI广告  QQ News",
+   "tags": [
+    "客户"
+   ]
+  },
+  {
+   "id": "nbdaf13f8bc",
+   "category": "客户",
+   "company": "",
+   "title": "第二届中国GEO & AI营销智能体峰会 | 从「被看见」到「被选择」 - 36Kr",
+   "source": "36Kr",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE93NWJLQnM1czQtWWQwWkNPWk5EYk1sVW9ubFFKMktVN3Y1dmJtOXJqYzlOR2pNNjd0dFg3ZWZaemdEc0ctLU95UzIwX0Vfdw?oc=5",
+   "date": "2026-10-16",
+   "summary": "第二届中国GEO & AI营销智能体峰会 | 从「被看见」到「被选择」  36Kr",
+   "body": "第二届中国GEO & AI营销智能体峰会 | 从「被看见」到「被选择」  36Kr",
+   "tags": [
+    "客户",
+    "GEO"
+   ]
+  },
+  {
+   "id": "n29e1f926e8",
+   "category": "客户",
+   "company": "",
+   "title": "从30000+跨境出海人的奔赴到170+企业的选择——GTC2026 Shenzhen即将启幕 - QQ News",
+   "source": "QQ News",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JdDNnVHJQUjY0b0FmMTg0eFlGQ2xWMXVrNWo4NW13RkRrZjZ4NVY1bXprZmJwSTIzbE1WZ21VR2Z4TDRCcjhDLWstemY5ei1henIwZEVn?oc=5",
+   "date": "2026-04-04",
+   "summary": "从30000+跨境出海人的奔赴到170+企业的选择——GTC2026 Shenzhen即将启幕  QQ News",
+   "body": "从30000+跨境出海人的奔赴到170+企业的选择——GTC2026 Shenzhen即将启幕  QQ News",
+   "tags": [
+    "客户",
+    "出海"
+   ]
+  },
+  {
+   "id": "n38a0cbccd9",
+   "category": "消费者",
+   "company": "",
+   "title": "《2026小红书文旅兴趣出游种草指南》发布：在「兴趣」里看见文旅生意的新入口 - 中国网海丝频道",
+   "source": "中国网海丝频道",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95by1KMXh0OU9RUXh2UDdwM2JiN1pjSnhETDBHQXVBRUJrNGl5RWs0cXA1UjJLc2NWd3E1bjIwUGphMHFPaU5OUzlzWVAwanhTTjU0bktyR0p1eEFhTEhtbUZKWTBmQQ?oc=5",
+   "date": "2026-01-27",
+   "summary": "《2026小红书文旅兴趣出游种草指南》发布：在「兴趣」里看见文旅生意的新入口  中国网海丝频道",
+   "body": "《2026小红书文旅兴趣出游种草指南》发布：在「兴趣」里看见文旅生意的新入口  中国网海丝频道",
+   "tags": [
+    "消费者",
+    "种草"
+   ]
+  },
   {
    "id": "n2c41a20f1f",
    "category": "竞品",
@@ -5527,204 +5731,6 @@ window.KB_DATA = {
    "tags": [
     "政策",
     "AI搜索"
-   ]
-  },
-  {
-   "id": "ndcc5bd5185",
-   "category": "政策",
-   "company": "",
-   "title": "谷歌、OpenAI、Anthropic据称拟共建“前沿AI标准局” - 财联社电报",
-   "source": "财联社电报",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5yT2RYX2xQUlVVOVBwY2t1Y3ZzN3IyUktJQUtENW1Sb2JYd3FoLVkxcHFjV2RzSi11LTR3UFdUZHZVRHpfcHc?oc=5",
-   "date": "2026-09-24",
-   "summary": "谷歌、OpenAI、Anthropic据称拟共建“前沿AI标准局”  财联社电报",
-   "body": "谷歌、OpenAI、Anthropic据称拟共建“前沿AI标准局”  财联社电报",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "ne301239cd5",
-   "category": "客户",
-   "company": "",
-   "title": "新红&DLG | 小红书高端美妆品牌影响力报告 - 新榜",
-   "source": "新榜",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oYTMyZzZhd3phTTMxdnlZMlUxUG04S3BNU0o5R0RPQzNwTktSbkZlUTRqN0x3T1huMlhJb2RNTkVSbWhYeEUzUGcyZGIxd1VyaGRrUVV3?oc=5",
-   "date": "2025-10-09",
-   "summary": "新红&DLG | 小红书高端美妆品牌影响力报告  新榜",
-   "body": "新红&DLG | 小红书高端美妆品牌影响力报告  新榜",
-   "tags": [
-    "客户"
-   ]
-  },
-  {
-   "id": "n606c721700",
-   "category": "消费者",
-   "company": "",
-   "title": "深圳城市趋势报告发布：小红书上民间交流火热，共同呈现“未来生活样板间” - 东方财富网",
-   "source": "东方财富网",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90U05VU1FudTA5V1JGSmJQNEd6MkVZNGxlQjdzUGE4NGxCZnRHTHoxNGUwZ2R4dXFqRXlTdzR3NTlScGpmWElwdTJjb1FGZ2ZET1otdzZORUhrTm5URnNraA?oc=5",
-   "date": "2026-11-17",
-   "summary": "深圳城市趋势报告发布：小红书上民间交流火热，共同呈现“未来生活样板间”  东方财富网",
-   "body": "深圳城市趋势报告发布：小红书上民间交流火热，共同呈现“未来生活样板间”  东方财富网",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "n3ffa73863c",
-   "category": "消费者",
-   "company": "",
-   "title": "2026年抖音生活服务心动榜餐厅正式发榜！评选亿级用户真实吃过且喜爱的门店- 中国日报网 - China Daily",
-   "source": "China Daily",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2Zoa0NwTWw2R2NlOF91Z2wwNFdTeHVOZXZqYnBOblNEV1h3UER0cWpUUjR2M0doa01QVkJUQkVscmFsQXRtYWdfd2VPZXZHVWVNSFNrWlhwZ1JqTXVUWnotelR1TEZheTlXZ0J2eGw3UXJZQmVYd2RsaVR3RE1fa3ZoNA?oc=5",
-   "date": "2026-06-25",
-   "summary": "2026年抖音生活服务心动榜餐厅正式发榜！评选亿级用户真实吃过且喜爱的门店- 中国日报网  China Daily",
-   "body": "2026年抖音生活服务心动榜餐厅正式发榜！评选亿级用户真实吃过且喜爱的门店- 中国日报网  China Daily",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "nb9152a2dad",
-   "category": "消费者",
-   "company": "",
-   "title": "2026抖音电商运动消费趋势报告正式发布 - 电商派",
-   "source": "电商派",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBZWHhTZ2Vxc29lY0hPY3VxYXQ4RWx0TVBlRmxCVmt6a2gzNTNlUnIzX1RyajZ2TlFfSWxUMnpiSkI0STR5NHY4RWluTkM5UkNlbXlsRmFJXzVndExDZTcyRA?oc=5",
-   "date": "2026-07-06",
-   "summary": "2026抖音电商运动消费趋势报告正式发布  电商派",
-   "body": "2026抖音电商运动消费趋势报告正式发布  电商派",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "n92990dd7c9",
-   "category": "竞品",
-   "company": "",
-   "title": "强强联合！Tec-Do钛动科技战略投资跨拒通SecureGo - Sohu",
-   "source": "Sohu",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWFdYZG13ZUtnMWNrNVEta0JyY2FzZkNCbkhERHloZ3dHanVPQ0hPWU1iZzJ0X3p2anc3cjFKWXR5WE1XMW9ibXhBM0VNa01VbjFhVVJjNXNVQVoyZVFGUHpaTW51NWhfVDdjSnFTbEdmc1JORTk4ZkdoX0FXRzBTU1dOcTM5TTQx?oc=5",
-   "date": "2026-11-25",
-   "summary": "强强联合！Tec-Do钛动科技战略投资跨拒通SecureGo  Sohu",
-   "body": "强强联合！Tec-Do钛动科技战略投资跨拒通SecureGo  Sohu",
-   "tags": [
-    "竞品"
-   ]
-  },
-  {
-   "id": "n72dcc5db07",
-   "category": "竞品",
-   "company": "",
-   "title": "钛动科技参与领投跨境支付风控服务商跨拒通 - Morketing",
-   "source": "Morketing",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBtOW5wUzRtZm1WUG5DdGdTcmJBRkJ0dFp5SU5LdGNoWUJQczNyeHpTc2NNZkdJdjdUSm5OMmxIcUVPVFZwc2RCaUo0bmNtZGc?oc=5",
-   "date": "2026-11-24",
-   "summary": "钛动科技参与领投跨境支付风控服务商跨拒通  Morketing",
-   "body": "钛动科技参与领投跨境支付风控服务商跨拒通  Morketing",
-   "tags": [
-    "竞品"
-   ]
-  },
-  {
-   "id": "n7d940f1a8c",
-   "category": "竞品",
-   "company": "",
-   "title": "补齐出海经营双重能力 钛动科技携手跨拒通探索生态化服务新模式 - 驱动之家",
-   "source": "驱动之家",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52SlFWd3FuM052VXVhbWY5MkU2c1RlZFlITzNqSF92ZlVWWmN4R3VRd2hEbEh6NlYxRGxzeGpTSVF0NnlfQTlQTEdybnF5YkN3N09tUjZjUl8?oc=5",
-   "date": "2026-11-24",
-   "summary": "补齐出海经营双重能力 钛动科技携手跨拒通探索生态化服务新模式  驱动之家",
-   "body": "补齐出海经营双重能力 钛动科技携手跨拒通探索生态化服务新模式  驱动之家",
-   "tags": [
-    "竞品",
-    "出海"
-   ]
-  },
-  {
-   "id": "nca24d5c013",
-   "category": "竞品",
-   "company": "",
-   "title": "AI接管门店营销执行，梗必爆拟融资2000万 - 36Kr",
-   "source": "36Kr",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0tUVVhNy1LcEVYbHlHNWstTzJqa0xERU9TZW1RNERHbFdZRUhvRmZhbFN3WHlsZ1VZVHgxUVlXei0wNUpGeDkyQ3hUd0VqOEt4UzM0?oc=5",
-   "date": "2026-11-23",
-   "summary": "AI接管门店营销执行，梗必爆拟融资2000万  36Kr",
-   "body": "AI接管门店营销执行，梗必爆拟融资2000万  36Kr",
-   "tags": [
-    "竞品",
-    "融资"
-   ]
-  },
-  {
-   "id": "nd3c8f4a5f4",
-   "category": "行业",
-   "company": "",
-   "title": "2026 汽车 AI 内容营销服务商全景图与选型决策参考 - 汽车之家",
-   "source": "汽车之家",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE04Y2NsRlhNUktyTUIxZFNNTzkxcE16QXdTXzNVYnhBVlI4SFVMRGJrOWVGMDhCSjByblFuMWotUWlmX0x2SVpRQjVBZjhtVUJ6bzVZc3ZJeXRpVlE?oc=5",
-   "date": "2026-11-21",
-   "summary": "2026 汽车 AI 内容营销服务商全景图与选型决策参考  汽车之家",
-   "body": "2026 汽车 AI 内容营销服务商全景图与选型决策参考  汽车之家",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "nf173141c69",
-   "category": "行业",
-   "company": "",
-   "title": "AIGC赋能一人公司：一个人如何跑通选品、创作、营销全流程 - 雨果跨境",
-   "source": "雨果跨境",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1YcmpKa0dhc2RyZnVjQWV4eU90dnJuVGxDWEtNWkxNSFIzcGZwaWJKbFRnem1uMHNNWTB1OGlkQlJib1JUdFVGVGp6RmE?oc=5",
-   "date": "2026-08-21",
-   "summary": "AIGC赋能一人公司：一个人如何跑通选品、创作、营销全流程  雨果跨境",
-   "body": "AIGC赋能一人公司：一个人如何跑通选品、创作、营销全流程  雨果跨境",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "n08328f6971",
-   "category": "行业",
-   "company": "",
-   "title": "AI浪潮下广告教育向何处去？全国近200名专家学者齐聚中南民大研讨 - 极目新闻",
-   "source": "极目新闻",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6NXNtaTYya0FLRmNwSEZBaHR0b0pEZ1ppcndBa0cyNHUteHpYWGRWUUU1d3M1VVNQbXZvN2lvVVpvMXp6RFJienlmekpsYzJBZDlUOG5USnoyNFk?oc=5",
-   "date": "2026-11-17",
-   "summary": "AI浪潮下广告教育向何处去？全国近200名专家学者齐聚中南民大研讨  极目新闻",
-   "body": "AI浪潮下广告教育向何处去？全国近200名专家学者齐聚中南民大研讨  极目新闻",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "nb40fb496bd",
-   "category": "行业",
-   "company": "",
-   "title": "杰兰特·劳埃德·泰勒：AI广告须透明，跨境营销要分市场 - 央视网",
-   "source": "央视网",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5DWXZuNFlUUnY5c2xmX0c3djFTZ0ZqdFJ2WnVSek5XeWJYR3FoQ01jVzNkOUxWZ29lbWNnY3dHVGFpcXNiMnI2QTI2SEk1SW1zWENhV0pVelJ4X050UmJoeVQzNUpsV0dIZ0E5RFMzYktiR1EyRmJv?oc=5",
-   "date": "2026-10-28",
-   "summary": "杰兰特·劳埃德·泰勒：AI广告须透明，跨境营销要分市场  央视网",
-   "body": "杰兰特·劳埃德·泰勒：AI广告须透明，跨境营销要分市场  央视网",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "n78b3586347",
-   "category": "行业",
-   "company": "",
-   "title": "AIGC广告乱象如何破题？“以AI治AI”或成行业解法 - 京报网",
-   "source": "京报网",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9PMEpnTzdhZWZqTURSVXU3RzRpX0JEQnlZc1lmSXkwZzdmXzV3X2dQZXhKbEVYV1p1ck9sMUlpV0tSSDNTbGdveVExNXpWcUhKZ1dXTTllejJEWkZEZ2xfekV6czRBNE5nekd6QXg2aXpNQQ?oc=5",
-   "date": "2026-10-25",
-   "summary": "AIGC广告乱象如何破题？“以AI治AI”或成行业解法  京报网",
-   "body": "AIGC广告乱象如何破题？“以AI治AI”或成行业解法  京报网",
-   "tags": [
-    "行业"
    ]
   }
  ]
