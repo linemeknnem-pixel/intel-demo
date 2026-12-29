@@ -1,10 +1,295 @@
 {
  "meta": {
-  "generated": "2026-12-28",
+  "generated": "2026-12-29",
   "origin": "ingest.py · Google News RSS",
-  "note": "新增 14 条，合计 400 条"
+  "note": "新增 20 条，合计 400 条"
  },
  "items": [
+  {
+   "id": "n02cf0b4bee",
+   "category": "竞品",
+   "company": "",
+   "title": "破解AI时代的“索洛悖论”，特赞科技发布智能体转型共建计划 - 上观新闻",
+   "source": "上观新闻",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5CMmFQWGQ0SWgyZTE4SEpHY3MxaDJBa29xVDdyX1lXTDU2d0ZQd3BIdERWd01rQU9kM2tJa0xlWS1JeDRHMmhEZElfSFhtV3FucjUyV2dGRGViQQ?oc=5",
+   "date": "2026-10-23",
+   "summary": "破解AI时代的“索洛悖论”，特赞科技发布智能体转型共建计划  上观新闻",
+   "body": "破解AI时代的“索洛悖论”，特赞科技发布智能体转型共建计划  上观新闻",
+   "tags": [
+    "竞品"
+   ]
+  },
+  {
+   "id": "n8be3eb980a",
+   "category": "竞品",
+   "company": "",
+   "title": "对谈Sam Altman三年后，他来对话钛动李述昊：AI如何成为几十万企业的“市场部”？_滚动新闻 - 证券之星",
+   "source": "证券之星",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZSENrSGRzSVgzZGp4eUNWeWJ0Uy1yZWhsMFNrZjVsRXlBSGpLZzFMRUFnMGJLY252Q01mcGhMakp3OWQ3M2Q3UkJYeWpzakYzNWg2azNCOUpMeEpwdlpDdU01Skk?oc=5",
+   "date": "2026-12-28",
+   "summary": "对谈Sam Altman三年后，他来对话钛动李述昊：AI如何成为几十万企业的“市场部”？_滚动新闻  证券之星",
+   "body": "对谈Sam Altman三年后，他来对话钛动李述昊：AI如何成为几十万企业的“市场部”？_滚动新闻  证券之星",
+   "tags": [
+    "竞品"
+   ]
+  },
+  {
+   "id": "n5ed282003a",
+   "category": "竞品",
+   "company": "",
+   "title": "证监会三问钛动科技背后：毛利率82%及其资产负债表上的“堰塞湖” - 凤凰网",
+   "source": "凤凰网",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9aRHUtdUlEcU16VTZBcWxMQUpjS2tUMzRZVkozSGdxX1FhNDhpbURkN2ZSdzhON0dzV3N2UE9mcnpCSlE2d0xPeVNRd2pVVzhf?oc=5",
+   "date": "2026-07-24",
+   "summary": "证监会三问钛动科技背后：毛利率82%及其资产负债表上的“堰塞湖”  凤凰网",
+   "body": "证监会三问钛动科技背后：毛利率82%及其资产负债表上的“堰塞湖”  凤凰网",
+   "tags": [
+    "竞品"
+   ]
+  },
+  {
+   "id": "nbda698b04a",
+   "category": "竞品",
+   "company": "",
+   "title": "当 AI 视频模型卷起排行榜，筷子科技开起了「人才市场」 - 爱范儿",
+   "source": "爱范儿",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFA1SHdkWmIzVVVQeXpVNkFLN2hFMmZCRFotMmNTNmpqOXQzUmE0N3RxT0kwenE3TUIyRV92OGwwTkhvYlE?oc=5",
+   "date": "2026-12-28",
+   "summary": "当 AI 视频模型卷起排行榜，筷子科技开起了「人才市场」  爱范儿",
+   "body": "当 AI 视频模型卷起排行榜，筷子科技开起了「人才市场」  爱范儿",
+   "tags": [
+    "竞品"
+   ]
+  },
+  {
+   "id": "n18ab4d9507",
+   "category": "竞品",
+   "company": "",
+   "title": "AI替代潮之下 跨境电商“卖铲人”还好吗？ - 亿邦动力网",
+   "source": "亿邦动力网",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9POVNqQWdkbGhuOXhxUVlhbzY2bXF4a2FSYlJtcGxsSXZiemZzTUdqMTMyalk3ajcxWmVOMno0MWZPaC1hM0VRS01KQ1BTbE1YS3pTcFJn?oc=5",
+   "date": "2026-04-15",
+   "summary": "AI替代潮之下 跨境电商“卖铲人”还好吗？  亿邦动力网",
+   "body": "AI替代潮之下 跨境电商“卖铲人”还好吗？  亿邦动力网",
+   "tags": [
+    "竞品"
+   ]
+  },
+  {
+   "id": "n83e05f96be",
+   "category": "竞品",
+   "company": "",
+   "title": "国内 AI 公司奥创光年完成1500万美元A+轮融资，美图、凯辉基金联合领投 - Sohu",
+   "source": "Sohu",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBoMnZhYUdWSFBRdVNRRExYcGtxWTUxbG44SVRLM2tFZG5Ub2JpODBMOVNYYWx0UDQzXzI5Mzd0dGVlRURpVC1QenVHOExaUVRh?oc=5",
+   "date": "2024-01-29",
+   "summary": "国内 AI 公司奥创光年完成1500万美元A+轮融资，美图、凯辉基金联合领投  Sohu",
+   "body": "国内 AI 公司奥创光年完成1500万美元A+轮融资，美图、凯辉基金联合领投  Sohu",
+   "tags": [
+    "竞品",
+    "融资"
+   ]
+  },
+  {
+   "id": "n686a2c157e",
+   "category": "竞品",
+   "company": "",
+   "title": "MarTech赛道投融资分化：AI营销与轻量化CRM逆势吸金 - CSDN",
+   "source": "CSDN",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyNTU0S1FPcGtOQlhUOVowOXBpV1lWRnVEamJ2OUw3Y01QYUlqUWY3cHhPNXRXQ3lTWmt0UnVSbk1sb0NZZndJQjZ4b2h2ZG1RTlJuQTBMdnM1YlNkeVI4?oc=5",
+   "date": "2026-11-02",
+   "summary": "MarTech赛道投融资分化：AI营销与轻量化CRM逆势吸金  CSDN",
+   "body": "MarTech赛道投融资分化：AI营销与轻量化CRM逆势吸金  CSDN",
+   "tags": [
+    "竞品",
+    "融资"
+   ]
+  },
+  {
+   "id": "na94cb81f37",
+   "category": "行业",
+   "company": "",
+   "title": "未知机构:《广发传媒周观点260809 AI 游戏 影视 广告营销行业动态｜研报｜投资分析》 - 发现报告",
+   "source": "发现报告",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5hN09ETkRlYXVMSUxRMlJYRU5TNmZEQ19tVGpyM3VpUnF6YmdxUVAyWWs3RFk0OTFQNjg2Qm53TXFnd0JsTFpCVzVCSUhVdmVl?oc=5",
+   "date": "2026-12-28",
+   "summary": "未知机构:《广发传媒周观点260809 AI 游戏 影视 广告营销行业动态｜研报｜投资分析》  发现报告",
+   "body": "未知机构:《广发传媒周观点260809 AI 游戏 影视 广告营销行业动态｜研报｜投资分析》  发现报告",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "n2aff962d13",
+   "category": "行业",
+   "company": "",
+   "title": "艾媒咨询 | 2026年中国AI智能营销白皮书 - 新浪财经",
+   "source": "新浪财经",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAyREdETGdxTDVYMHRlSXpCd1BxZkRVakdFa3hGWHZIYk9ELS1rVHdhcmpsc3JHZ0s2SWdORzJCZ2pxT0d0YUhlOWVpTHduYVF3NFJmanQ1QWJNUDFHajlRVG1ONWZKYm9vbkZrLXJ2ZWF3MWU3?oc=5",
+   "date": "2026-05-09",
+   "summary": "艾媒咨询 | 2026年中国AI智能营销白皮书  新浪财经",
+   "body": "艾媒咨询 | 2026年中国AI智能营销白皮书  新浪财经",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "n5e30c35c98",
+   "category": "行业",
+   "company": "",
+   "title": "AI 角色聊天应用内购收入达7.6亿美元，同比增长194%：2026年 AI 陪伴与AI 角色聊天应用市场洞察 - 36Kr",
+   "source": "36Kr",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE80bEtBZkNpbDBseDZZaTJ0d0dtdXpWVlp4UVVISF9hUUVhaW9rS2ZuZ016MEdVQW1FbjVrcldWT2FiemZCQ0RXMGlieWZhVFBX?oc=5",
+   "date": "2026-12-28",
+   "summary": "AI 角色聊天应用内购收入达7.6亿美元，同比增长194%：2026年 AI 陪伴与AI 角色聊天应用市场洞察  36Kr",
+   "body": "AI 角色聊天应用内购收入达7.6亿美元，同比增长194%：2026年 AI 陪伴与AI 角色聊天应用市场洞察  36Kr",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "n3ee3829c16",
+   "category": "行业",
+   "company": "",
+   "title": "OpenAI增长放缓，ChatGPT广告却在加速_国内经济_财经 - 证券之星",
+   "source": "证券之星",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RR2toeDU5UkoweTlZX0VkajN3SVk0OGtsNVhaOHJwTVFJdld3ak5ZUV9PS1ZIMUtDcVN4M3NPaXFKOGtsWFozWG5yenprM1Fqcmg4NjAxbjdleFZwRDV5VQ?oc=5",
+   "date": "2026-12-07",
+   "summary": "OpenAI增长放缓，ChatGPT广告却在加速_国内经济_财经  证券之星",
+   "body": "OpenAI增长放缓，ChatGPT广告却在加速_国内经济_财经  证券之星",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "nc73063e63e",
+   "category": "政策",
+   "company": "",
+   "title": "PlayStation隐私政策允许个人信息用于AI训练说明 - games.gg",
+   "source": "games.gg",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPUWVDT0J4d0cxMzlMMmlPWDd5c2hIbi1zMUlycElOWFNyMmxaV3BNdzUyRGhoLUFjNDdCVnFUOThDWXNqY2xkYkJYN1owWk9UYW9WVkpUX3VtRTA1djZzTmxoMU9rMXREc1Q4LTlJRVRFMDFQM0xUM1FIWldDQWxVU3lYb29zY01WYk9LSmFqNEVqbkNIX3NfRUNtOVBwR0RDNHJ0clhNNU9MUmh3VXBoVEQwbmZndFQ5U29JMVdxWF9GZEN2eG9XSWZ6NjFFOEl0TE1Gb2Q2RlVxT0l3ZlBkLWVobTFPY2pyV2hWaGtXRU9zNnJJdXJ6VnZLcWRqRnZaYndQX29HSTE?oc=5",
+   "date": "2026-12-28",
+   "summary": "PlayStation隐私政策允许个人信息用于AI训练说明  games.gg",
+   "body": "PlayStation隐私政策允许个人信息用于AI训练说明  games.gg",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n73871fcda3",
+   "category": "政策",
+   "company": "",
+   "title": "亚马逊澳洲站AI儿童玩具上架要求：年龄与审核边界 - 全球定制网",
+   "source": "全球定制网",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1jeE9RclUzQkFzcHRYUnU5Z2dQem9idGpZLWw1QnYtY18xSGZCeXRTLURlZXNMTUNVai1DbkxJeUgtNmlybkxEZGlxRVpJUQ?oc=5",
+   "date": "2026-12-28",
+   "summary": "亚马逊澳洲站AI儿童玩具上架要求：年龄与审核边界  全球定制网",
+   "body": "亚马逊澳洲站AI儿童玩具上架要求：年龄与审核边界  全球定制网",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n19dd7b3e64",
+   "category": "政策",
+   "company": "",
+   "title": "TikTok 爆火的 AI 痘痘检测应用 Adermio, 代码证实首次访问即加载追踪像素 - Pasquale Pillitteri",
+   "source": "Pasquale Pillitteri",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSEpVYzFxTk5oeDZvbG4yTmIxRWMyZktDNmoydzhTUk8ydHF1REJMWWYwd21zb1ZnSEp3c0Jwcml4NVJ5QTZDTkVBamZ3bV9lYkxWbXlMV2Z5WmdXS3VfTWhpaXlYeXczQVBBZXpvb2ozbXB1S295WTFvcjVIU3V4UQ?oc=5",
+   "date": "2026-10-11",
+   "summary": "TikTok 爆火的 AI 痘痘检测应用 Adermio, 代码证实首次访问即加载追踪像素  Pasquale Pillitteri",
+   "body": "TikTok 爆火的 AI 痘痘检测应用 Adermio, 代码证实首次访问即加载追踪像素  Pasquale Pillitteri",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "nd313162b46",
+   "category": "政策",
+   "company": "",
+   "title": "谷歌、Meta和亚马逊，谁能靠AI拿到下一笔广告预算？ - QQ News",
+   "source": "QQ News",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LMk9TMkpHemdYalZwdy1UaEtqRHJxVDlPZHg1WDZac001TExtZlMxb0ZuN280b2dRZjg0WFFlOFUyVVZiS25iNnhrQW5rNENvU1hVOEF3?oc=5",
+   "date": "2026-12-22",
+   "summary": "谷歌、Meta和亚马逊，谁能靠AI拿到下一笔广告预算？  QQ News",
+   "body": "谷歌、Meta和亚马逊，谁能靠AI拿到下一笔广告预算？  QQ News",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n619796f0c3",
+   "category": "政策",
+   "company": "",
+   "title": "从搜索词到“对话”的进化……Meta平台公司（Meta）借助AI提高广告单价的秘诀【一图看懂AI投资地图】 - 매일경제",
+   "source": "매일경제",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1jUC1vbmFOT0o5ZWRody0yX1lqcjJ1UGw1cDdlb0ROTkRyUm5welpzMlpWQ3VnT0VlOUdJWWgyVzFLY0pPSldiNnI3TQ?oc=5",
+   "date": "2026-12-28",
+   "summary": "从搜索词到“对话”的进化……Meta平台公司（Meta）借助AI提高广告单价的秘诀【一图看懂AI投资地图】  매일경제",
+   "body": "从搜索词到“对话”的进化……Meta平台公司（Meta）借助AI提高广告单价的秘诀【一图看懂AI投资地图】  매일경제",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "nea6e311d13",
+   "category": "政策",
+   "company": "",
+   "title": "英伟达暴跌，亚马逊、Meta 逆势上涨：AI 牛市开始分家了？｜长桥证券 - Longbridge",
+   "source": "Longbridge",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9fejVqUnpHNnZmYlJEM1NpdTdzaGg0ajdKMnVxdll2SkpNdWx2WXp1OThqSlprcHdYNVRHN3pVYlN6eEhSN1BxVmhrYjJfYTZ1a0dWUk9Qdw?oc=5",
+   "date": "2026-12-23",
+   "summary": "英伟达暴跌，亚马逊、Meta 逆势上涨：AI 牛市开始分家了？｜长桥证券  Longbridge",
+   "body": "英伟达暴跌，亚马逊、Meta 逆势上涨：AI 牛市开始分家了？｜长桥证券  Longbridge",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n524145a00b",
+   "category": "客户",
+   "company": "",
+   "title": "出海独立站如何用好AI？若聚凡星年度大会凝聚行业新共识 - 中宏网",
+   "source": "中宏网",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5LbkNMWHpSMlA2QUUtSzZ6Sk1jMjh1ZW9FVHhmNl9ZN0txNHM3cVdQam1mQ0R1TlUwdy0yTHVIQWFxSlo1MUg1QnFrdWFoT1pQNjJ3cW5SbTBGXzdjUGpZZ1pn?oc=5",
+   "date": "2026-12-28",
+   "summary": "出海独立站如何用好AI？若聚凡星年度大会凝聚行业新共识  中宏网",
+   "body": "出海独立站如何用好AI？若聚凡星年度大会凝聚行业新共识  中宏网",
+   "tags": [
+    "客户",
+    "出海"
+   ]
+  },
+  {
+   "id": "n606c721700",
+   "category": "消费者",
+   "company": "",
+   "title": "深圳城市趋势报告发布：小红书上民间交流火热，共同呈现“未来生活样板间” - 东方财富",
+   "source": "东方财富",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90U05VU1FudTA5V1JGSmJQNEd6MkVZNGxlQjdzUGE4NGxCZnRHTHoxNGUwZ2R4dXFqRXlTdzR3NTlScGpmWElwdTJjb1FGZ2ZET1otdzZORUhrTm5URnNraA?oc=5",
+   "date": "2026-11-17",
+   "summary": "深圳城市趋势报告发布：小红书上民间交流火热，共同呈现“未来生活样板间”  东方财富",
+   "body": "深圳城市趋势报告发布：小红书上民间交流火热，共同呈现“未来生活样板间”  东方财富",
+   "tags": [
+    "消费者"
+   ]
+  },
+  {
+   "id": "n504677b877",
+   "category": "消费者",
+   "company": "",
+   "title": "中国旅游协会、北京大学、抖音三方发布报告：短视频直播助力酒店民宿增收与长效发展 - 新京报",
+   "source": "新京报",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1pUmxNQWROcVoxeHRoXzRNSFdISW40aWxWa3AwUVNqbzV4QjZvaHBwc05tU0Y5dGdiNzRDdDZ0VXlMNXZGSk1IUEdTUzRFaXZNSFhmT3JOMTROSlgwZ3B0R0E2Vy0?oc=5",
+   "date": "2026-11-10",
+   "summary": "中国旅游协会、北京大学、抖音三方发布报告：短视频直播助力酒店民宿增收与长效发展  新京报",
+   "body": "中国旅游协会、北京大学、抖音三方发布报告：短视频直播助力酒店民宿增收与长效发展  新京报",
+   "tags": [
+    "消费者",
+    "直播",
+    "短视频"
+   ]
+  },
   {
    "id": "n87855af2e4",
    "category": "竞品",
@@ -5445,291 +5730,6 @@
    "body": "生成式人工智能可以根据我们的性格定制广告，而且很有说服力  Kellogg Insight",
    "tags": [
     "行业"
-   ]
-  },
-  {
-   "id": "n54f3e9f1ca",
-   "category": "行业",
-   "company": "",
-   "title": "AI抢饭碗2｜广告500蚊有交易 职位无声消逝 业界叹资深才留得低 - 香港01",
-   "source": "香港01",
-   "url": "https://news.google.com/rss/articles/CBMipgNBVV95cUxPT1VJWFE2LTY3WEczOHJSbzhRTzY4ZkNjMWVwMk5DRmo4d0ZhRmhtY196eHIzZG03UzRpWFBPS2NSTWRPZXhkS3pzeVdFVlZaOUxHOGlES3Z2dTM2enRnN1F1ZE05UDg2T19ZbVVkMHhURGxNazFmdktYRUR6UjF0WENXZHMzVGs1bV9RQWJZZ2lMNE8zQ2NVU3lnYUEyaXQyOWRKR0F5SHBheUhZMmFKd0pGakZxcW5vVWZIMU1wTkJlLTZuTkNaak8xWkh0NzMyZEd0ZVRhU21oVHhvVTNsdkM4ZUFaaVVIeVpWV3dkaEhhY3ZKNUdqRGdrTVBKWTNfUzVMQ0xiNEpBZlV1aDVNcmREa1hMSUI4RWVaaDA4SUlJbTF6UHZtN1duck42UDBBeEZNOWpCRU16ZEhQY1dxOUhQZmlvQ1phTlBGYlc0R2cxUDNScWRFX2tSd0hVRVpPTFJjd0J4QnRBVzFVZWJHYi1sNXg1NWtwSUl1aFdGb2JrNEJFX1VDeGFIVDFoWDVwOHo5djNxajhmMmdRWlRxZEdNWGxuQQ?oc=5",
-   "date": "2026-11-27",
-   "summary": "AI抢饭碗2｜广告500蚊有交易 职位无声消逝 业界叹资深才留得低  香港01",
-   "body": "AI抢饭碗2｜广告500蚊有交易 职位无声消逝 业界叹资深才留得低  香港01",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "n557f1f13cf",
-   "category": "政策",
-   "company": "",
-   "title": "TikTok被禁止在Meta美国等七国平台投放广告；谷歌推出Gemini企业级AI代理 | 品牌方舟早报 - 品牌方舟",
-   "source": "品牌方舟",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yX1JKelRJMU1vbEs2SHExdG0xR0JxX0R1bFZ0aEx3UmRUc09pZHlBWEYwdDhwSy1Bci1LUGlxV19kVFpMR29hdHVjUQ?oc=5",
-   "date": "2026-10-10",
-   "summary": "TikTok被禁止在Meta美国等七国平台投放广告；谷歌推出Gemini企业级AI代理 | 品牌方舟早报  品牌方舟",
-   "body": "TikTok被禁止在Meta美国等七国平台投放广告；谷歌推出Gemini企业级AI代理 | 品牌方舟早报  品牌方舟",
-   "tags": [
-    "政策",
-    "投放"
-   ]
-  },
-  {
-   "id": "n51483fd5a2",
-   "category": "政策",
-   "company": "",
-   "title": "TikTok Shop美区跨境POP发布新锐商家加速计划；美客多Q2营收同增50%丨跨境电商周报 - 亿邦动力",
-   "source": "亿邦动力",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1FelBUaUhxLTBVNEZ4ZjZEM2xsZ3pKd2VOT0NnQ2MxVG5rWUNqeXpmNllhVE9NRGRYUWVHMTBuQUJ2SmVDRDNjOHpEb2M3TEZmMzBWTy13?oc=5",
-   "date": "2026-08-09",
-   "summary": "TikTok Shop美区跨境POP发布新锐商家加速计划；美客多Q2营收同增50%丨跨境电商周报  亿邦动力",
-   "body": "TikTok Shop美区跨境POP发布新锐商家加速计划；美客多Q2营收同增50%丨跨境电商周报  亿邦动力",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "n9f8c7d9e5b",
-   "category": "政策",
-   "company": "",
-   "title": "跨境电商必收藏：Meta中国大陆11家官方代理商名单及开户避坑指南 - 凤凰网科技",
-   "source": "凤凰网科技",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBGQVVBQkpHWmV6Mjd2ZWt1MTVoYlgzNnRfTFpyOUdibnJZcmJBTWM0LWRSemptZjM1R2xHMDlGRDEzaHNnUGZJcnRpRko?oc=5",
-   "date": "2026-08-26",
-   "summary": "跨境电商必收藏：Meta中国大陆11家官方代理商名单及开户避坑指南  凤凰网科技",
-   "body": "跨境电商必收藏：Meta中国大陆11家官方代理商名单及开户避坑指南  凤凰网科技",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "nce41717a39",
-   "category": "政策",
-   "company": "",
-   "title": "Meta的AI优势不在模型，在广告——腾讯和字节也在走同一条路 - ThePaper.cn",
-   "source": "ThePaper.cn",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBMeXBwZFZzbGRLVjByaUpoN2RFN285a2wxYXR6UjAzek9UblZiWWF1eDZRdTdXeXVzMjVHNW5WbFJlQjhBbmZaUkxGVW8zUEkteUNFTEFmc0liSzd0MWpiTg?oc=5",
-   "date": "2026-10-16",
-   "summary": "Meta的AI优势不在模型，在广告——腾讯和字节也在走同一条路  ThePaper.cn",
-   "body": "Meta的AI优势不在模型，在广告——腾讯和字节也在走同一条路  ThePaper.cn",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "n9bfd4848e6",
-   "category": "客户",
-   "company": "",
-   "title": "Manus AI 完成一轮融资；珀莱雅发布2024年年度报告 | 品牌方舟早报 - 品牌方舟BrandArk",
-   "source": "品牌方舟BrandArk",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Band2M2pELUtDV0xwbU90ZzVNQ3BfQmJsVFZ3NjFiclBuTHdqbmwtMi14SWRNYXRNVVVfUEs3cDJZMmpCMW55M2lKQQ?oc=5",
-   "date": "2025-04-27",
-   "summary": "Manus AI 完成一轮融资；珀莱雅发布2024年年度报告 | 品牌方舟早报  品牌方舟BrandArk",
-   "body": "Manus AI 完成一轮融资；珀莱雅发布2024年年度报告 | 品牌方舟早报  品牌方舟BrandArk",
-   "tags": [
-    "客户",
-    "融资"
-   ]
-  },
-  {
-   "id": "nb34b4aba5e",
-   "category": "客户",
-   "company": "",
-   "title": "“容貌歧视”+“反科学” AI短剧病态带货-南都数字报 - 奥一网",
-   "source": "奥一网",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9zQXhLOFR5NXd0emRVLVpGTm9sc2JnV3ZKc012WUxtUFMwZnpYdFgyT05EUlNKNTVZYjNwQnVPa2ttd1o1NTJLRDRvbTZuYl8tQUF1d3JqdDh3VmlUcU1iMmF4Rk9uV0VoWVhCendyTmFxYUQz?oc=5",
-   "date": "2026-07-10",
-   "summary": "“容貌歧视”+“反科学” AI短剧病态带货-南都数字报  奥一网",
-   "body": "“容貌歧视”+“反科学” AI短剧病态带货-南都数字报  奥一网",
-   "tags": [
-    "客户"
-   ]
-  },
-  {
-   "id": "nb57da5318f",
-   "category": "客户",
-   "company": "",
-   "title": "2026第十四届TopDigital创新营销奖【年度机构奖】获奖名单 - Jiemian.com",
-   "source": "Jiemian.com",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtUEtHZWV5M056czdfRkZPMktXeWR5UFhhZndfWWpuTHkwRTM4SzR2SDhtNFh4N2xIRnYtYTBiRlRIT240SmItM0NLbk5GQjdWZ2NaNll3?oc=5",
-   "date": "2026-08-17",
-   "summary": "2026第十四届TopDigital创新营销奖【年度机构奖】获奖名单  Jiemian.com",
-   "body": "2026第十四届TopDigital创新营销奖【年度机构奖】获奖名单  Jiemian.com",
-   "tags": [
-    "客户"
-   ]
-  },
-  {
-   "id": "nae8f4a94a1",
-   "category": "客户",
-   "company": "",
-   "title": "卖家精灵亮相BrandTech 2026全球品牌创新峰会，以数据与AI助力品牌全球化增长 - 新浪财经",
-   "source": "新浪财经",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPLVBIai1Ra0hDYVVKdkM4QUstZ2J1MmQ2SF9XT29meGtzZEttOF9MeGRfQmdNWUpxRVFlY1hyZzlXblhET28wY0FjSnloMC1jVUpNWXZzcjhkY2FfNS0tcDJoZk1YSnIyUW5uLTNPNXVKcDZDb0NYU0FXMVIxNlE5U0JMeklnOHFlMEx3Q1RFTGFHdw?oc=5",
-   "date": "2026-11-24",
-   "summary": "卖家精灵亮相BrandTech 2026全球品牌创新峰会，以数据与AI助力品牌全球化增长  新浪财经",
-   "body": "卖家精灵亮相BrandTech 2026全球品牌创新峰会，以数据与AI助力品牌全球化增长  新浪财经",
-   "tags": [
-    "客户"
-   ]
-  },
-  {
-   "id": "ndeeb848e68",
-   "category": "客户",
-   "company": "",
-   "title": "从「借船出海」到「造船出海」，DTC品牌如何拿回全球增长的主权？｜超级会氪厅 - 36Kr",
-   "source": "36Kr",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1LRXIzVnhNMjY1ckg3Y18zUm43YjhfY29rU0tHbTBzTnRNZVdvS04xeEdvNS1kUm02S1JtUmxRa2lFdVpwVXVHVjItQnVwdw?oc=5",
-   "date": "2026-11-18",
-   "summary": "从「借船出海」到「造船出海」，DTC品牌如何拿回全球增长的主权？｜超级会氪厅  36Kr",
-   "body": "从「借船出海」到「造船出海」，DTC品牌如何拿回全球增长的主权？｜超级会氪厅  36Kr",
-   "tags": [
-    "客户",
-    "出海"
-   ]
-  },
-  {
-   "id": "ndaf057cbd1",
-   "category": "客户",
-   "company": "",
-   "title": "聚力家具家居跨境出海，共探品牌DTC破局之路 - 雨果跨境",
-   "source": "雨果跨境",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5Pa3prYThmTEtZZWZzbW50eGJGcTdWN2g0OUM0SzdiOEs2WTJaWjQ3emx3ZUxsdk1INjJNamJLcU4tVkZqUW9xNy1lTGQ?oc=5",
-   "date": "2026-11-02",
-   "summary": "聚力家具家居跨境出海，共探品牌DTC破局之路  雨果跨境",
-   "body": "聚力家具家居跨境出海，共探品牌DTC破局之路  雨果跨境",
-   "tags": [
-    "客户",
-    "出海"
-   ]
-  },
-  {
-   "id": "n5987253e16",
-   "category": "消费者",
-   "company": "",
-   "title": "飞猪、小红书“五一”出行趋势：7成用户基于兴趣选目的地，体验型商品增速超大盘 - 环球旅讯",
-   "source": "环球旅讯",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9lVEprdXNJLVJYbU1wQ21kUWw0SjFnb09TczhhSWlQZDlBUEdDQkV0OGF2SWFKb1ZZaWlyNXUyZVBHeG1tVWJfOHUxYlFBYld5b3c?oc=5",
-   "date": "2026-05-06",
-   "summary": "飞猪、小红书“五一”出行趋势：7成用户基于兴趣选目的地，体验型商品增速超大盘  环球旅讯",
-   "body": "飞猪、小红书“五一”出行趋势：7成用户基于兴趣选目的地，体验型商品增速超大盘  环球旅讯",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "n92fbf4daa5",
-   "category": "消费者",
-   "company": "",
-   "title": "月活破4亿、时长同比增长43% 小红书加码中长视频赛道 - 财联社",
-   "source": "财联社",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4xZDFiVFVPS19Kdi1sRXc3cUlBWG9WSmp3S3hVRzNYS09qQ0l5dTIyWXVMNnB6RWFSVVkyMmFtNU1lekFPSWlhdw?oc=5",
-   "date": "2026-05-27",
-   "summary": "月活破4亿、时长同比增长43% 小红书加码中长视频赛道  财联社",
-   "body": "月活破4亿、时长同比增长43% 小红书加码中长视频赛道  财联社",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "n27adbf8845",
-   "category": "竞品",
-   "company": "",
-   "title": "强强联合！Tec-Do钛动科技战略投资跨拒通SecureGo - 游戏陀螺",
-   "source": "游戏陀螺",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9HeDU0T24wYWI4NzFGazRGRzlHdnlsU0FMdjY5NFVHWExCWFFaOUJEdW5NY2FOWWY4ekFvckFhUVFNcG9jMDY2cXluR0xXVzFf?oc=5",
-   "date": "2026-11-25",
-   "summary": "强强联合！Tec-Do钛动科技战略投资跨拒通SecureGo  游戏陀螺",
-   "body": "强强联合！Tec-Do钛动科技战略投资跨拒通SecureGo  游戏陀螺",
-   "tags": [
-    "竞品"
-   ]
-  },
-  {
-   "id": "nfb0530feb3",
-   "category": "竞品",
-   "company": "",
-   "title": "筷子科技推出AI“KP钱包”，打通全链路视频商业AI能力 - 搜狐网",
-   "source": "搜狐网",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOFplRXl5RF94akEwdWMzTFFwMlZGNWVRSHRkZXd6RkNPUzdTbG8xY1EzRGhLNHg4TWFydnBEdXQ3TDJXb1EyUF9PWVhTUXRJdDQ5MlhzNmZuTUlzT1Q2RVZVc0hGSnNJZnYyN2JGVGpjajRNQ092S3hTMWRvNkxiWnk0QVRkUnk3V0RDdA?oc=5",
-   "date": "2026-09-02",
-   "summary": "筷子科技推出AI“KP钱包”，打通全链路视频商业AI能力  搜狐网",
-   "body": "筷子科技推出AI“KP钱包”，打通全链路视频商业AI能力  搜狐网",
-   "tags": [
-    "竞品"
-   ]
-  },
-  {
-   "id": "ndf88b2e099",
-   "category": "行业",
-   "company": "",
-   "title": "2026年汽车行业社交营销实战与趋势报告 - 电子工程专辑",
-   "source": "电子工程专辑",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1hNkt0dElPbUNlOEN0Wi1Qc2ludHhPakp5LU5qSHBUZmI2WFlHZ2l3cURBTEJyUTRaLWJuaTZCOU1aYzVLSE15MWpsWV9jeC11MDhV?oc=5",
-   "date": "2026-05-31",
-   "summary": "2026年汽车行业社交营销实战与趋势报告  电子工程专辑",
-   "body": "2026年汽车行业社交营销实战与趋势报告  电子工程专辑",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "n52344f9acb",
-   "category": "行业",
-   "company": "",
-   "title": "1.5万字！2026年45个【AI+营销】主流产品全貌 - https://www.itopmarketing.com/",
-   "source": "https://www.itopmarketing.com/",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBjSWpRWi1iaFZwd0FVelJkMWtvZkQwdkFIQTc0VE9BT2tKeGRmVVA2XzhqUkU1RnpkV2NiZ0ZnLVVucXROV25zWkhCWTBYLWoz?oc=5",
-   "date": "2026-02-12",
-   "summary": "1.5万字！2026年45个【AI+营销】主流产品全貌  https://www.itopmarketing.com/",
-   "body": "1.5万字！2026年45个【AI+营销】主流产品全貌  https://www.itopmarketing.com/",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "na035376674",
-   "category": "政策",
-   "company": "",
-   "title": "TikTok 目前在全球有超 4 万名审核员 - 新浪财经",
-   "source": "新浪财经",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1NUEd0YU5WcTd1SV9iNXh2U185OUNSRnZVTjJzRERrMk9ZOVJBUUwtM3pTRGt1STJxU1FzLXlPMUZTQk5jVEFUa3FGd09BVzI0ZEg5aDE2QnpUbUcwM2tzUk9jLTY3VlYtMVF4YUgtWF93ajdGaV9CbDg5ZmlmZjA?oc=5",
-   "date": "2024-08-08",
-   "summary": "TikTok 目前在全球有超 4 万名审核员  新浪财经",
-   "body": "TikTok 目前在全球有超 4 万名审核员  新浪财经",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "n8203f3110b",
-   "category": "政策",
-   "company": "",
-   "title": "美股讯号 | 亚马逊与Meta洽谈AI购物合作，广告收入成焦点 ｜#美股资讯# #亚马逊# #行业竞争# - Sohu",
-   "source": "Sohu",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObDV4T3V2TlBZRzJPdTJsdmJmNGE5ejVuTVlQVzY0NFV0ZlVRZG9uVGJOdFlLaWFCR05NQWNWNXRpVUpxeW1ORldhalBPM3lfOGJuTVh4U1l6T052eUlwN3U2bjluZC10QzNGSDZwZ19QeGlsMTBaUFBuWmd2bWhVQWNESTN5TGttakxiRA?oc=5",
-   "date": "2026-11-25",
-   "summary": "美股讯号 | 亚马逊与Meta洽谈AI购物合作，广告收入成焦点 ｜#美股资讯# #亚马逊# #行业竞争#  Sohu",
-   "body": "美股讯号 | 亚马逊与Meta洽谈AI购物合作，广告收入成焦点 ｜#美股资讯# #亚马逊# #行业竞争#  Sohu",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "n3ce7b5fe77",
-   "category": "政策",
-   "company": "",
-   "title": "谷歌又出新招，AI搜索接入消费记录，连你花了多少钱都知道 - 36Kr",
-   "source": "36Kr",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE95d01mRUo2b0UyRVNNSU5USFRQMUZvckhGNjB2LW5EZEd2Nk5namw3WkttY0xoTlVvbVZFMl92X05QY3IyUlZ0Z3ZoSlJCQQ?oc=5",
-   "date": "2026-11-23",
-   "summary": "谷歌又出新招，AI搜索接入消费记录，连你花了多少钱都知道  36Kr",
-   "body": "谷歌又出新招，AI搜索接入消费记录，连你花了多少钱都知道  36Kr",
-   "tags": [
-    "政策",
-    "AI搜索"
    ]
   }
  ]
