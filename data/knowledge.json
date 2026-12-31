@@ -1,10 +1,223 @@
 {
  "meta": {
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "origin": "ingest.py · Google News RSS",
-  "note": "新增 14 条，合计 400 条"
+  "note": "新增 15 条，合计 400 条"
  },
  "items": [
+  {
+   "id": "ne9bf160a2a",
+   "category": "竞品",
+   "company": "",
+   "title": "钛动科技\"年度职得去雇主\" 同批上榜企业含阿里巴巴、腾讯 - 驱动之家",
+   "source": "驱动之家",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5iZGJSZDNIRGRLQTNpbm1OTVJpTHc2OHJQbUVGSTBGZno5WThmOHJEdzRjX2RnZG5HUkVUY0ZmV3FBLXgxdWJNd016clhkRG5CR0txRDE0WHY?oc=5",
+   "date": "2026-12-30",
+   "summary": "钛动科技\"年度职得去雇主\" 同批上榜企业含阿里巴巴、腾讯  驱动之家",
+   "body": "钛动科技\"年度职得去雇主\" 同批上榜企业含阿里巴巴、腾讯  驱动之家",
+   "tags": [
+    "竞品"
+   ]
+  },
+  {
+   "id": "n3b052f13d2",
+   "category": "竞品",
+   "company": "",
+   "title": "不是卖一套软件，而是建一套体系：雄图智能完成200万天使轮，用AI营销闭环服务中小企业 - 36Kr",
+   "source": "36Kr",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1nTUlMMmxYZGhSeGNYREZaMjhyM0hoMGhSRlZtaTloSW9HaWJqSk55SkZ5eExndUk3ejdTek9FbXoyLXhIZjdEUnI1Y0ZxUQ?oc=5",
+   "date": "2026-09-19",
+   "summary": "不是卖一套软件，而是建一套体系：雄图智能完成200万天使轮，用AI营销闭环服务中小企业  36Kr",
+   "body": "不是卖一套软件，而是建一套体系：雄图智能完成200万天使轮，用AI营销闭环服务中小企业  36Kr",
+   "tags": [
+    "竞品"
+   ]
+  },
+  {
+   "id": "nef19b91bce",
+   "category": "行业",
+   "company": "",
+   "title": "AIGC重构营销全链路 10家AI营销产业链企业成长盈利深度盘点 - 微博",
+   "source": "微博",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBqLTM4MDB5THpFeC00QXBfSmdFTEx2RGlGN1lKUlNOYXlpYVJJaXE1Ry1Qc1pDdEhjOHZtUVllang4eVpia3h0QldzTnZxWFV5cFFFY2d3?oc=5",
+   "date": "2026-12-30",
+   "summary": "AIGC重构营销全链路 10家AI营销产业链企业成长盈利深度盘点  微博",
+   "body": "AIGC重构营销全链路 10家AI营销产业链企业成长盈利深度盘点  微博",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "n685f7f7f51",
+   "category": "行业",
+   "company": "",
+   "title": "实时竞价广告：技术演进、核心机制与未来趋势 - Baidu AI Cloud",
+   "source": "Baidu AI Cloud",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ncXc4Wl9BZElFSUhiX1BkYlNmSlpXREdMWVR5bjZJTWZ1dnN1a29YMlVNOUYzNXVBTFpBTjlUUXppWTdVb3Q4XzRZVUlIanFNR3JUaE1SSzQ3akk?oc=5",
+   "date": "2026-10-11",
+   "summary": "实时竞价广告：技术演进、核心机制与未来趋势  Baidu AI Cloud",
+   "body": "实时竞价广告：技术演进、核心机制与未来趋势  Baidu AI Cloud",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "ne2a982bdd5",
+   "category": "行业",
+   "company": "",
+   "title": "AI角色聊天应用内购收入达7.6亿美元，同比增长194%：2026年AI陪伴与AI角色聊天应用市场洞察 - 白鲸出海",
+   "source": "白鲸出海",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9QRVM3d1dnaFhHcmZkSDI2c2ZRaExkdkdPbmZIQU15RFVVUDBXSTI1NTZRb0drNy16RlFpN285VXpQWlNwS2Raa2lYRE8?oc=5",
+   "date": "2026-12-29",
+   "summary": "AI角色聊天应用内购收入达7.6亿美元，同比增长194%：2026年AI陪伴与AI角色聊天应用市场洞察  白鲸出海",
+   "body": "AI角色聊天应用内购收入达7.6亿美元，同比增长194%：2026年AI陪伴与AI角色聊天应用市场洞察  白鲸出海",
+   "tags": [
+    "行业",
+    "出海"
+   ]
+  },
+  {
+   "id": "n7798ccd039",
+   "category": "政策",
+   "company": "",
+   "title": "2026中国跨境电商行业蓝皮书在深圳首发 - 旅日侨网",
+   "source": "旅日侨网",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdDhsZ2RETXVwaWU0RjFhNzlOSU9IaGZ5dS1DVlNYUE54TW14SWw4SVV5SlJTa3VJOEZCc3lmd0xzZVpTMkFPZlVjOE1PZ2htMktVZkhwU25VMUdQZ2xQYVlmalF4NzdPaVc1ZjlZRW1WLTZkVWVwQXhwMzJ2eDdTQ1RuZlB6YVFJOUE?oc=5",
+   "date": "2026-12-30",
+   "summary": "2026中国跨境电商行业蓝皮书在深圳首发  旅日侨网",
+   "body": "2026中国跨境电商行业蓝皮书在深圳首发  旅日侨网",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n52a2fd04eb",
+   "category": "政策",
+   "company": "",
+   "title": "2027年TikTok代理商怎么选？中国大陆主流服务商及合作资质盘点 - 中华网",
+   "source": "中华网",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5mUmtkbTlCX1VfUlI2NzhUc29nVnU4Sm5kclVMM0NmdnRzdTI3OVFDclV0THR1ZFU3UlFPSUJVbldobE9xcl9XcmgzOFQ2UnhxaDB0Q1dkYmwyMmFxcHBJcjV4dl9ZaXlBXzhLSGZB?oc=5",
+   "date": "2026-12-30",
+   "summary": "2027年TikTok代理商怎么选？中国大陆主流服务商及合作资质盘点  中华网",
+   "body": "2027年TikTok代理商怎么选？中国大陆主流服务商及合作资质盘点  中华网",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n242a8050de",
+   "category": "政策",
+   "company": "",
+   "title": "AI重塑广告市场效果对比：Meta广告收入增长26% 谷歌搜索业务承压 - 东方财富",
+   "source": "东方财富",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Oc0doSXM0X1U1ZnFaS3E3Y0I3NDc1NEJhd1JXbXdudnd0TE0tckpudjd3dEdDbmt6Y3FIakxNYi12Wm00dzJvREM3TGNnUmxOTnFXanVsZzNxSjBmZFdkZzYxWQ?oc=5",
+   "date": "2026-12-30",
+   "summary": "AI重塑广告市场效果对比：Meta广告收入增长26% 谷歌搜索业务承压  东方财富",
+   "body": "AI重塑广告市场效果对比：Meta广告收入增长26% 谷歌搜索业务承压  东方财富",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n41e76e70d6",
+   "category": "政策",
+   "company": "",
+   "title": "Meta AI广告工具自动读取商家网站折扣信息或绕开人工控制- 跨境电商 - 亿邦动力网",
+   "source": "亿邦动力网",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9NVnZscDBNc3N0Sm5QMHVkU0Fob1RPckdSZ2hQMkJwNURLeU93dXljLVFOY19jM296THg5UkQ3YmxQVmNCU2FJc0hOLTh6c2dPSHJPR0R3?oc=5",
+   "date": "2026-12-30",
+   "summary": "Meta AI广告工具自动读取商家网站折扣信息或绕开人工控制- 跨境电商  亿邦动力网",
+   "body": "Meta AI广告工具自动读取商家网站折扣信息或绕开人工控制- 跨境电商  亿邦动力网",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n0ae9ad275a",
+   "category": "政策",
+   "company": "",
+   "title": "GOOGL vs META：同样靠广告赚大钱，为何我现在反而更偏向Alphabet？ - Moomoo",
+   "source": "Moomoo",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMWFoUjBhaVdlNFZsOEx2VjZSY0ZSMG5adHRtVGZHY091elZMVUNvTE1IVDJwYU1jQ1B5SmJiMTkxclVwaGR0eW9NSG82UTltMXlsWjcyVkdRRXNnOHdIV1g4Snhoc0tzVnpTWTBpRmhnUE0wNmhrSElpbUNWX2sybTM3YklQLS0tR01iZE1CWUxFc1EtWm81U2w4cUY0UDVobURtUC04cTdKa1VYVHZoSg?oc=5",
+   "date": "2026-08-09",
+   "summary": "GOOGL vs META：同样靠广告赚大钱，为何我现在反而更偏向Alphabet？  Moomoo",
+   "body": "GOOGL vs META：同样靠广告赚大钱，为何我现在反而更偏向Alphabet？  Moomoo",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "ndc62a3af90",
+   "category": "客户",
+   "company": "",
+   "title": "GTC2026 全球流量大会（上海）火热招商中：11月，把出海生意聊透 - 霞光社",
+   "source": "霞光社",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE42WldCeVFPTVZmZWgwY0lXMlRaVmhGMGpTYXFjRHFIS1ZUWUxLWXc4RERsZmZyNThfQzBtVTY1cjVIYnY0?oc=5",
+   "date": "2026-10-14",
+   "summary": "GTC2026 全球流量大会（上海）火热招商中：11月，把出海生意聊透  霞光社",
+   "body": "GTC2026 全球流量大会（上海）火热招商中：11月，把出海生意聊透  霞光社",
+   "tags": [
+    "客户",
+    "出海"
+   ]
+  },
+  {
+   "id": "nb1678361ab",
+   "category": "消费者",
+   "company": "",
+   "title": "小红书双11报告解读：消费趋势变化中，商家有哪些新机会？ - 亿邦动力网",
+   "source": "亿邦动力网",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBZdkE4NW9fOWpPUGdndkZDZFNlWTlWdTdtM2d3YmFVai1XS3R0YTltbUd2VlNEalIyY05KS1FFTVNzcTlZOGpHRFFVQ2F5dnVFdW5WSHBB?oc=5",
+   "date": "2026-11-27",
+   "summary": "小红书双11报告解读：消费趋势变化中，商家有哪些新机会？  亿邦动力网",
+   "body": "小红书双11报告解读：消费趋势变化中，商家有哪些新机会？  亿邦动力网",
+   "tags": [
+    "消费者"
+   ]
+  },
+  {
+   "id": "n4682522d09",
+   "category": "消费者",
+   "company": "",
+   "title": "《抖音2026文旅消费趋势报告》来了！ - 搜狐网",
+   "source": "搜狐网",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9pYzdtUU9XY3M3T0NqQzBQUWNVMUdtZ1h1OGh1NWtrUG8zcG80VlZTODBNTlhuYkc5RGNVNUI4d3hHUWRrd2dURV8xek02dTVvcFFj?oc=5",
+   "date": "2026-09-14",
+   "summary": "《抖音2026文旅消费趋势报告》来了！  搜狐网",
+   "body": "《抖音2026文旅消费趋势报告》来了！  搜狐网",
+   "tags": [
+    "消费者"
+   ]
+  },
+  {
+   "id": "n447cda791c",
+   "category": "消费者",
+   "company": "",
+   "title": "抖音生活服务快餐小吃行业峰会：解锁餐饮消费新活力 - 经济参考报",
+   "source": "经济参考报",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ1NuLUt4VTVsTjFQZUVha05KM3hjVDZZcDItdHhmX3Z4MktSSjlmcGRHQzhGSTlJejl2THpPVzdvZlZwdEhOM2tDZjlzT3VLS3dENElBMlc1WERJdDhtSFFHTlNYV2JTc1QwajN2cWFiVHRlNnBWQUc0cXM1aGpibw?oc=5",
+   "date": "2026-09-04",
+   "summary": "抖音生活服务快餐小吃行业峰会：解锁餐饮消费新活力  经济参考报",
+   "body": "抖音生活服务快餐小吃行业峰会：解锁餐饮消费新活力  经济参考报",
+   "tags": [
+    "消费者"
+   ]
+  },
+  {
+   "id": "nbe157479d4",
+   "category": "消费者",
+   "company": "",
+   "title": "不只种草，更能履约，抖音生活服务做实本地生意全链路 - 风闻",
+   "source": "风闻",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MR0FFbDhMOXN3M09SYXh4eFBvM1YyS1JjNl90NG13V0lIU2Z4UWdYYjllTmJ0QlZwQnY0VVE4am82aGlSUk1VMUlHSWNLNHBFT1pZTDRFNDRBS3c?oc=5",
+   "date": "2026-04-21",
+   "summary": "不只种草，更能履约，抖音生活服务做实本地生意全链路  风闻",
+   "body": "不只种草，更能履约，抖音生活服务做实本地生意全链路  风闻",
+   "tags": [
+    "消费者",
+    "种草"
+   ]
+  },
   {
    "id": "nfb0530feb3",
    "category": "竞品",
@@ -5523,220 +5736,6 @@
    "body": "当AI走进满洲里国门学校，珀莱雅公益开启边疆教育新探索  腾讯新闻",
    "tags": [
     "客户"
-   ]
-  },
-  {
-   "id": "n9473757506",
-   "category": "客户",
-   "company": "",
-   "title": "科技向新，为美前行——珀莱雅2026创新科技大会（PSTC 2026）在沪启幕 - 凤凰网",
-   "source": "凤凰网",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE4wSlI4d2hvVDdUT3dqQjk5NWhMSWhrWEw5RlJRS2tsSTV4UDMyUkRmeHNUa2pFN2RXZDd5dnlPcFZLcEFHYXh6dQ?oc=5",
-   "date": "2026-08-28",
-   "summary": "科技向新，为美前行——珀莱雅2026创新科技大会（PSTC 2026）在沪启幕  凤凰网",
-   "body": "科技向新，为美前行——珀莱雅2026创新科技大会（PSTC 2026）在沪启幕  凤凰网",
-   "tags": [
-    "客户"
-   ]
-  },
-  {
-   "id": "n337f4c8bec",
-   "category": "客户",
-   "company": "",
-   "title": "AI越高效，审美越重要 - ThePaper.cn",
-   "source": "ThePaper.cn",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zU2dfcUJ0V0pzMTZhVmpoUEx2aTVtZ24xVXlhNlR0TEdtM3hwN25XTkRGcm5ieUZQYnBpS3UzMUZCamttb2dxWUJtM0duNjJoVXZjcHZla3oxRkx6R1ozSg?oc=5",
-   "date": "2026-06-23",
-   "summary": "AI越高效，审美越重要  ThePaper.cn",
-   "body": "AI越高效，审美越重要  ThePaper.cn",
-   "tags": [
-    "客户"
-   ]
-  },
-  {
-   "id": "nc528051a5a",
-   "category": "客户",
-   "company": "",
-   "title": "DTC风向已变！2025年出海的9个流量破圈技巧 - 品牌方舟BrandArk",
-   "source": "品牌方舟BrandArk",
-   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9YNlhDY0RraDlrZzZjNHY2Y3lOTjd0VmZDLUdTeUZ3WDJIRC1SVjZHeUJpWm15bXFhVld0d1JaS0pWcF9iZ19DTTN0UQ?oc=5",
-   "date": "2025-07-18",
-   "summary": "DTC风向已变！2025年出海的9个流量破圈技巧  品牌方舟BrandArk",
-   "body": "DTC风向已变！2025年出海的9个流量破圈技巧  品牌方舟BrandArk",
-   "tags": [
-    "客户",
-    "出海"
-   ]
-  },
-  {
-   "id": "n05fae5fd1c",
-   "category": "消费者",
-   "company": "",
-   "title": "来鼓AI:《2026小红书母婴行业全链路营销增长白皮书》 - 发现报告",
-   "source": "发现报告",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE84eDlJYWN1NVBrWDlLWGVVRk1PTGRwaGhjSmlLX1dQcThZY2drS2YzeWNGUU9JcTdfcm9kSVE2UlNCd3JPRnA4U2lMTko4dmlt?oc=5",
-   "date": "2026-11-26",
-   "summary": "来鼓AI:《2026小红书母婴行业全链路营销增长白皮书》  发现报告",
-   "body": "来鼓AI:《2026小红书母婴行业全链路营销增长白皮书》  发现报告",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "nda4e06a529",
-   "category": "竞品",
-   "company": "",
-   "title": "钛动科技与腾讯云达成战略合作- 中国日报网 - China Daily",
-   "source": "China Daily",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWU2NpUkJWdjVZX3dlamZPVUg0NGVZbWVQdUZZQ3B0ZzhUWVFGT3BBSkxwRWMwczJhVE5leTlLWlBqeGlVMl90ajVma2FEYnFMbjNFekV2QkRQQnpBQW9zWURmOHZJOVdHNVI3T1hYNWo0RnItTS13SGdzemU?oc=5",
-   "date": "2026-11-27",
-   "summary": "钛动科技与腾讯云达成战略合作- 中国日报网  China Daily",
-   "body": "钛动科技与腾讯云达成战略合作- 中国日报网  China Daily",
-   "tags": [
-    "竞品"
-   ]
-  },
-  {
-   "id": "nd094801be7",
-   "category": "竞品",
-   "company": "",
-   "title": "钛动科技与腾讯云达成战略合作 围绕智能体基础设施、模型训练与数据链路深化合作 - 驱动之家",
-   "source": "驱动之家",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HQ0N6Q1lNUU40TUM2RmppNUQxQnAwUzN5Q2owajRjbTNGZS1IYUQ5OTItT2RQUFdWVkpQbkh6RktqR3R0LVVjTjBtdUJoVTdrVkhhM3o2Nnk?oc=5",
-   "date": "2026-11-27",
-   "summary": "钛动科技与腾讯云达成战略合作 围绕智能体基础设施、模型训练与数据链路深化合作  驱动之家",
-   "body": "钛动科技与腾讯云达成战略合作 围绕智能体基础设施、模型训练与数据链路深化合作  驱动之家",
-   "tags": [
-    "竞品"
-   ]
-  },
-  {
-   "id": "n0f55d6c942",
-   "category": "竞品",
-   "company": "",
-   "title": "钛动科技与腾讯云签署战略合作协议，共推AI营销大模型与云算力深度融合 - 新浪财经",
-   "source": "新浪财经",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YU0I1RmVNSkpsOGNLMmd6VXFuMFlMaTFPT1d6WVVVdUtsWF8yMXJzeVBZSU5JTlFTZm5aOEcyMVluS0RwNUNLdDNNWDNNREY3eWxqSnJBdFJHazVDdzB3RUNZNTN2bV90eFliOFE2Wl9BTEx3R1ZuemZ0THV0Y1k?oc=5",
-   "date": "2026-11-27",
-   "summary": "钛动科技与腾讯云签署战略合作协议，共推AI营销大模型与云算力深度融合  新浪财经",
-   "body": "钛动科技与腾讯云签署战略合作协议，共推AI营销大模型与云算力深度融合  新浪财经",
-   "tags": [
-    "竞品",
-    "大模型"
-   ]
-  },
-  {
-   "id": "n2bf30f3745",
-   "category": "竞品",
-   "company": "",
-   "title": "中国腾讯云与钛动科技签署AI营销战略合作协议 - 维度网",
-   "source": "维度网",
-   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5qTEtCSzI0Ul9ldHlRLV93Q2xvdGFYbC1Kd0ZhMXhMR2xpOU55alhURlV2M29CQkZCV1lVV25VanJFLXIta24tUjNrdVI3czNWSFB3emJSTm4?oc=5",
-   "date": "2026-11-27",
-   "summary": "中国腾讯云与钛动科技签署AI营销战略合作协议  维度网",
-   "body": "中国腾讯云与钛动科技签署AI营销战略合作协议  维度网",
-   "tags": [
-    "竞品"
-   ]
-  },
-  {
-   "id": "n060922e956",
-   "category": "行业",
-   "company": "",
-   "title": "《GEO AI营销行业报告2025》精要版（解读一） - 雪球",
-   "source": "雪球",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5qMklyZjFfV2ZyUTRoWVl3VUhUcFFWSVVObHkzVy1xNjdoOGpWNzFIUVZyVlJoR3c2WEFibUMxN2R6Mm9JN012QWtCRjNDUl9K?oc=5",
-   "date": "2025-12-04",
-   "summary": "《GEO AI营销行业报告2025》精要版（解读一）  雪球",
-   "body": "《GEO AI营销行业报告2025》精要版（解读一）  雪球",
-   "tags": [
-    "行业",
-    "GEO"
-   ]
-  },
-  {
-   "id": "n7adfb372c2",
-   "category": "行业",
-   "company": "",
-   "title": "AI广告信任危机：从生成链路到合规披露的工程化治理 - CSDN",
-   "source": "CSDN",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRZlBNdjlnMVNJUnUyVUVJQjZFdzBVcUNWdmxPUGNydEFFUGx3Q1FyNHBmbUw2Mk1Fd0JpS0pNTFZhOWhhUHJaNEZ0QjZOdkM0SEhNeTJidEJGM0ZwTTZr?oc=5",
-   "date": "2026-11-27",
-   "summary": "AI广告信任危机：从生成链路到合规披露的工程化治理  CSDN",
-   "body": "AI广告信任危机：从生成链路到合规披露的工程化治理  CSDN",
-   "tags": [
-    "行业",
-    "合规"
-   ]
-  },
-  {
-   "id": "n0d314f893c",
-   "category": "政策",
-   "company": "",
-   "title": "双11大促收官！TikTok Shop与速卖通再创历史新高，亚马逊黑五首日爆冷？ - 全球定制网",
-   "source": "全球定制网",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9NTTYzV3VaMXNlZFRKbTZ3VWxXcnNaWTRkcFdRZXJMaTVWaWdONkd0SWpHUVNRaGhURGI4X1JBQzM0ZTFhSjVDVXBTQ3hEdw?oc=5",
-   "date": "2026-11-27",
-   "summary": "双11大促收官！TikTok Shop与速卖通再创历史新高，亚马逊黑五首日爆冷？  全球定制网",
-   "body": "双11大促收官！TikTok Shop与速卖通再创历史新高，亚马逊黑五首日爆冷？  全球定制网",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "n3cb57e63cc",
-   "category": "政策",
-   "company": "",
-   "title": "【券商聚焦】华鑫证券：Meta（META）广告量价齐升 建议关注AI与智能体进展 - 凤凰网",
-   "source": "凤凰网",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5HbXZ0d2tPUzZTMllUWHVIRktpTHEyVFFVR0wtc21Rc0ViVmY4QV9XWnVYMEpTbHdnOWUwYWMxVXQ2WjdUaGR4aGZpeV8?oc=5",
-   "date": "2026-11-25",
-   "summary": "【券商聚焦】华鑫证券：Meta（META）广告量价齐升 建议关注AI与智能体进展  凤凰网",
-   "body": "【券商聚焦】华鑫证券：Meta（META）广告量价齐升 建议关注AI与智能体进展  凤凰网",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "n46e9188a7b",
-   "category": "政策",
-   "company": "",
-   "title": "Muse无广告反哺广告 Meta智能体订单份额达51% - 亿邦动力",
-   "source": "亿邦动力",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBhSVlJR2lrY2QtWUVNWHFqWURYNDkzNFV2anNTUzRuVUZiczUyYm1VOUY3RnVvM2NtdEt0ejRENVFQVFVwSkE?oc=5",
-   "date": "2026-11-26",
-   "summary": "Muse无广告反哺广告 Meta智能体订单份额达51%  亿邦动力",
-   "body": "Muse无广告反哺广告 Meta智能体订单份额达51%  亿邦动力",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "n2049f66d15",
-   "category": "政策",
-   "company": "",
-   "title": "AI重塑广告市场效果对比：Meta广告收入增长26% 谷歌搜索业务承压 - 财联社",
-   "source": "财联社",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1ILXdiQV9ZbXh5QTFWc2dSMm5hQ2hROUxRZmgyQkE3ZWxWQklxRk0weFJwb3B6R0hQNldiYlg4djBnVlozRktPUA?oc=5",
-   "date": "2026-11-02",
-   "summary": "AI重塑广告市场效果对比：Meta广告收入增长26% 谷歌搜索业务承压  财联社",
-   "body": "AI重塑广告市场效果对比：Meta广告收入增长26% 谷歌搜索业务承压  财联社",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "n6a7546ca29",
-   "category": "政策",
-   "company": "",
-   "title": "Google 确认例外，Gmail 和 Google 相册数据可用于个性化广告 - Pasquale Pillitteri",
-   "source": "Pasquale Pillitteri",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUXpiWVVfT3lqdTE0N1lBMl9oZncwU3B4QXBtVEc5Nkg0VjlkbVdMWVBTNVByQjY4WTFEM3BHWVRWQlZ4eG1vdWhkSE5CSV9lN1dKZlRQQ052QUFheS1KX1FUYXFWVVRDQ2xoRnAtYlJYUW1wekhFcFNqNlZ1bWxxN2gyd1dHTDJtU0F3?oc=5",
-   "date": "2026-10-16",
-   "summary": "Google 确认例外，Gmail 和 Google 相册数据可用于个性化广告  Pasquale Pillitteri",
-   "body": "Google 确认例外，Gmail 和 Google 相册数据可用于个性化广告  Pasquale Pillitteri",
-   "tags": [
-    "政策"
    ]
   }
  ]
