@@ -1,11 +1,153 @@
 /* 自动生成 by scripts/ingest.py —— 请勿手改 */
 window.KB_DATA = {
  "meta": {
-  "generated": "2026-12-31",
+  "generated": "2027-01-01",
   "origin": "ingest.py · Google News RSS",
-  "note": "新增 15 条，合计 400 条"
+  "note": "新增 10 条，合计 400 条"
  },
  "items": [
+  {
+   "id": "n59583919cb",
+   "category": "竞品",
+   "company": "",
+   "title": "钛动科技入选证券之星2026年度“未来力量”AI应用创新榜 - 搜狐网",
+   "source": "搜狐网",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMXl4VEFtczg3US1WQ01rNHI0RFJqLVdZSEQ5V09DLUYxZmdvazhBcmxSTFVYTXJYbkZDbUxKZHp4ZXpJQV9iRHV1OE51RnFkMEtsVWVYYkFiOUhrOV9nemtBU184eDI5eENkVUwxdFZZS3RGQmtZM0xxZEdaYWR4eC1EbGR2UmJT?oc=5",
+   "date": "2026-12-31",
+   "summary": "钛动科技入选证券之星2026年度“未来力量”AI应用创新榜  搜狐网",
+   "body": "钛动科技入选证券之星2026年度“未来力量”AI应用创新榜  搜狐网",
+   "tags": [
+    "竞品"
+   ]
+  },
+  {
+   "id": "n7ffbdd9c4d",
+   "category": "竞品",
+   "company": "",
+   "title": "2026，AI应用的钱都流向了哪里？ - 36Kr",
+   "source": "36Kr",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1zRWYyaXFaM3pCNEJPV1l2eUUxd3owNGxjV1NQSlEwUy15bG95TEFvQmxLQXpLZ0lVeWoyZE9GUEc3bndJVThZUVJGN09CQQ?oc=5",
+   "date": "2026-11-10",
+   "summary": "2026，AI应用的钱都流向了哪里？  36Kr",
+   "body": "2026，AI应用的钱都流向了哪里？  36Kr",
+   "tags": [
+    "竞品"
+   ]
+  },
+  {
+   "id": "nc9123a4427",
+   "category": "行业",
+   "company": "",
+   "title": "12月31日荣信文化涨停：AIGC概念，AI营销，阿里概念概念热股_个股掘金 - 证券之星",
+   "source": "证券之星",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Kdk9WRm5fWnZPOGZlQldUNEtOZ3poejM0Q1BzYVY4ZHJtN2FXWFBaME5NUDB6VEN1OW1lMGF2UjBMclMwMVliNWowS3ZQYmVKR1o2RG9sRVlGN2d1UllRbENR?oc=5",
+   "date": "2026-12-31",
+   "summary": "12月31日荣信文化涨停：AIGC概念，AI营销，阿里概念概念热股_个股掘金  证券之星",
+   "body": "12月31日荣信文化涨停：AIGC概念，AI营销，阿里概念概念热股_个股掘金  证券之星",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "nbaeadbe279",
+   "category": "政策",
+   "company": "",
+   "title": "TikTok Shop竞拍佣金美国怎么计算：广告费与成交价门槛 - 全球定制网",
+   "source": "全球定制网",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5pdlBjSTREYWo2TXIxUUZvRVo4aEo5dUtyYThUTm1tYWppZzdmVmVIRC1hZDNuekVEaGFsaFF4ZFhXNmI5TzFMQ0tWOUtCZw?oc=5",
+   "date": "2026-12-31",
+   "summary": "TikTok Shop竞拍佣金美国怎么计算：广告费与成交价门槛  全球定制网",
+   "body": "TikTok Shop竞拍佣金美国怎么计算：广告费与成交价门槛  全球定制网",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n593af3395b",
+   "category": "政策",
+   "company": "",
+   "title": "Meta广告AI自动拉取网站折扣条款删除可选选项- 业界 - 亿邦动力网",
+   "source": "亿邦动力网",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VVV9oRlVTVjlsbmI0aWh0MnJzMWQ1OTFXYXJFTmplMjMzcVJIeWpNTTl5cjlCd1VzWjNPc1E5a1pZbkRxOXV3YVFkTkFfM3V2emFoYU5R?oc=5",
+   "date": "2026-12-31",
+   "summary": "Meta广告AI自动拉取网站折扣条款删除可选选项- 业界  亿邦动力网",
+   "body": "Meta广告AI自动拉取网站折扣条款删除可选选项- 业界  亿邦动力网",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "nf1a340e15b",
+   "category": "政策",
+   "company": "",
+   "title": "扎克伯格不想只卖广告了：Meta准备把AI Agent卖给全世界的企业 - 腾讯新闻",
+   "source": "腾讯新闻",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1DRmFCVFpoaUN3SFkzN1NzVW9aMWt0LXFfWVBJbW5sT1dkQllsdG9laTRMaW5wMnJvNXZjMEdfZmVpdVh5RDk1YzNoX1ZEUmFNSllabGpR?oc=5",
+   "date": "2026-12-25",
+   "summary": "扎克伯格不想只卖广告了：Meta准备把AI Agent卖给全世界的企业  腾讯新闻",
+   "body": "扎克伯格不想只卖广告了：Meta准备把AI Agent卖给全世界的企业  腾讯新闻",
+   "tags": [
+    "政策",
+    "Agent"
+   ]
+  },
+  {
+   "id": "n903e5cdaa1",
+   "category": "政策",
+   "company": "",
+   "title": "Meta’s Muse Network Is “Running Its FB Moat Playbook” on AI Agents. That’s Great News for Meta’s Ad Business - TIKR.com",
+   "source": "TIKR.com",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRjBnQTBfOUdadmxzSE5ybHVkX0xCa181ZUFlWVZEYVRCSGd5eWxwOEtaZXlwMzBiNy11ZHduTmlabFZMQ05fTHo1Z2YxS091Yl96VEI1ZEt3WGJpbTQ0X1BvbFEtQmdHTkJlcV9qcnFxQ1MySVVtWmthcHhnQUtBaU82U0NvU2psQmpUOE9felAzYnhJT3pPcjIxRkViRFkwS29zS0syZzB4OExIMWI0TXhOaEpIbEhUY0FDckZwc09fRzZnMElnLUpFZw?oc=5",
+   "date": "2026-12-27",
+   "summary": "Meta’s Muse Network Is “Running Its FB Moat Playbook” on AI Agents. That’s Great News for Meta’s Ad Business  TIKR.com",
+   "body": "Meta’s Muse Network Is “Running Its FB Moat Playbook” on AI Agents. That’s Great News for Meta’s Ad Business  TIKR.com",
+   "tags": [
+    "政策",
+    "Agent"
+   ]
+  },
+  {
+   "id": "n6a7546ca29",
+   "category": "政策",
+   "company": "",
+   "title": "Google 确认例外，Gmail 和 Google 相册数据可用于个性化广告 - Pasquale Pillitteri",
+   "source": "Pasquale Pillitteri",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUXpiWVVfT3lqdTE0N1lBMl9oZncwU3B4QXBtVEc5Nkg0VjlkbVdMWVBTNVByQjY4WTFEM3BHWVRWQlZ4eG1vdWhkSE5CSV9lN1dKZlRQQ052QUFheS1KX1FUYXFWVVRDQ2xoRnAtYlJYUW1wekhFcFNqNlZ1bWxxN2gyd1dHTDJtU0F3?oc=5",
+   "date": "2026-10-24",
+   "summary": "Google 确认例外，Gmail 和 Google 相册数据可用于个性化广告  Pasquale Pillitteri",
+   "body": "Google 确认例外，Gmail 和 Google 相册数据可用于个性化广告  Pasquale Pillitteri",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "n209b3367f6",
+   "category": "消费者",
+   "company": "",
+   "title": "小众运动不够了，小红书也需要「大运动」 - 36氪",
+   "source": "36氪",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9NWGxkc3AtQWhmQVp0TktPLXFNdnNQNmJ5RFg4V3Bvc1RFRTdBeC1XWlRLRnBkZFJKYkpQNDA3T09mM2dVeEtZY1VURm9GZw?oc=5",
+   "date": "2026-06-01",
+   "summary": "小众运动不够了，小红书也需要「大运动」  36氪",
+   "body": "小众运动不够了，小红书也需要「大运动」  36氪",
+   "tags": [
+    "消费者"
+   ]
+  },
+  {
+   "id": "na8cc2c194f",
+   "category": "消费者",
+   "company": "",
+   "title": "2026年末抖音电商什么好卖？飞瓜数据解读冬季热销品类与消费趋势 - 微博",
+   "source": "微博",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQU1FRLWJIMXVHN2VDQmg2T2ZITzFQUzBwVHpHZGswdHhzUzNiRk1hb0lOR0N0LWcwSDVjS1Zid2R5cjByYm1ob2ZfbHlsRXlBcmZuNVJUYTdzUHprODZyM1RXUm9qdVAwR2QtY0l6Vk1EZDFfSnlnV3ZMY3J5aDVYbWk1YWM?oc=5",
+   "date": "2026-12-30",
+   "summary": "2026年末抖音电商什么好卖？飞瓜数据解读冬季热销品类与消费趋势  微博",
+   "body": "2026年末抖音电商什么好卖？飞瓜数据解读冬季热销品类与消费趋势  微博",
+   "tags": [
+    "消费者"
+   ]
+  },
   {
    "id": "ne9bf160a2a",
    "category": "竞品",
@@ -5595,148 +5737,6 @@ window.KB_DATA = {
    "body": "环球人物  人民日报",
    "tags": [
     "竞品"
-   ]
-  },
-  {
-   "id": "n5d96badc77",
-   "category": "竞品",
-   "company": "",
-   "title": "AI 一天，人间一年：我与 AI 的 2023 - 甲子光年",
-   "source": "甲子光年",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE53dXJ6MV9ydlMtTHFnR1dzRnhlck5KRWZXTHpVbGdYVDA3QnRFTFBUMGsyS0czZDNsM0tSOE1qWUlDYVI4dFF3cGtBU1czNkpIeE5rb2lFVDgyTmlzMWJv?oc=5",
-   "date": "2024-02-07",
-   "summary": "AI 一天，人间一年：我与 AI 的 2023  甲子光年",
-   "body": "AI 一天，人间一年：我与 AI 的 2023  甲子光年",
-   "tags": [
-    "竞品"
-   ]
-  },
-  {
-   "id": "ndca51751e9",
-   "category": "竞品",
-   "company": "",
-   "title": "PureblueAI清蓝完成数千万元天使轮融资 并发布AI口碑营销数字员工 - 品玩",
-   "source": "品玩",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA2U05tVzYzQ1BJcDRiWXB2aWk5bGlzQnd5cHIzM0l3S0o4TFpkeVU1U1NfN3BabG1yRXlRWmJocktRYXNQelBsWg?oc=5",
-   "date": "2026-03-04",
-   "summary": "PureblueAI清蓝完成数千万元天使轮融资 并发布AI口碑营销数字员工  品玩",
-   "body": "PureblueAI清蓝完成数千万元天使轮融资 并发布AI口碑营销数字员工  品玩",
-   "tags": [
-    "竞品",
-    "融资"
-   ]
-  },
-  {
-   "id": "n07238de8a8",
-   "category": "行业",
-   "company": "",
-   "title": "AI广告信任危机：披露与人工审核是关键 - CSDN",
-   "source": "CSDN",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41aFdKTjZpSlJRMnZjYy1nekZaTkp6Z25xTW9PbXJJR0RsSjVpYXB6WVljaE43OXFWQlpZak1tWkRTSE9icjc4eFFfVDgxaFNfVVVlMU1HNEQzWFZJTm1N?oc=5",
-   "date": "2026-11-27",
-   "summary": "AI广告信任危机：披露与人工审核是关键  CSDN",
-   "body": "AI广告信任危机：披露与人工审核是关键  CSDN",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "n394816ecad",
-   "category": "行业",
-   "company": "",
-   "title": "人工智能广告评估，激发您的 HI 和创意效率 - Ipsos",
-   "source": "Ipsos",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWDY3WE5TYS1JRzJqVzZiRG4yTWMzNk0tV29WZ1BaRWhxcHE4QjlsNHJ4YnIybE5rY3dzZk9sWlZXejJaTjNJUDg0bFVIQXJhLUtZaHY4M0RWT25hVllEdEN6aTBYdnE5eGZISWdkOVEySThzcW4yTFJBTHhSVWF4Ti1fVE1MXzNnYXBLOW9LcWVWUGx2UlRBX0Z4X0RKX0loa2c?oc=5",
-   "date": "2026-07-01",
-   "summary": "人工智能广告评估，激发您的 HI 和创意效率  Ipsos",
-   "body": "人工智能广告评估，激发您的 HI 和创意效率  Ipsos",
-   "tags": [
-    "行业"
-   ]
-  },
-  {
-   "id": "n6d631d7ac6",
-   "category": "政策",
-   "company": "",
-   "title": "AI蒸馏：一项关键技术为何成为美中科技竞争的新战场 - BBC",
-   "source": "BBC",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40SUZaeTh5RVJHd1lXdXBqaExTbE5MczNGUlpwc0pTXzAzOFg2Y0RDNFRGTUYxVFd2RmtQOXRmc3k1WlM2X3BhRndXS0lJSHRjNkFCRnhOakhZNG02Qk9fbUV2UWU5d9IBa0FVX3lxTE85LWQzYlNDa0haNG10eVFnN1MyNVAtZ1lSSVM4cGM2TDc2Q2Y4NEZGZmxUUXdDOWFaeGw1WGdQSHM3LVl3RWNYOF9oTkRKNTdkd0w0X3pzQnhHSTI4SzF6RkV1OWcwN0dCWTMw?oc=5",
-   "date": "2026-05-05",
-   "summary": "AI蒸馏：一项关键技术为何成为美中科技竞争的新战场  BBC",
-   "body": "AI蒸馏：一项关键技术为何成为美中科技竞争的新战场  BBC",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "n2bcaf70268",
-   "category": "政策",
-   "company": "",
-   "title": "Meta广告收入同比增26%至631亿美元 谷歌搜索广告增12% - 凤凰网",
-   "source": "凤凰网",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1PNVF3VHlEam0xazVfdXFndWtROHBacDBfa3JDYkRnaW1Vb2s5enRwVmVNRkt3Ti1jdzE5SVdNcGZWNlJqVmxlTmVPd19aWUVhckE?oc=5",
-   "date": "2026-11-02",
-   "summary": "Meta广告收入同比增26%至631亿美元 谷歌搜索广告增12%  凤凰网",
-   "body": "Meta广告收入同比增26%至631亿美元 谷歌搜索广告增12%  凤凰网",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "n06014de479",
-   "category": "政策",
-   "company": "",
-   "title": "谷歌广告业务强劲，净利润大增46%，持续扩大资本支出，公布700亿美元股票回购 | 财报见闻 - 华尔街见闻",
-   "source": "华尔街见闻",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KYU11Q0dYdFp5OVdBbmVsMVZqNVIxRGhUSGM1MFk3TmcteWp0aWxGSU5kOUt0OVdNeEswSkRGVzRQQ1lEaTgwS2QwVTlSd3dUbEVz?oc=5",
-   "date": "2025-04-24",
-   "summary": "谷歌广告业务强劲，净利润大增46%，持续扩大资本支出，公布700亿美元股票回购 | 财报见闻  华尔街见闻",
-   "body": "谷歌广告业务强劲，净利润大增46%，持续扩大资本支出，公布700亿美元股票回购 | 财报见闻  华尔街见闻",
-   "tags": [
-    "政策",
-    "财报"
-   ]
-  },
-  {
-   "id": "n335dba223e",
-   "category": "政策",
-   "company": "",
-   "title": "Google AI出击：40%减少无效广告流量，反欺诈进入实时攻防时代 - 腾讯云",
-   "source": "腾讯云",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NbUxTb1ctQ2RweWdnRWdnUXkwakc0LVh2ZXhsQnd3ak8xOEQ1aHlKOGh1NDlNakpjZF9SRzdjVGdKVWQ2bDI5TFAtWUJsVWVMd3p4VFlISjdnVG9O?oc=5",
-   "date": "2025-08-13",
-   "summary": "Google AI出击：40%减少无效广告流量，反欺诈进入实时攻防时代  腾讯云",
-   "body": "Google AI出击：40%减少无效广告流量，反欺诈进入实时攻防时代  腾讯云",
-   "tags": [
-    "政策"
-   ]
-  },
-  {
-   "id": "n79ad8b38c7",
-   "category": "客户",
-   "company": "",
-   "title": "鲜丰水果、珀莱雅都有合作！余杭企业让AI“进厂”干活 - 潮新闻客户端",
-   "source": "潮新闻客户端",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE16OXRfU0gyM1oxRTBhc2EzTTZmRDAxTWszRk9PM1R3UGJrWFpOaHlieWpRYlFGYXo3TWNhQ3RFSy1YTlVTdkVrQjdQcnQ3b2pXTFZzajZ0ZmtycmpsWEU1a2p5ZS1xS1JZdnpNWlRUdTRaVUk?oc=5",
-   "date": "2026-10-13",
-   "summary": "鲜丰水果、珀莱雅都有合作！余杭企业让AI“进厂”干活  潮新闻客户端",
-   "body": "鲜丰水果、珀莱雅都有合作！余杭企业让AI“进厂”干活  潮新闻客户端",
-   "tags": [
-    "客户"
-   ]
-  },
-  {
-   "id": "ndb5c7f4940",
-   "category": "客户",
-   "company": "",
-   "title": "当AI走进满洲里国门学校，珀莱雅公益开启边疆教育新探索 - 腾讯新闻",
-   "source": "腾讯新闻",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpZnQ5ajUtYnNTU0FWS1RhRG1KSGRySVVUcGVDeHhtSzROYVo2blRpekk4WVJMVU5xaFh5TmU0VUJEbHg4Mng5S1FTLWc4OWFRakprZ2JR?oc=5",
-   "date": "2026-09-05",
-   "summary": "当AI走进满洲里国门学校，珀莱雅公益开启边疆教育新探索  腾讯新闻",
-   "body": "当AI走进满洲里国门学校，珀莱雅公益开启边疆教育新探索  腾讯新闻",
-   "tags": [
-    "客户"
    ]
   }
  ]
