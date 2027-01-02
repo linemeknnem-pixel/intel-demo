@@ -1,11 +1,109 @@
 /* 自动生成 by scripts/ingest.py —— 请勿手改 */
 window.KB_DATA = {
  "meta": {
-  "generated": "2027-01-01",
+  "generated": "2027-01-02",
   "origin": "ingest.py · Google News RSS",
-  "note": "新增 10 条，合计 400 条"
+  "note": "新增 7 条，合计 400 条"
  },
  "items": [
+  {
+   "id": "ndaa0b1e82b",
+   "category": "竞品",
+   "company": "",
+   "title": "钛动科技入选证券之星2026年度“未来力量”AI应用创新榜_公司新闻 - 证券之星",
+   "source": "证券之星",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1IamZ1RDdwYzQtMGItazhLamlpOFMzejFPczVBN0Fodkx6dVdHdDVnNEV3a3U4QVpyU1pIcnJ3TkFKN2dCazE0LUg3Wk8zTlBEb0UzREViVTVTS0dfTEw3bjk1V00?oc=5",
+   "date": "2026-12-31",
+   "summary": "钛动科技入选证券之星2026年度“未来力量”AI应用创新榜_公司新闻  证券之星",
+   "body": "钛动科技入选证券之星2026年度“未来力量”AI应用创新榜_公司新闻  证券之星",
+   "tags": [
+    "竞品"
+   ]
+  },
+  {
+   "id": "n530a32aaba",
+   "category": "竞品",
+   "company": "",
+   "title": "AI生视频单秒不足1元，谁还在为筷子科技5000元年费买单？ - 搜狐网",
+   "source": "搜狐网",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBqdFM0NV9BT25sNzZaMUtoREpsakZxS1hodzhONV9xYmp2TDhuTk9kaG9ldVhMNGNBUFdYdkpCVmV2SmxFeWhlNVhWdlVMSHR3RlFZ?oc=5",
+   "date": "2026-12-02",
+   "summary": "AI生视频单秒不足1元，谁还在为筷子科技5000元年费买单？  搜狐网",
+   "body": "AI生视频单秒不足1元，谁还在为筷子科技5000元年费买单？  搜狐网",
+   "tags": [
+    "竞品"
+   ]
+  },
+  {
+   "id": "n7573e17aae",
+   "category": "竞品",
+   "company": "",
+   "title": "AI 应用进入“算账”时代，筷子科技为什么要做一个 KP 钱包？ - 搜狐网",
+   "source": "搜狐网",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PUUxkeTBNc3hUYmk0cEZoRHpTSWlFd3pRX0J6N3FfWHF3bG92TEpUTUNBaXc3U3U4bmlqLXU4NnpZTjJEbzNEOTh1X1FIdkxPQm1v?oc=5",
+   "date": "2026-08-31",
+   "summary": "AI 应用进入“算账”时代，筷子科技为什么要做一个 KP 钱包？  搜狐网",
+   "body": "AI 应用进入“算账”时代，筷子科技为什么要做一个 KP 钱包？  搜狐网",
+   "tags": [
+    "竞品"
+   ]
+  },
+  {
+   "id": "nad41aeeaa8",
+   "category": "行业",
+   "company": "",
+   "title": "一句话搞定电商全链路：用WorkBuddy搭建AIGC营销智能体- 腾讯云培训认证 - 腾讯云",
+   "source": "腾讯云",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wRE5iM2VmNUszb0xLMlZMalpoNG05ell4bHBqVzA2eXd2QjNZQjU2UkpqNlRkV19wdjZHb0VvLVVjc01JMGc0bUxnbjZ0RDNtc3k5ZXdjQzJOaG1L?oc=5",
+   "date": "2026-07-17",
+   "summary": "一句话搞定电商全链路：用WorkBuddy搭建AIGC营销智能体- 腾讯云培训认证  腾讯云",
+   "body": "一句话搞定电商全链路：用WorkBuddy搭建AIGC营销智能体- 腾讯云培训认证  腾讯云",
+   "tags": [
+    "行业"
+   ]
+  },
+  {
+   "id": "n2bcaf70268",
+   "category": "政策",
+   "company": "",
+   "title": "Meta广告收入同比增26%至631亿美元 谷歌搜索广告增12% - 凤凰网",
+   "source": "凤凰网",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1PNVF3VHlEam0xazVfdXFndWtROHBacDBfa3JDYkRnaW1Vb2s5enRwVmVNRkt3Ti1jdzE5SVdNcGZWNlJqVmxlTmVPd19aWUVhckE?oc=5",
+   "date": "2026-11-02",
+   "summary": "Meta广告收入同比增26%至631亿美元 谷歌搜索广告增12%  凤凰网",
+   "body": "Meta广告收入同比增26%至631亿美元 谷歌搜索广告增12%  凤凰网",
+   "tags": [
+    "政策"
+   ]
+  },
+  {
+   "id": "nfd38201cca",
+   "category": "客户",
+   "company": "",
+   "title": "美妆AI短剧，怎么不“烧心”？ - 蓝鲸财经",
+   "source": "蓝鲸财经",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90S0c1WWFJYktvR2YwY0JPREpCNkVWT3VnZGNEaVZ1eWx1ZzliaDVpcEtONDFkaFVNY05NYXJacUNHZldGZV9jWjJLLWhpaFAzMFRLNS05ZkFKaWM?oc=5",
+   "date": "2026-12-07",
+   "summary": "美妆AI短剧，怎么不“烧心”？  蓝鲸财经",
+   "body": "美妆AI短剧，怎么不“烧心”？  蓝鲸财经",
+   "tags": [
+    "客户"
+   ]
+  },
+  {
+   "id": "n38e1cc5705",
+   "category": "消费者",
+   "company": "",
+   "title": "2027小红书营销IP通案发布：新趋势、新解法、新机会，打开品牌营销新想象 - 梅花网",
+   "source": "梅花网",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5WaDRrSTlXUkJlRC15YWNfQzJhQTVGODdxamNkZG9MRkY4RzlfYW5GTk4wTHFFaXI3YVZjXzRVbXhBTFFnX0JQRmx5OXBldzhfUnhHMFRwbDNzaTRO?oc=5",
+   "date": "2026-12-10",
+   "summary": "2027小红书营销IP通案发布：新趋势、新解法、新机会，打开品牌营销新想象  梅花网",
+   "body": "2027小红书营销IP通案发布：新趋势、新解法、新机会，打开品牌营销新想象  梅花网",
+   "tags": [
+    "消费者"
+   ]
+  },
   {
    "id": "n59583919cb",
    "category": "竞品",
@@ -5638,105 +5736,6 @@ window.KB_DATA = {
    "body": "亚马逊与Meta谈判，考虑开放Muse AI代理购物  AIBase",
    "tags": [
     "政策"
-   ]
-  },
-  {
-   "id": "n12e933c778",
-   "category": "客户",
-   "company": "",
-   "title": "拆解钛动科技：一家毛利超 80% 的AI营销科技公司 - Sohu",
-   "source": "Sohu",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5veTNlN0FQRGtPbzRvY2hEaU0xNFVWXzZCTUxoaVRKQlowaHd6NDRtY2NucG5uU1B5UDhPb2RXUXdsci01ZEFtYjZ1dGdHaFZ6Y21fRnpB?oc=5",
-   "date": "2026-11-29",
-   "summary": "拆解钛动科技：一家毛利超 80% 的AI营销科技公司  Sohu",
-   "body": "拆解钛动科技：一家毛利超 80% 的AI营销科技公司  Sohu",
-   "tags": [
-    "客户"
-   ]
-  },
-  {
-   "id": "n1b01ec0719",
-   "category": "消费者",
-   "company": "",
-   "title": "凯度:《一本大家看懂小红书IP的使用说明》 - 发现报告",
-   "source": "发现报告",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5aTjZ2eXZzeHFkZFhsQzNYUmNRN19nNXRGR1ZxOVJTUkxld05sRWNkanpuX01aazYzb0NhNE5vdm5NMHRKcE5SQjZBMk01VkFR?oc=5",
-   "date": "2026-11-28",
-   "summary": "凯度:《一本大家看懂小红书IP的使用说明》  发现报告",
-   "body": "凯度:《一本大家看懂小红书IP的使用说明》  发现报告",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "n570d6d3220",
-   "category": "消费者",
-   "company": "",
-   "title": "小红书双11报告解读：消费趋势变化中，商家有哪些新机会？ - 新浪财经",
-   "source": "新浪财经",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iaG1VRzNJMXYwNWI0RU9SUjVRRzNGb2dLVWhXNkpkX3d5Z0tnRmxPcTh5WngwMHJXclJKSnNsdTN6SUFFRDJjcFd5OXF1UkZEY0lKZ21Kcmpid19CSTRLZXVGaEVseTBFY2FqRzVTbG05ejZWdWtqMjVHNXhwTUE?oc=5",
-   "date": "2026-11-27",
-   "summary": "小红书双11报告解读：消费趋势变化中，商家有哪些新机会？  新浪财经",
-   "body": "小红书双11报告解读：消费趋势变化中，商家有哪些新机会？  新浪财经",
-   "tags": [
-    "消费者"
-   ]
-  },
-  {
-   "id": "n4d08e070bf",
-   "category": "消费者",
-   "company": "",
-   "title": "直播电商为厨具产业带打开新增量，近6亿单商品在抖音电商售出 - 新浪财经",
-   "source": "新浪财经",
-   "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOTFBHckt4cWpRY0QxN01SQ0t0eG1Nb3NadXVReW5NUU1CcVFNcGluWTl3OFJlRkM4dC0tYUR0VXQ4Rm1iR05mdDlHS21MRlVyUHAwS29MUTMyWHFnNDhkR1FTVmJRUmlBd1RZTWllV2puNmpRWmNERnVSNWp6ZDJnOHNtNW41ZFoteGotb3p3clNKYXBoZDVXYS1JOHBQT09QbGVGc29aMnZpTUQtV0I0SWtVTWtiLUVfLXhsTmhyQ1RXX0Fxb3NhanhzWTVjVEZrYW1iXzIwaUM4QU5DN0V5amZrcmtvckFDMlJoS3Z4OEdNYjV4elhQakhpN3pGVG84Y3dvU2x0ZnlJWG5wOFZkWW9MclNfd1Job05XeVBnTDhzaGdXSXJjRk1LLXlaaWMyd3N6ekNwMmlqWnR2SE9Sc3J1SnBBWUJTZWJn?oc=5",
-   "date": "2026-11-25",
-   "summary": "直播电商为厨具产业带打开新增量，近6亿单商品在抖音电商售出  新浪财经",
-   "body": "直播电商为厨具产业带打开新增量，近6亿单商品在抖音电商售出  新浪财经",
-   "tags": [
-    "消费者",
-    "直播"
-   ]
-  },
-  {
-   "id": "n6dd1006631",
-   "category": "竞品",
-   "company": "",
-   "title": "钛动科技与腾讯云达成战略合作，围绕智能体基础设施、模型训练与数据链路深化合作 - 品玩",
-   "source": "品玩",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBWVUY0Mkd6VUM4d0xQamhicnEyWlB4SXVTMThlc3EyUzY3ekpWWEVnbngyQ1ZfUVVPTWtfX29HMlZfUHg2cUVkTw?oc=5",
-   "date": "2026-11-28",
-   "summary": "钛动科技与腾讯云达成战略合作，围绕智能体基础设施、模型训练与数据链路深化合作  品玩",
-   "body": "钛动科技与腾讯云达成战略合作，围绕智能体基础设施、模型训练与数据链路深化合作  品玩",
-   "tags": [
-    "竞品"
-   ]
-  },
-  {
-   "id": "na71a05762b",
-   "category": "竞品",
-   "company": "",
-   "title": "AI泡沫与GPT时刻之间，钛动科技创始人李述昊选择先帮客户赚钱 - Sohu",
-   "source": "Sohu",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWTFIakl2cXhxLUdGOTJLTDkxeGxpUzJWM1J5aTFTTm1BUTVKYThVTUdCSFVuMUJsdC1UbXBjeVJHY2NOTUpJZTdlUlhFTEJjQ0JjZjNwck56ME9DV3ItZm9jUzZZVjAyY0txMHpHMEdrRE5JWlZkQkVxRGd6Mkx4NTU2NjdlcGgxRDFteVZkNEZlSDY2ZlpXbzlmT2V0RmlzT0p6bGVhQnJoVXdlcWlYVExEUUM?oc=5",
-   "date": "2026-11-28",
-   "summary": "AI泡沫与GPT时刻之间，钛动科技创始人李述昊选择先帮客户赚钱  Sohu",
-   "body": "AI泡沫与GPT时刻之间，钛动科技创始人李述昊选择先帮客户赚钱  Sohu",
-   "tags": [
-    "竞品"
-   ]
-  },
-  {
-   "id": "nb18a81ef1f",
-   "category": "竞品",
-   "company": "",
-   "title": "环球人物 - 人民日报",
-   "source": "人民日报",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3TEtuVmw1MkFlMWVRRnVMZ1I0UDNaSUpqRTRvMFBrcFFYa290N2hGdGNCNmFVWGZtSzBaanM0QXVaWWwzMEY2NWREZzRqenhvaENXX0QyOXVrZUVueUkyZ1FNVURXV2JDREVINzRJTGhrblBISFVn?oc=5",
-   "date": "2026-05-16",
-   "summary": "环球人物  人民日报",
-   "body": "环球人物  人民日报",
-   "tags": [
-    "竞品"
    ]
   }
  ]
